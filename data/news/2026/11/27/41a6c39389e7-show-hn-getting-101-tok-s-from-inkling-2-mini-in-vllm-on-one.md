@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-11-27T18:59:55Z
 fetched_at: 2026-11-28T14:38:56.857Z
 importance: 2
-points: 58
+points: 62
 tags: [opensource]
 ---
 

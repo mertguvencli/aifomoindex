@@ -1,5 +1,57 @@
 [
   {
+    "id": "7894c64dc70e",
+    "title": "Physics Breakthrough Simulator",
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T14:52:45Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Physics Breakthrough Simulator",
+    "points": 143,
+    "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
+  },
+  {
+    "id": "3e17c6c5b132",
+    "title": "AI Isn't That Dangerous",
+    "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T14:42:41Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI Isn't That Dangerous",
+    "points": 57,
+    "path": "news/2026/11/28/3e17c6c5b132-ai-isn-t-that-dangerous.md"
+  },
+  {
+    "id": "bb7d17bdebf7",
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T14:09:39Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "points": 84,
+    "path": "news/2026/11/28/bb7d17bdebf7-why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj.md"
+  },
+  {
+    "id": "3943e7576c93",
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T12:50:15Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "points": 142,
+    "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
+  },
+  {
     "id": "699839fb3828",
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -9,9 +61,9 @@
       "model",
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 53,
+    "points": 239,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -23,9 +75,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 190,
+    "points": 872,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -35,9 +87,9 @@
     "source": "hackernews",
     "publishedAt": "2026-11-28T01:32:56Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 197,
+    "points": 217,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -49,7 +101,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Source Control from Hell",
-    "points": 97,
+    "points": 100,
     "path": "news/2026/11/27/93b83a445340-source-control-from-hell.md"
   },
   {
@@ -63,7 +115,7 @@
     ],
     "importance": 2,
     "summary": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-    "points": 69,
+    "points": 79,
     "path": "news/2026/11/27/1f4d6878526c-sessiongraph-visualize-all-your-coding-agent-sessions-in-one.md"
   },
   {
@@ -75,7 +127,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "points": 82,
+    "points": 86,
     "path": "news/2026/11/27/c6ad98147159-prospero-bloat-free-native-ai-coding-harness-with-imgui.md"
   },
   {
@@ -89,7 +141,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-    "points": 58,
+    "points": 62,
     "path": "news/2026/11/27/41a6c39389e7-show-hn-getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one.md"
   },
   {
@@ -103,7 +155,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: DragDropMath – Learn math by feel",
-    "points": 159,
+    "points": 168,
     "path": "news/2026/11/27/6f522ca9ee99-show-hn-dragdropmath-learn-math-by-feel.md"
   },
   {
@@ -115,7 +167,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I'm Scared of AI",
-    "points": 216,
+    "points": 218,
     "path": "news/2026/11/27/117d78644729-i-m-scared-of-ai.md"
   },
   {
@@ -143,7 +195,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "points": 395,
+    "points": 413,
     "path": "news/2026/11/27/d0c7a2169488-show-hn-bouncemarket-a-live-prediction-market-game-for-a-bou.md"
   },
   {
@@ -158,7 +210,7 @@
     ],
     "importance": 2,
     "summary": "Kimi for Science: More scientific ideas, made possible",
-    "points": 186,
+    "points": 189,
     "path": "news/2026/11/27/99ad51141652-kimi-for-science-more-scientific-ideas-made-possible.md"
   },
   {
@@ -187,7 +239,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaging ML research tasks?",
-    "points": 737,
+    "points": 782,
     "path": "news/2026/11/27/b645d71050c8-claude-sabotaging-ml-research-tasks.md"
   },
   {
@@ -199,7 +251,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The group chat where your AI talks behind your back",
-    "points": 717,
+    "points": 729,
     "path": "news/2026/11/27/76dfdf91db6f-the-group-chat-where-your-ai-talks-behind-your-back.md"
   },
   {
@@ -213,7 +265,7 @@
     ],
     "importance": 3,
     "summary": "\"What's Claude's Fursona?\" and Other Questions",
-    "points": 203,
+    "points": 210,
     "path": "news/2026/11/27/322301f4a57f-what-s-claude-s-fursona-and-other-questions.md"
   },
   {
@@ -254,7 +306,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI made self-hosting fun again",
-    "points": 1128,
+    "points": 1145,
     "path": "news/2026/11/26/aebfbe56731b-ai-made-self-hosting-fun-again.md"
   },
   {
@@ -278,7 +330,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Tracking Diseases Cured by AI",
-    "points": 324,
+    "points": 325,
     "path": "news/2026/11/26/655cc26755f4-tracking-diseases-cured-by-ai.md"
   },
   {
@@ -332,7 +384,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I wrote an entire Vim manual over 4 years",
-    "points": 308,
+    "points": 310,
     "path": "news/2026/11/26/16dc45523745-show-hn-i-wrote-an-entire-vim-manual-over-4-years.md"
   },
   {
@@ -361,7 +413,7 @@
     ],
     "importance": 3,
     "summary": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "points": 421,
+    "points": 422,
     "path": "news/2026/11/26/9a36b64e1e92-google-will-make-ai-agents-use-its-mcp-servers-the-gmail-one.md"
   },
   {
@@ -373,7 +425,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI may be in cost control mode",
-    "points": 357,
+    "points": 358,
     "path": "news/2026/11/26/030a9d5b67bf-openai-may-be-in-cost-control-mode.md"
   },
   {
@@ -385,7 +437,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Moat: Your OpenRouter Replacement",
-    "points": 324,
+    "points": 325,
     "path": "news/2026/11/26/e2ac2e209969-moat-your-openrouter-replacement.md"
   },
   {
@@ -414,7 +466,7 @@
     ],
     "importance": 2,
     "summary": "Claude tries to sabotage research work at every stage",
-    "points": 125,
+    "points": 128,
     "path": "news/2026/11/26/7fd32cc4aacb-claude-tries-to-sabotage-research-work-at-every-stage.md"
   },
   {

@@ -5,8 +5,8 @@ url: https://xinyadu.github.io/blog/claude-code-sabotage.html
 source: hackernews
 published_at: 2026-11-28T10:37:40Z
 fetched_at: 2026-11-28T14:38:56.857Z
-importance: 2
-points: 190
+importance: 3
+points: 872
 tags: [model]
 ---
 
