@@ -5,8 +5,8 @@ url: https://twitter.com/complex_maths/status/2126864616538165581
 source: hackernews
 published_at: 2026-11-29T14:01:07Z
 fetched_at: 2026-11-29T14:39:32.472Z
-importance: 2
-points: 78
+importance: 3
+points: 550
 tags: [model, policy]
 ---
 

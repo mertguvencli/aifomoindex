@@ -1,5 +1,41 @@
 [
   {
+    "id": "228896019251",
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T21:46:02Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "points": 175,
+    "path": "news/2026/11/29/228896019251-mit-cryptography-workshop-had-a-panel-on-understanding-the-a.md"
+  },
+  {
+    "id": "090d8ba26feb",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T19:54:02Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "points": 119,
+    "path": "news/2026/11/29/090d8ba26feb-anthropic-has-made-a-major-breakthrough-in-theoretical-crypt.md"
+  },
+  {
+    "id": "e83e3f33e3f5",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T17:12:02Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "points": 177,
+    "path": "news/2026/11/29/e83e3f33e3f5-trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-p.md"
+  },
+  {
     "id": "4950e643e6de",
     "title": "Google account banned due to Gemini usage",
     "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -9,10 +45,38 @@
       "model",
       "policy"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Google account banned due to Gemini usage",
-    "points": 78,
+    "points": 550,
     "path": "news/2026/11/29/4950e643e6de-google-account-banned-due-to-gemini-usage.md"
+  },
+  {
+    "id": "3289ff63ea3c",
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "url": "https://pequalnp.com/pnp",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T13:43:04Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "points": 92,
+    "path": "news/2026/11/29/3289ff63ea3c-crowdsourcing-ai-agents-to-solve-p-equals-np.md"
+  },
+  {
+    "id": "42da8744f9a5",
+    "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+    "url": "https://twitter.com/nixonist/status/2126542374914650114",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T08:00:29Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Evidence Claude silently degrades output, instructed to hide it from the user",
+    "points": 70,
+    "path": "news/2026/11/29/42da8744f9a5-evidence-claude-silently-degrades-output-instructed-to-hide-.md"
   },
   {
     "id": "124067d1f810",
@@ -25,7 +89,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-    "points": 56,
+    "points": 60,
     "path": "news/2026/11/28/124067d1f810-show-hn-venndetta-daily-venn-diagram-puzzles-about-real-worl.md"
   },
   {
@@ -37,7 +101,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-    "points": 71,
+    "points": 74,
     "path": "news/2026/11/28/02b30e3c1800-character-ai-bankruptcy-auctions-21m-users-private-conversat.md"
   },
   {
@@ -49,7 +113,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes every job who will buy things?",
-    "points": 62,
+    "points": 66,
     "path": "news/2026/11/28/a2d076bc663e-if-ai-takes-every-job-who-will-buy-things.md"
   },
   {
@@ -61,7 +125,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Physics Breakthrough Simulator",
-    "points": 183,
+    "points": 186,
     "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
   },
   {
@@ -87,7 +151,7 @@
     ],
     "importance": 2,
     "summary": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "points": 133,
+    "points": 143,
     "path": "news/2026/11/28/bb7d17bdebf7-why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj.md"
   },
   {
@@ -101,7 +165,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 177,
+    "points": 179,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -116,7 +180,7 @@
     ],
     "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 313,
+    "points": 318,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -130,7 +194,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 971,
+    "points": 981,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -142,7 +206,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 225,
+    "points": 232,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -154,7 +218,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Source Control from Hell",
-    "points": 100,
+    "points": 102,
     "path": "news/2026/11/27/93b83a445340-source-control-from-hell.md"
   },
   {
@@ -168,7 +232,7 @@
     ],
     "importance": 2,
     "summary": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-    "points": 79,
+    "points": 80,
     "path": "news/2026/11/27/1f4d6878526c-sessiongraph-visualize-all-your-coding-agent-sessions-in-one.md"
   },
   {
@@ -194,7 +258,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-    "points": 62,
+    "points": 64,
     "path": "news/2026/11/27/41a6c39389e7-show-hn-getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one.md"
   },
   {
@@ -208,7 +272,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: DragDropMath – Learn math by feel",
-    "points": 173,
+    "points": 175,
     "path": "news/2026/11/27/6f522ca9ee99-show-hn-dragdropmath-learn-math-by-feel.md"
   },
   {
@@ -220,7 +284,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I'm Scared of AI",
-    "points": 220,
+    "points": 221,
     "path": "news/2026/11/27/117d78644729-i-m-scared-of-ai.md"
   },
   {
@@ -263,7 +327,7 @@
     ],
     "importance": 2,
     "summary": "Kimi for Science: More scientific ideas, made possible",
-    "points": 189,
+    "points": 190,
     "path": "news/2026/11/27/99ad51141652-kimi-for-science-more-scientific-ideas-made-possible.md"
   },
   {
@@ -292,7 +356,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaging ML research tasks?",
-    "points": 807,
+    "points": 813,
     "path": "news/2026/11/27/b645d71050c8-claude-sabotaging-ml-research-tasks.md"
   },
   {
@@ -304,7 +368,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The group chat where your AI talks behind your back",
-    "points": 734,
+    "points": 737,
     "path": "news/2026/11/27/76dfdf91db6f-the-group-chat-where-your-ai-talks-behind-your-back.md"
   },
   {
