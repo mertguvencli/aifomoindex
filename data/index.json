@@ -1,5 +1,34 @@
 [
   {
+    "id": "4950e643e6de",
+    "title": "Google account banned due to Gemini usage",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T14:01:07Z",
+    "tags": [
+      "model",
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Google account banned due to Gemini usage",
+    "points": 78,
+    "path": "news/2026/11/29/4950e643e6de-google-account-banned-due-to-gemini-usage.md"
+  },
+  {
+    "id": "124067d1f810",
+    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "url": "https://trost.co/venndetta/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T21:47:13Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+    "points": 56,
+    "path": "news/2026/11/28/124067d1f810-show-hn-venndetta-daily-venn-diagram-puzzles-about-real-worl.md"
+  },
+  {
     "id": "02b30e3c1800",
     "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
     "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
@@ -8,7 +37,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-    "points": 60,
+    "points": 71,
     "path": "news/2026/11/28/02b30e3c1800-character-ai-bankruptcy-auctions-21m-users-private-conversat.md"
   },
   {
@@ -20,7 +49,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes every job who will buy things?",
-    "points": 54,
+    "points": 62,
     "path": "news/2026/11/28/a2d076bc663e-if-ai-takes-every-job-who-will-buy-things.md"
   },
   {
@@ -32,7 +61,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Physics Breakthrough Simulator",
-    "points": 168,
+    "points": 183,
     "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
   },
   {
@@ -58,7 +87,7 @@
     ],
     "importance": 2,
     "summary": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "points": 116,
+    "points": 133,
     "path": "news/2026/11/28/bb7d17bdebf7-why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj.md"
   },
   {
@@ -72,7 +101,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 167,
+    "points": 177,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -87,7 +116,7 @@
     ],
     "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 287,
+    "points": 313,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -101,7 +130,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 942,
+    "points": 971,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -113,7 +142,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 220,
+    "points": 225,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -151,7 +180,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "points": 86,
+    "points": 88,
     "path": "news/2026/11/27/c6ad98147159-prospero-bloat-free-native-ai-coding-harness-with-imgui.md"
   },
   {
@@ -179,7 +208,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: DragDropMath – Learn math by feel",
-    "points": 171,
+    "points": 173,
     "path": "news/2026/11/27/6f522ca9ee99-show-hn-dragdropmath-learn-math-by-feel.md"
   },
   {
@@ -219,7 +248,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "points": 422,
+    "points": 426,
     "path": "news/2026/11/27/d0c7a2169488-show-hn-bouncemarket-a-live-prediction-market-game-for-a-bou.md"
   },
   {
@@ -248,7 +277,7 @@
     ],
     "importance": 2,
     "summary": "AI on brink of making online security useless, mathematicians fear",
-    "points": 120,
+    "points": 121,
     "path": "news/2026/11/27/8d3363766b47-ai-on-brink-of-making-online-security-useless-mathematicians.md"
   },
   {
@@ -263,7 +292,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaging ML research tasks?",
-    "points": 793,
+    "points": 807,
     "path": "news/2026/11/27/b645d71050c8-claude-sabotaging-ml-research-tasks.md"
   },
   {
@@ -275,7 +304,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The group chat where your AI talks behind your back",
-    "points": 733,
+    "points": 734,
     "path": "news/2026/11/27/76dfdf91db6f-the-group-chat-where-your-ai-talks-behind-your-back.md"
   },
   {
@@ -289,7 +318,7 @@
     ],
     "importance": 3,
     "summary": "\"What's Claude's Fursona?\" and Other Questions",
-    "points": 212,
+    "points": 213,
     "path": "news/2026/11/27/322301f4a57f-what-s-claude-s-fursona-and-other-questions.md"
   },
   {
@@ -330,7 +359,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI made self-hosting fun again",
-    "points": 1150,
+    "points": 1153,
     "path": "news/2026/11/26/aebfbe56731b-ai-made-self-hosting-fun-again.md"
   },
   {
@@ -342,7 +371,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The USA as a Civilizations-esque map",
-    "points": 73,
+    "points": 75,
     "path": "news/2026/11/26/304eb6f376a1-the-usa-as-a-civilizations-esque-map.md"
   },
   {
@@ -354,7 +383,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Tracking Diseases Cured by AI",
-    "points": 325,
+    "points": 326,
     "path": "news/2026/11/26/655cc26755f4-tracking-diseases-cured-by-ai.md"
   },
   {
@@ -368,7 +397,7 @@
     ],
     "importance": 3,
     "summary": "AMD-specific fork of llama.cpp",
-    "points": 445,
+    "points": 446,
     "path": "news/2026/11/26/40cb24997469-amd-specific-fork-of-llama-cpp.md"
   },
   {
@@ -408,7 +437,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I wrote an entire Vim manual over 4 years",
-    "points": 311,
+    "points": 312,
     "path": "news/2026/11/26/16dc45523745-show-hn-i-wrote-an-entire-vim-manual-over-4-years.md"
   },
   {
