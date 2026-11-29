@@ -1,5 +1,29 @@
 [
   {
+    "id": "02b30e3c1800",
+    "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+    "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T20:10:36Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+    "points": 60,
+    "path": "news/2026/11/28/02b30e3c1800-character-ai-bankruptcy-auctions-21m-users-private-conversat.md"
+  },
+  {
+    "id": "a2d076bc663e",
+    "title": "If AI takes every job who will buy things?",
+    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+    "source": "hackernews",
+    "publishedAt": "2026-11-28T16:09:11Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "If AI takes every job who will buy things?",
+    "points": 54,
+    "path": "news/2026/11/28/a2d076bc663e-if-ai-takes-every-job-who-will-buy-things.md"
+  },
+  {
     "id": "7894c64dc70e",
     "title": "Physics Breakthrough Simulator",
     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
@@ -8,7 +32,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Physics Breakthrough Simulator",
-    "points": 143,
+    "points": 168,
     "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
   },
   {
@@ -20,7 +44,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI Isn't That Dangerous",
-    "points": 57,
+    "points": 59,
     "path": "news/2026/11/28/3e17c6c5b132-ai-isn-t-that-dangerous.md"
   },
   {
@@ -34,7 +58,7 @@
     ],
     "importance": 2,
     "summary": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "points": 84,
+    "points": 116,
     "path": "news/2026/11/28/bb7d17bdebf7-why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj.md"
   },
   {
@@ -48,7 +72,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 142,
+    "points": 167,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -63,7 +87,7 @@
     ],
     "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 239,
+    "points": 287,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -77,7 +101,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 872,
+    "points": 942,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -89,7 +113,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 217,
+    "points": 220,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -155,7 +179,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: DragDropMath – Learn math by feel",
-    "points": 168,
+    "points": 171,
     "path": "news/2026/11/27/6f522ca9ee99-show-hn-dragdropmath-learn-math-by-feel.md"
   },
   {
@@ -167,7 +191,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I'm Scared of AI",
-    "points": 218,
+    "points": 220,
     "path": "news/2026/11/27/117d78644729-i-m-scared-of-ai.md"
   },
   {
@@ -195,7 +219,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "points": 413,
+    "points": 422,
     "path": "news/2026/11/27/d0c7a2169488-show-hn-bouncemarket-a-live-prediction-market-game-for-a-bou.md"
   },
   {
@@ -224,7 +248,7 @@
     ],
     "importance": 2,
     "summary": "AI on brink of making online security useless, mathematicians fear",
-    "points": 119,
+    "points": 120,
     "path": "news/2026/11/27/8d3363766b47-ai-on-brink-of-making-online-security-useless-mathematicians.md"
   },
   {
@@ -239,7 +263,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaging ML research tasks?",
-    "points": 782,
+    "points": 793,
     "path": "news/2026/11/27/b645d71050c8-claude-sabotaging-ml-research-tasks.md"
   },
   {
@@ -251,7 +275,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The group chat where your AI talks behind your back",
-    "points": 729,
+    "points": 733,
     "path": "news/2026/11/27/76dfdf91db6f-the-group-chat-where-your-ai-talks-behind-your-back.md"
   },
   {
@@ -265,7 +289,7 @@
     ],
     "importance": 3,
     "summary": "\"What's Claude's Fursona?\" and Other Questions",
-    "points": 210,
+    "points": 212,
     "path": "news/2026/11/27/322301f4a57f-what-s-claude-s-fursona-and-other-questions.md"
   },
   {
@@ -306,7 +330,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI made self-hosting fun again",
-    "points": 1145,
+    "points": 1150,
     "path": "news/2026/11/26/aebfbe56731b-ai-made-self-hosting-fun-again.md"
   },
   {
@@ -370,7 +394,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
-    "points": 63,
+    "points": 64,
     "path": "news/2026/11/26/b9a922b9838e-show-hn-simdrop-running-ios-simulators-in-the-macos-finder-s.md"
   },
   {
@@ -384,7 +408,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I wrote an entire Vim manual over 4 years",
-    "points": 310,
+    "points": 311,
     "path": "news/2026/11/26/16dc45523745-show-hn-i-wrote-an-entire-vim-manual-over-4-years.md"
   },
   {
@@ -466,7 +490,7 @@
     ],
     "importance": 2,
     "summary": "Claude tries to sabotage research work at every stage",
-    "points": 128,
+    "points": 129,
     "path": "news/2026/11/26/7fd32cc4aacb-claude-tries-to-sabotage-research-work-at-every-stage.md"
   },
   {
