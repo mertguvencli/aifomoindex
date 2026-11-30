@@ -1,5 +1,157 @@
 [
   {
+    "id": "b0781d4fb6cf",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "huggingface",
+    "publishedAt": "2026-11-30T16:17:39.000Z",
+    "tags": [
+      "model",
+      "product",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "path": "news/2026/11/30/b0781d4fb6cf-introducing-olmicro-small-efficient-hybrid-models-built-in-t.md"
+  },
+  {
+    "id": "7e71db0ab743",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T15:41:36Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Cryptanalytic result from Anthropic: paper title leaked",
+    "points": 65,
+    "path": "news/2026/11/30/7e71db0ab743-cryptanalytic-result-from-anthropic-paper-title-leaked.md"
+  },
+  {
+    "id": "d8ce1ccdf4ac",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "huggingface",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "path": "news/2026/11/30/d8ce1ccdf4ac-granite-docling-v2-compact-vision-language-models-for-end-to.md"
+  },
+  {
+    "id": "2e598992e77a",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "source": "googleai",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "tags": [
+      "model",
+      "research",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "We're rolling out a new model training control for Search Services History.",
+    "path": "news/2026/11/30/2e598992e77a-we-re-rolling-out-a-new-model-training-control-for-search-se.md"
+  },
+  {
+    "id": "08fba4038b5b",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "huggingface",
+    "publishedAt": "2026-11-30T13:56:10.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "AutoFA: Towards Targeted AI Improvement",
+    "path": "news/2026/11/30/08fba4038b5b-autofa-towards-targeted-ai-improvement.md"
+  },
+  {
+    "id": "e392661cfcef",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+    "url": "https://weights-as-code.pages.dev/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T13:00:19Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+    "points": 344,
+    "path": "news/2026/11/30/e392661cfcef-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-c.md"
+  },
+  {
+    "id": "01e28322f700",
+    "title": "AI is Now Smarter than Me",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T12:56:40Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI is Now Smarter than Me",
+    "points": 78,
+    "path": "news/2026/11/30/01e28322f700-ai-is-now-smarter-than-me.md"
+  },
+  {
+    "id": "4c4466c2a30f",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T12:09:28Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "People report Claude sabotages any ML-related projects/tasks",
+    "points": 795,
+    "path": "news/2026/11/30/4c4466c2a30f-people-report-claude-sabotages-any-ml-related-projects-tasks.md"
+  },
+  {
+    "id": "2210879ee56d",
+    "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+    "url": "https://github.com/0xSufi/fieldforge",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T12:05:44Z",
+    "tags": [
+      "opensource",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+    "points": 52,
+    "path": "news/2026/11/30/2210879ee56d-open-source-gpu-first-em-simulation-and-automated-meshing-fo.md"
+  },
+  {
+    "id": "47bb3376ffa7",
+    "title": "Mistral Multimodal Embed, aka Clipstral",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "source": "mistral",
+    "publishedAt": "2026-11-30T12:00:18.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Mistral Multimodal Embed, aka Clipstral",
+    "path": "news/2026/11/30/47bb3376ffa7-mistral-multimodal-embed-aka-clipstral.md"
+  },
+  {
+    "id": "6852b0c2f676",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "huggingface",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Edge AI in wonderland",
+    "path": "news/2026/11/30/6852b0c2f676-edge-ai-in-wonderland.md"
+  },
+  {
     "id": "736bcfb92a8c",
     "title": "Researchers make AI text generation up to 7.5x faster without changing output",
     "url": "https://arxiv.org/abs/2611.33896",
@@ -22,9 +174,9 @@
     "tags": [
       "infra"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "points": 100,
+    "points": 260,
     "path": "news/2026/11/30/91464efd3664-nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-fo.md"
   },
   {
@@ -38,7 +190,7 @@
     ],
     "importance": 3,
     "summary": "Claude and I found a dwarf planet candidate",
-    "points": 226,
+    "points": 482,
     "path": "news/2026/11/29/59e083d4ab06-claude-and-i-found-a-dwarf-planet-candidate.md"
   },
   {
@@ -50,7 +202,7 @@
     "tags": [],
     "importance": 3,
     "summary": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-    "points": 286,
+    "points": 291,
     "path": "news/2026/11/29/228896019251-mit-cryptography-workshop-had-a-panel-on-understanding-the-a.md"
   },
   {
@@ -62,7 +214,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "points": 323,
+    "points": 598,
     "path": "news/2026/11/29/090d8ba26feb-anthropic-has-made-a-major-breakthrough-in-theoretical-crypt.md"
   },
   {
@@ -74,7 +226,7 @@
     "tags": [],
     "importance": 3,
     "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "points": 210,
+    "points": 249,
     "path": "news/2026/11/29/e83e3f33e3f5-trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-p.md"
   },
   {
@@ -89,7 +241,7 @@
     ],
     "importance": 3,
     "summary": "Google account banned due to Gemini usage",
-    "points": 566,
+    "points": 593,
     "path": "news/2026/11/29/4950e643e6de-google-account-banned-due-to-gemini-usage.md"
   },
   {
@@ -103,7 +255,7 @@
     ],
     "importance": 2,
     "summary": "Crowdsourcing AI Agents to Solve P Equals NP",
-    "points": 93,
+    "points": 94,
     "path": "news/2026/11/29/3289ff63ea3c-crowdsourcing-ai-agents-to-solve-p-equals-np.md"
   },
   {
@@ -117,7 +269,7 @@
     ],
     "importance": 2,
     "summary": "Evidence Claude silently degrades output, instructed to hide it from the user",
-    "points": 73,
+    "points": 75,
     "path": "news/2026/11/29/42da8744f9a5-evidence-claude-silently-degrades-output-instructed-to-hide-.md"
   },
   {
@@ -131,7 +283,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-    "points": 60,
+    "points": 61,
     "path": "news/2026/11/28/124067d1f810-show-hn-venndetta-daily-venn-diagram-puzzles-about-real-worl.md"
   },
   {
@@ -143,7 +295,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-    "points": 75,
+    "points": 77,
     "path": "news/2026/11/28/02b30e3c1800-character-ai-bankruptcy-auctions-21m-users-private-conversat.md"
   },
   {
@@ -167,7 +319,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Physics Breakthrough Simulator",
-    "points": 187,
+    "points": 188,
     "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
   },
   {
@@ -193,7 +345,7 @@
     ],
     "importance": 2,
     "summary": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "points": 143,
+    "points": 148,
     "path": "news/2026/11/28/bb7d17bdebf7-why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj.md"
   },
   {
@@ -207,7 +359,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 181,
+    "points": 188,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -222,7 +374,7 @@
     ],
     "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 319,
+    "points": 323,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -236,7 +388,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 986,
+    "points": 995,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -248,7 +400,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 234,
+    "points": 235,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -326,7 +478,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I'm Scared of AI",
-    "points": 221,
+    "points": 222,
     "path": "news/2026/11/27/117d78644729-i-m-scared-of-ai.md"
   },
   {
@@ -997,6 +1149,17 @@
     "summary": "Anthropic Breaks Below $83 IPO Price in Premarket Trading",
     "points": 433,
     "path": "news/2026/11/24/1e8fe8d51502-anthropic-breaks-below-83-ipo-price-in-premarket-trading.md"
+  },
+  {
+    "id": "e7ca2f0eb6e4",
+    "title": "TikTok Music Library: CML vs. General Music | Suno",
+    "url": "https://suno.com/blog/tiktok-music-library",
+    "source": "suno",
+    "publishedAt": "2026-11-24T13:13:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "TikTok Music Library: CML vs. General Music | Suno",
+    "path": "news/2026/11/24/e7ca2f0eb6e4-tiktok-music-library-cml-vs-general-music-suno.md"
   },
   {
     "id": "616293296550",
