@@ -1,14 +1,56 @@
 [
   {
+    "id": "736bcfb92a8c",
+    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T01:08:47Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "points": 59,
+    "path": "news/2026/11/30/736bcfb92a8c-researchers-make-ai-text-generation-up-to-7-5x-faster-withou.md"
+  },
+  {
+    "id": "91464efd3664",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T00:53:27Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "points": 100,
+    "path": "news/2026/11/30/91464efd3664-nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-fo.md"
+  },
+  {
+    "id": "59e083d4ab06",
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T23:39:37Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Claude and I found a dwarf planet candidate",
+    "points": 226,
+    "path": "news/2026/11/29/59e083d4ab06-claude-and-i-found-a-dwarf-planet-candidate.md"
+  },
+  {
     "id": "228896019251",
     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
     "source": "hackernews",
     "publishedAt": "2026-11-29T21:46:02Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-    "points": 175,
+    "points": 286,
     "path": "news/2026/11/29/228896019251-mit-cryptography-workshop-had-a-panel-on-understanding-the-a.md"
   },
   {
@@ -18,9 +60,9 @@
     "source": "hackernews",
     "publishedAt": "2026-11-29T19:54:02Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "points": 119,
+    "points": 323,
     "path": "news/2026/11/29/090d8ba26feb-anthropic-has-made-a-major-breakthrough-in-theoretical-crypt.md"
   },
   {
@@ -30,9 +72,9 @@
     "source": "hackernews",
     "publishedAt": "2026-11-29T17:12:02Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "points": 177,
+    "points": 210,
     "path": "news/2026/11/29/e83e3f33e3f5-trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-p.md"
   },
   {
@@ -47,7 +89,7 @@
     ],
     "importance": 3,
     "summary": "Google account banned due to Gemini usage",
-    "points": 550,
+    "points": 566,
     "path": "news/2026/11/29/4950e643e6de-google-account-banned-due-to-gemini-usage.md"
   },
   {
@@ -61,7 +103,7 @@
     ],
     "importance": 2,
     "summary": "Crowdsourcing AI Agents to Solve P Equals NP",
-    "points": 92,
+    "points": 93,
     "path": "news/2026/11/29/3289ff63ea3c-crowdsourcing-ai-agents-to-solve-p-equals-np.md"
   },
   {
@@ -75,7 +117,7 @@
     ],
     "importance": 2,
     "summary": "Evidence Claude silently degrades output, instructed to hide it from the user",
-    "points": 70,
+    "points": 73,
     "path": "news/2026/11/29/42da8744f9a5-evidence-claude-silently-degrades-output-instructed-to-hide-.md"
   },
   {
@@ -101,7 +143,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-    "points": 74,
+    "points": 75,
     "path": "news/2026/11/28/02b30e3c1800-character-ai-bankruptcy-auctions-21m-users-private-conversat.md"
   },
   {
@@ -113,7 +155,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes every job who will buy things?",
-    "points": 66,
+    "points": 67,
     "path": "news/2026/11/28/a2d076bc663e-if-ai-takes-every-job-who-will-buy-things.md"
   },
   {
@@ -125,7 +167,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Physics Breakthrough Simulator",
-    "points": 186,
+    "points": 187,
     "path": "news/2026/11/28/7894c64dc70e-physics-breakthrough-simulator.md"
   },
   {
@@ -165,7 +207,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 179,
+    "points": 181,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -180,7 +222,7 @@
     ],
     "importance": 3,
     "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "points": 318,
+    "points": 319,
     "path": "news/2026/11/28/699839fb3828-gguf-llm-models-with-hidden-malware-on-hugging-face-reached-.md"
   },
   {
@@ -194,7 +236,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 981,
+    "points": 986,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
@@ -206,7 +248,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "points": 232,
+    "points": 234,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
   },
   {
@@ -218,7 +260,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Source Control from Hell",
-    "points": 102,
+    "points": 103,
     "path": "news/2026/11/27/93b83a445340-source-control-from-hell.md"
   },
   {
@@ -244,7 +286,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "points": 88,
+    "points": 89,
     "path": "news/2026/11/27/c6ad98147159-prospero-bloat-free-native-ai-coding-harness-with-imgui.md"
   },
   {
@@ -272,7 +314,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: DragDropMath – Learn math by feel",
-    "points": 175,
+    "points": 177,
     "path": "news/2026/11/27/6f522ca9ee99-show-hn-dragdropmath-learn-math-by-feel.md"
   },
   {
@@ -312,7 +354,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "points": 426,
+    "points": 427,
     "path": "news/2026/11/27/d0c7a2169488-show-hn-bouncemarket-a-live-prediction-market-game-for-a-bou.md"
   },
   {
@@ -356,7 +398,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaging ML research tasks?",
-    "points": 813,
+    "points": 818,
     "path": "news/2026/11/27/b645d71050c8-claude-sabotaging-ml-research-tasks.md"
   },
   {

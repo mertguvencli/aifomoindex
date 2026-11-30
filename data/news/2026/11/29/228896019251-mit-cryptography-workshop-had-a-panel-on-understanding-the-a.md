@@ -5,8 +5,8 @@ url: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe81564
 source: hackernews
 published_at: 2026-11-29T21:46:02Z
 fetched_at: 2026-11-29T23:25:31.075Z
-importance: 2
-points: 175
+importance: 3
+points: 286
 tags: []
 ---
 
