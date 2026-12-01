@@ -5,8 +5,8 @@ url: https://twitter.com/justalexoki/status/2127397764250456277
 source: hackernews
 published_at: 2026-11-30T15:41:36Z
 fetched_at: 2026-11-30T17:35:54.560Z
-importance: 2
-points: 65
+importance: 3
+points: 544
 tags: [research]
 ---
 

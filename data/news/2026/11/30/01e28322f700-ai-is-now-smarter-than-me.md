@@ -5,8 +5,8 @@ url: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-
 source: hackernews
 published_at: 2026-11-30T12:56:40Z
 fetched_at: 2026-11-30T17:35:54.560Z
-importance: 2
-points: 78
+importance: 3
+points: 235
 tags: []
 ---
 

@@ -1,5 +1,134 @@
 [
   {
+    "id": "9dc569750c7c",
+    "title": "GPT-6 Astra sabotages AI safety efforts",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-01T00:22:15Z",
+    "tags": [
+      "model",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "GPT-6 Astra sabotages AI safety efforts",
+    "points": 88,
+    "path": "news/2026/12/01/9dc569750c7c-gpt-6-astra-sabotages-ai-safety-efforts.md"
+  },
+  {
+    "id": "bb047c710046",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T23:00:42Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "points": 245,
+    "path": "news/2026/11/30/bb047c710046-galactic-quasi-polynomial-quantum-algorithms-for-integral-an.md"
+  },
+  {
+    "id": "35b3e4ba8375",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T22:55:32Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "points": 577,
+    "path": "news/2026/11/30/35b3e4ba8375-initial-assessment-of-anthropic-s-findings-on-lattice-crypto.md"
+  },
+  {
+    "id": "1e02a6387283",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "url": "https://bel.belfortlabs.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T22:27:19Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "points": 145,
+    "path": "news/2026/11/30/1e02a6387283-homomorphic-encrypted-llama-3-1-8b-at-1-7-tokens-per-second.md"
+  },
+  {
+    "id": "10d2162787d2",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "huggingface",
+    "publishedAt": "2026-11-30T22:15:02.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "State of Open Source on Hugging Face: Fall 2026",
+    "path": "news/2026/11/30/10d2162787d2-state-of-open-source-on-hugging-face-fall-2026.md"
+  },
+  {
+    "id": "bdaeabf52eaf",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T19:48:01Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "CrowdGPT – A Collaboratively Trained AI",
+    "points": 424,
+    "path": "news/2026/11/30/bdaeabf52eaf-crowdgpt-a-collaboratively-trained-ai.md"
+  },
+  {
+    "id": "ce0c388e79cf",
+    "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T18:46:45Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+    "points": 55,
+    "path": "news/2026/11/30/ce0c388e79cf-anthropic-to-announce-it-cracked-quantum-resistant-ml-kem-en.md"
+  },
+  {
+    "id": "5f8b02eab42e",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T18:11:45Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "points": 213,
+    "path": "news/2026/11/30/5f8b02eab42e-doordash-reduced-llm-search-costs-by-98-without-losing-accur.md"
+  },
+  {
+    "id": "6fbaa0fcc3c4",
+    "title": "How we got RCE in ARTEX",
+    "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T17:30:06Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "How we got RCE in ARTEX",
+    "points": 82,
+    "path": "news/2026/11/30/6fbaa0fcc3c4-how-we-got-rce-in-artex.md"
+  },
+  {
+    "id": "af6f245f558b",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "source": "googleai",
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "How agents are reshaping software engineering",
+    "path": "news/2026/11/30/af6f245f558b-how-agents-are-reshaping-software-engineering.md"
+  },
+  {
     "id": "b0781d4fb6cf",
     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
     "url": "https://huggingface.co/blog/allenai/olmicro",
@@ -15,6 +144,18 @@
     "path": "news/2026/11/30/b0781d4fb6cf-introducing-olmicro-small-efficient-hybrid-models-built-in-t.md"
   },
   {
+    "id": "6e076465e985",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T15:52:05Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "points": 156,
+    "path": "news/2026/11/30/6e076465e985-us-public-sector-cyberdefenders-can-find-vulnerabilities-wit.md"
+  },
+  {
     "id": "7e71db0ab743",
     "title": "Cryptanalytic result from Anthropic: paper title leaked",
     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
@@ -23,9 +164,9 @@
     "tags": [
       "research"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Cryptanalytic result from Anthropic: paper title leaked",
-    "points": 65,
+    "points": 544,
     "path": "news/2026/11/30/7e71db0ab743-cryptanalytic-result-from-anthropic-paper-title-leaked.md"
   },
   {
@@ -71,6 +212,18 @@
     "path": "news/2026/11/30/08fba4038b5b-autofa-towards-targeted-ai-improvement.md"
   },
   {
+    "id": "7137582ce07d",
+    "title": "We Must Pace the Frontier, Part 2",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T13:35:52Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "We Must Pace the Frontier, Part 2",
+    "points": 478,
+    "path": "news/2026/11/30/7137582ce07d-we-must-pace-the-frontier-part-2.md"
+  },
+  {
     "id": "e392661cfcef",
     "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
     "url": "https://weights-as-code.pages.dev/",
@@ -81,7 +234,7 @@
     ],
     "importance": 3,
     "summary": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-    "points": 344,
+    "points": 508,
     "path": "news/2026/11/30/e392661cfcef-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-c.md"
   },
   {
@@ -91,9 +244,9 @@
     "source": "hackernews",
     "publishedAt": "2026-11-30T12:56:40Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "AI is Now Smarter than Me",
-    "points": 78,
+    "points": 235,
     "path": "news/2026/11/30/01e28322f700-ai-is-now-smarter-than-me.md"
   },
   {
@@ -107,7 +260,7 @@
     ],
     "importance": 3,
     "summary": "People report Claude sabotages any ML-related projects/tasks",
-    "points": 795,
+    "points": 1058,
     "path": "news/2026/11/30/4c4466c2a30f-people-report-claude-sabotages-any-ml-related-projects-tasks.md"
   },
   {
@@ -122,7 +275,7 @@
     ],
     "importance": 2,
     "summary": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-    "points": 52,
+    "points": 100,
     "path": "news/2026/11/30/2210879ee56d-open-source-gpu-first-em-simulation-and-automated-meshing-fo.md"
   },
   {
@@ -152,6 +305,48 @@
     "path": "news/2026/11/30/6852b0c2f676-edge-ai-in-wonderland.md"
   },
   {
+    "id": "ca0c2ff71fe8",
+    "title": "AWS Launches Quick Docs, Sheets and Slides",
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T09:02:38Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "AWS Launches Quick Docs, Sheets and Slides",
+    "points": 52,
+    "path": "news/2026/11/30/ca0c2ff71fe8-aws-launches-quick-docs-sheets-and-slides.md"
+  },
+  {
+    "id": "c342853d324f",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "openai",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Netomi unlocks the agentic web for the enterprise",
+    "path": "news/2026/11/30/c342853d324f-netomi-unlocks-the-agentic-web-for-the-enterprise.md"
+  },
+  {
+    "id": "97ea772b753e",
+    "title": "Google CEO promises to review Gemini-related Google account bans",
+    "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T05:12:15Z",
+    "tags": [
+      "model",
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Google CEO promises to review Gemini-related Google account bans",
+    "points": 57,
+    "path": "news/2026/11/30/97ea772b753e-google-ceo-promises-to-review-gemini-related-google-account-.md"
+  },
+  {
     "id": "736bcfb92a8c",
     "title": "Researchers make AI text generation up to 7.5x faster without changing output",
     "url": "https://arxiv.org/abs/2611.33896",
@@ -176,8 +371,31 @@
     ],
     "importance": 3,
     "summary": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "points": 260,
+    "points": 285,
     "path": "news/2026/11/30/91464efd3664-nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-fo.md"
+  },
+  {
+    "id": "ed36a6f663dd",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "openai",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "People must remain in control of the future",
+    "points": 225,
+    "path": "news/2026/11/30/ed36a6f663dd-people-must-remain-in-control-of-the-future.md"
+  },
+  {
+    "id": "a435f3dde9cf",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "openai",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "path": "news/2026/11/30/a435f3dde9cf-smart-biz-it-builds-a-cyber-coach-for-small-businesses-with-.md"
   },
   {
     "id": "59e083d4ab06",
@@ -190,7 +408,7 @@
     ],
     "importance": 3,
     "summary": "Claude and I found a dwarf planet candidate",
-    "points": 482,
+    "points": 523,
     "path": "news/2026/11/29/59e083d4ab06-claude-and-i-found-a-dwarf-planet-candidate.md"
   },
   {
@@ -214,8 +432,23 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "points": 598,
+    "points": 643,
     "path": "news/2026/11/29/090d8ba26feb-anthropic-has-made-a-major-breakthrough-in-theoretical-crypt.md"
+  },
+  {
+    "id": "5bf880759467",
+    "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+    "url": "https://twitter.com/edandersen/status/2127012038471987306",
+    "source": "hackernews",
+    "publishedAt": "2026-11-29T19:27:42Z",
+    "tags": [
+      "model",
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+    "points": 51,
+    "path": "news/2026/11/29/5bf880759467-leaked-gemini-api-key-could-lead-to-entire-google-account-su.md"
   },
   {
     "id": "e83e3f33e3f5",
@@ -226,7 +459,7 @@
     "tags": [],
     "importance": 3,
     "summary": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-    "points": 249,
+    "points": 254,
     "path": "news/2026/11/29/e83e3f33e3f5-trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-p.md"
   },
   {
@@ -241,7 +474,7 @@
     ],
     "importance": 3,
     "summary": "Google account banned due to Gemini usage",
-    "points": 593,
+    "points": 595,
     "path": "news/2026/11/29/4950e643e6de-google-account-banned-due-to-gemini-usage.md"
   },
   {
@@ -269,7 +502,7 @@
     ],
     "importance": 2,
     "summary": "Evidence Claude silently degrades output, instructed to hide it from the user",
-    "points": 75,
+    "points": 76,
     "path": "news/2026/11/29/42da8744f9a5-evidence-claude-silently-degrades-output-instructed-to-hide-.md"
   },
   {
@@ -331,7 +564,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI Isn't That Dangerous",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/11/28/3e17c6c5b132-ai-isn-t-that-dangerous.md"
   },
   {
@@ -359,7 +592,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "points": 188,
+    "points": 189,
     "path": "news/2026/11/28/3943e7576c93-show-hn-luciole-mono-terminal-font-designed-for-legibility.md"
   },
   {
@@ -388,7 +621,7 @@
     ],
     "importance": 3,
     "summary": "Claude Code sabotage: preliminary benchmarking",
-    "points": 995,
+    "points": 997,
     "path": "news/2026/11/28/82d791fb8b44-claude-code-sabotage-preliminary-benchmarking.md"
   },
   {
