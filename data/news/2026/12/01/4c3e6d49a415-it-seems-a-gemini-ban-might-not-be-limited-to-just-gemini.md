@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-01T08:57:09Z
 fetched_at: 2026-12-02T09:36:09.570Z
 importance: 2
-points: 69
+points: 75
 tags: [model, policy]
 ---
 

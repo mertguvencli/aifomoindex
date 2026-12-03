@@ -1,5 +1,349 @@
 [
   {
+    "id": "1a9955bd3dee",
+    "title": "Anatomy of an AI Kill Chain",
+    "url": "https://ai-killchain.airwars.org",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T08:18:38Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Anatomy of an AI Kill Chain",
+    "points": 333,
+    "path": "news/2026/12/03/1a9955bd3dee-anatomy-of-an-ai-kill-chain.md"
+  },
+  {
+    "id": "cbe7fe7c43bf",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "huggingface",
+    "publishedAt": "2026-12-03T05:01:31.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "path": "news/2026/12/03/cbe7fe7c43bf-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms.md"
+  },
+  {
+    "id": "bb07574c647f",
+    "title": "Sanders Declares a National Emergency on AI",
+    "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T01:34:12Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Sanders Declares a National Emergency on AI",
+    "points": 52,
+    "path": "news/2026/12/03/bb07574c647f-sanders-declares-a-national-emergency-on-ai.md"
+  },
+  {
+    "id": "e7398d2446d8",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T21:26:00Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "points": 895,
+    "path": "news/2026/12/02/e7398d2446d8-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-a.md"
+  },
+  {
+    "id": "89948834ef1a",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T20:28:54Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 3,
+    "summary": "Anthropic and OpenAI should release their secret internal models",
+    "points": 801,
+    "path": "news/2026/12/02/89948834ef1a-anthropic-and-openai-should-release-their-secret-internal-mo.md"
+  },
+  {
+    "id": "b29cd02dde08",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "openai",
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The demand for frontier intelligence",
+    "path": "news/2026/12/02/b29cd02dde08-the-demand-for-frontier-intelligence.md"
+  },
+  {
+    "id": "cb268dfcb2ff",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "openai",
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "path": "news/2026/12/02/cb268dfcb2ff-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot.md"
+  },
+  {
+    "id": "3dcb6ae8df63",
+    "title": "AI adoption is an org design problem",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T18:22:32Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI adoption is an org design problem",
+    "points": 177,
+    "path": "news/2026/12/02/3dcb6ae8df63-ai-adoption-is-an-org-design-problem.md"
+  },
+  {
+    "id": "8ff195f91ea5",
+    "title": "The end of freelance web development",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T18:00:41Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "The end of freelance web development",
+    "points": 559,
+    "path": "news/2026/12/02/8ff195f91ea5-the-end-of-freelance-web-development.md"
+  },
+  {
+    "id": "8914fd3ef0b5",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T17:13:01Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Gemini 4 Live and Gemini 4 Live Translate",
+    "points": 128,
+    "path": "news/2026/12/02/8914fd3ef0b5-gemini-4-live-and-gemini-4-live-translate.md"
+  },
+  {
+    "id": "52fb9cfc2eb6",
+    "title": "SubQSavant: 4M Context Window LLM",
+    "url": "https://subq.ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T16:21:27Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "SubQSavant: 4M Context Window LLM",
+    "points": 57,
+    "path": "news/2026/12/02/52fb9cfc2eb6-subqsavant-4m-context-window-llm.md"
+  },
+  {
+    "id": "62473773bf69",
+    "title": "AI 'prepping' for the medium term",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T16:04:33Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI 'prepping' for the medium term",
+    "points": 161,
+    "path": "news/2026/12/02/62473773bf69-ai-prepping-for-the-medium-term.md"
+  },
+  {
+    "id": "b63be8ae138d",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "huggingface",
+    "publishedAt": "2026-12-02T15:59:23.000Z",
+    "tags": [
+      "tool",
+      "product",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "path": "news/2026/12/02/b63be8ae138d-introducing-molmoweb-2-advancing-open-visual-web-agents-with.md"
+  },
+  {
+    "id": "332cd10de9a8",
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T15:51:19Z",
+    "tags": [
+      "model",
+      "opensource",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "points": 99,
+    "path": "news/2026/12/02/332cd10de9a8-show-hn-warpspec-tla-model-checking-on-a-gpu-4-600-faster-th.md"
+  },
+  {
+    "id": "6a6969e8ddaf",
+    "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+    "url": "https://pryzmera.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T15:27:15Z",
+    "tags": [
+      "opensource",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+    "points": 155,
+    "path": "news/2026/12/02/6a6969e8ddaf-show-hn-pryzmera-fast-pdf-viewer-fully-rendering-on-the-gpu.md"
+  },
+  {
+    "id": "8d911eb36001",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "huggingface",
+    "publishedAt": "2026-12-02T15:06:47.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "path": "news/2026/12/02/8d911eb36001-eva-bench-goes-multilingual-what-english-scores-don-t-tell-y.md"
+  },
+  {
+    "id": "aa4160a32ba6",
+    "title": "Remix the Holiday Classics on Suno",
+    "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+    "source": "suno",
+    "publishedAt": "2026-12-02T15:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Remix the Holiday Classics on Suno",
+    "path": "news/2026/12/02/aa4160a32ba6-remix-the-holiday-classics-on-suno.md"
+  },
+  {
+    "id": "9a9ec8024826",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T14:48:05Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 3,
+    "summary": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "points": 231,
+    "path": "news/2026/12/02/9a9ec8024826-gamemaker-adopts-godot-s-ai-policy-hoping-to-establish-consi.md"
+  },
+  {
+    "id": "a2413fa2bc00",
+    "title": "50 Million Boxes Unloaded and Counting",
+    "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+    "source": "bostondynamics",
+    "publishedAt": "2026-12-02T14:43:57.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "50 Million Boxes Unloaded and Counting",
+    "path": "news/2026/12/02/a2413fa2bc00-50-million-boxes-unloaded-and-counting.md"
+  },
+  {
+    "id": "0cf6ad0d8f69",
+    "title": "Objections to \"AI\"",
+    "url": "https://eugenrochko.com/robots",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T14:34:39Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Objections to \"AI\"",
+    "points": 487,
+    "path": "news/2026/12/02/0cf6ad0d8f69-objections-to-ai.md"
+  },
+  {
+    "id": "7741a74a0ba6",
+    "title": "The bitter lesson ate your AI factory",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T11:52:13Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "The bitter lesson ate your AI factory",
+    "points": 391,
+    "path": "news/2026/12/02/7741a74a0ba6-the-bitter-lesson-ate-your-ai-factory.md"
+  },
+  {
+    "id": "9a07e4e8480c",
+    "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+    "url": "https://bfl.ai/blog/textur1-graswald",
+    "source": "bfl",
+    "publishedAt": "2026-12-02T11:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+    "path": "news/2026/12/02/9a07e4e8480c-how-flux-holds-a-garment-s-detail-announcing-textur-1-with-g.md"
+  },
+  {
+    "id": "f428fd236726",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "source": "mistral",
+    "publishedAt": "2026-12-02T10:46:44.258Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "path": "news/2026/12/02/f428fd236726-keyrings-and-textorca-a-diversity-preserving-distortion-free.md"
+  },
+  {
+    "id": "6ceb81f63199",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "source": "mistral",
+    "publishedAt": "2026-12-02T10:43:32.758Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Content authenticity and detection tools for generative AI transparency",
+    "path": "news/2026/12/02/6ceb81f63199-content-authenticity-and-detection-tools-for-generative-ai-t.md"
+  },
+  {
+    "id": "d357ce354991",
+    "title": "Navigating Stanisław Lem",
+    "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T08:49:30Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Navigating Stanisław Lem",
+    "points": 110,
+    "path": "news/2026/12/02/d357ce354991-navigating-stanis-aw-lem.md"
+  },
+  {
+    "id": "5bd1befd09e0",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "openai",
+    "publishedAt": "2026-12-02T08:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Joint statement on transition to post-quantum cryptography",
+    "points": 409,
+    "path": "news/2026/12/02/5bd1befd09e0-joint-statement-on-transition-to-post-quantum-cryptography.md"
+  },
+  {
+    "id": "aebbfcc22f9e",
+    "title": "GLM 5.4 is now available on Mistral Cloud",
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "source": "mistral",
+    "publishedAt": "2026-12-02T05:19:19.436Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "GLM 5.4 is now available on Mistral Cloud",
+    "path": "news/2026/12/02/aebbfcc22f9e-glm-5-4-is-now-available-on-mistral-cloud.md"
+  },
+  {
     "id": "e9d4642a1f7c",
     "title": "Code-driven AI illustrations are more useful than images from image models",
     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -10,8 +354,83 @@
     ],
     "importance": 3,
     "summary": "Code-driven AI illustrations are more useful than images from image models",
-    "points": 209,
+    "points": 454,
     "path": "news/2026/12/02/e9d4642a1f7c-code-driven-ai-illustrations-are-more-useful-than-images-fro.md"
+  },
+  {
+    "id": "1e64b36b869d",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "openai",
+    "publishedAt": "2026-12-02T01:05:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "path": "news/2026/12/02/1e64b36b869d-openai-and-salesforce-expand-partnership-to-bring-salesforce.md"
+  },
+  {
+    "id": "29451cfad35c",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "source": "openai",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "path": "news/2026/12/02/29451cfad35c-how-godaddy-brings-openai-daybreak-into-everyday-security-wo.md"
+  },
+  {
+    "id": "b0b0d8a03e09",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "source": "openai",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Momentic builds software tests that adapt as products change",
+    "path": "news/2026/12/02/b0b0d8a03e09-momentic-builds-software-tests-that-adapt-as-products-change.md"
+  },
+  {
+    "id": "02aec8b53abe",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "openai",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Bringing dots to more people in ChatGPT",
+    "path": "news/2026/12/02/02aec8b53abe-bringing-dots-to-more-people-in-chatgpt.md"
+  },
+  {
+    "id": "8fe571ad384e",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "source": "huggingface",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Voice Code Bench joins the Open ASR Leaderboard",
+    "path": "news/2026/12/02/8fe571ad384e-voice-code-bench-joins-the-open-asr-leaderboard.md"
+  },
+  {
+    "id": "4c2c7dfad467",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "source": "anthropic",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Joint statement on transition to post-quantum cryptography",
+    "points": 58,
+    "path": "news/2026/12/02/4c2c7dfad467-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
     "id": "aefb1c923428",
@@ -24,7 +443,7 @@
     ],
     "importance": 3,
     "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "points": 242,
+    "points": 303,
     "path": "news/2026/12/01/aefb1c923428-cellgemma-predicting-cell-responses-to-help-accelerate-cance.md"
   },
   {
@@ -73,7 +492,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "points": 399,
+    "points": 460,
     "path": "news/2026/12/01/f703f48cf0eb-claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost.md"
   },
   {
@@ -114,7 +533,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic suspended us in the busiest week of the year",
-    "points": 469,
+    "points": 506,
     "path": "news/2026/12/01/90d01c48af2c-anthropic-suspended-us-in-the-busiest-week-of-the-year.md"
   },
   {
@@ -126,7 +545,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Cryptopocalypse",
-    "points": 606,
+    "points": 767,
     "path": "news/2026/12/01/beba7e355510-cryptopocalypse.md"
   },
   {
@@ -140,7 +559,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-    "points": 60,
+    "points": 66,
     "path": "news/2026/12/01/b3921273fb74-show-hn-gomodel-an-open-source-ai-gateway-litellm-alternativ.md"
   },
   {
@@ -152,7 +571,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Squashfs: Fix a lot of AI issues and AI style issues",
-    "points": 218,
+    "points": 240,
     "path": "news/2026/12/01/785781b94028-squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues.md"
   },
   {
@@ -178,7 +597,7 @@
     ],
     "importance": 2,
     "summary": "It seems a Gemini ban might not be limited to just Gemini",
-    "points": 69,
+    "points": 75,
     "path": "news/2026/12/01/4c3e6d49a415-it-seems-a-gemini-ban-might-not-be-limited-to-just-gemini.md"
   },
   {
@@ -193,7 +612,7 @@
     ],
     "importance": 3,
     "summary": "Hetzner Inference API",
-    "points": 541,
+    "points": 563,
     "path": "news/2026/12/01/57999e94e6d9-hetzner-inference-api.md"
   },
   {
@@ -208,7 +627,7 @@
     ],
     "importance": 2,
     "summary": "From one Claude Code session to a team of agents",
-    "points": 59,
+    "points": 62,
     "path": "news/2026/12/01/300710d36eb1-from-one-claude-code-session-to-a-team-of-agents.md"
   },
   {
@@ -247,7 +666,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-    "points": 804,
+    "points": 809,
     "path": "news/2026/11/30/35b3e4ba8375-initial-assessment-of-anthropic-s-findings-on-lattice-crypto.md"
   },
   {
@@ -261,7 +680,7 @@
     ],
     "importance": 3,
     "summary": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-    "points": 258,
+    "points": 262,
     "path": "news/2026/11/30/1e02a6387283-homomorphic-encrypted-llama-3-1-8b-at-1-7-tokens-per-second.md"
   },
   {
@@ -286,7 +705,7 @@
     "tags": [],
     "importance": 3,
     "summary": "CrowdGPT – A Collaboratively Trained AI",
-    "points": 592,
+    "points": 596,
     "path": "news/2026/11/30/bdaeabf52eaf-crowdgpt-a-collaboratively-trained-ai.md"
   },
   {
@@ -298,7 +717,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
-    "points": 55,
+    "points": 56,
     "path": "news/2026/11/30/ce0c388e79cf-anthropic-to-announce-it-cracked-quantum-resistant-ml-kem-en.md"
   },
   {
@@ -312,8 +731,22 @@
     ],
     "importance": 3,
     "summary": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "points": 264,
+    "points": 266,
     "path": "news/2026/11/30/5f8b02eab42e-doordash-reduced-llm-search-costs-by-98-without-losing-accur.md"
+  },
+  {
+    "id": "d44681301522",
+    "title": "Compare AI models side by side in a spreadsheet format",
+    "url": "https://gentable.ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-11-30T17:47:14Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Compare AI models side by side in a spreadsheet format",
+    "points": 51,
+    "path": "news/2026/11/30/d44681301522-compare-ai-models-side-by-side-in-a-spreadsheet-format.md"
   },
   {
     "id": "6fbaa0fcc3c4",
@@ -324,7 +757,7 @@
     "tags": [],
     "importance": 2,
     "summary": "How we got RCE in ARTEX",
-    "points": 89,
+    "points": 92,
     "path": "news/2026/11/30/6fbaa0fcc3c4-how-we-got-rce-in-artex.md"
   },
   {
@@ -392,7 +825,7 @@
     ],
     "importance": 3,
     "summary": "Cryptanalytic result from Anthropic: paper title leaked",
-    "points": 558,
+    "points": 559,
     "path": "news/2026/11/30/e60770b54d0a-cryptanalytic-result-from-anthropic-paper-title-leaked.md"
   },
   {
@@ -609,7 +1042,7 @@
     "tags": [],
     "importance": 3,
     "summary": "People must remain in control of the future",
-    "points": 309,
+    "points": 311,
     "path": "news/2026/11/30/ed36a6f663dd-people-must-remain-in-control-of-the-future.md"
   },
   {
@@ -2863,6 +3296,20 @@
     "importance": 2,
     "summary": "Introducing Gemini 4 Neon",
     "path": "news/2026/11/18/fd9bebbff7e6-introducing-gemini-4-neon.md"
+  },
+  {
+    "id": "a946de570e77",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "source": "deepmind",
+    "publishedAt": "2026-11-18T21:35:43.000Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "path": "news/2026/11/18/a946de570e77-introducing-gemini-4-live-gemini-4-live-translate.md"
   },
   {
     "id": "be0aed2f5105",
