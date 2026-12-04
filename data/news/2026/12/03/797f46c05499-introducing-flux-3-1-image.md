@@ -6,7 +6,7 @@ source: bfl
 published_at: 2026-12-03T00:00:00.000Z
 fetched_at: 2026-12-04T09:20:41.282Z
 importance: 2
-points: 147
+points: 179
 tags: [product]
 ---
 

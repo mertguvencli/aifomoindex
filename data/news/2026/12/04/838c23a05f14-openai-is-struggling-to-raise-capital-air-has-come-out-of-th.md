@@ -5,8 +5,8 @@ url: https://futurism.com/artificial-intelligence/openai-financial-trouble
 source: hackernews
 published_at: 2026-12-04T04:14:12Z
 fetched_at: 2026-12-04T09:20:41.282Z
-importance: 2
-points: 186
+importance: 3
+points: 344
 tags: [funding]
 ---
 

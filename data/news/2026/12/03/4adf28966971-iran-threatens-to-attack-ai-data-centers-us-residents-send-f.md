@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-03T00:23:12Z
 fetched_at: 2026-12-04T09:20:41.282Z
 importance: 2
-points: 52
+points: 54
 tags: [infra]
 ---
 

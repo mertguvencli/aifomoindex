@@ -1,14 +1,128 @@
 [
   {
+    "id": "0c179031d1f4",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T18:03:19Z",
+    "tags": [
+      "model",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Claude still falls for old jailbreak exploits",
+    "points": 128,
+    "path": "news/2026/12/04/0c179031d1f4-claude-still-falls-for-old-jailbreak-exploits.md"
+  },
+  {
+    "id": "4511ddf7ad70",
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T16:33:53Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The spectrum between coding and vibe coding",
+    "points": 63,
+    "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
+  },
+  {
+    "id": "577d91c08063",
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T16:03:19Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "points": 124,
+    "path": "news/2026/12/04/577d91c08063-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-.md"
+  },
+  {
+    "id": "98356b0beb3c",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T16:00:11Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "points": 472,
+    "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
+  },
+  {
+    "id": "7dd96501f27b",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "openai",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Expanding AI access for California’s public servants",
+    "path": "news/2026/12/04/7dd96501f27b-expanding-ai-access-for-california-s-public-servants.md"
+  },
+  {
+    "id": "4d233fcb8e86",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "huggingface",
+    "publishedAt": "2026-12-04T15:30:06.000Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Ash: a leading Physical AI model built for the edge",
+    "path": "news/2026/12/04/4d233fcb8e86-ash-a-leading-physical-ai-model-built-for-the-edge.md"
+  },
+  {
+    "id": "6d1fea6f87c6",
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T13:52:04Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "points": 207,
+    "path": "news/2026/12/04/6d1fea6f87c6-fears-over-openai-missing-revenue-targets-prompt-tech-sell-o.md"
+  },
+  {
+    "id": "152ed6b33d22",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T13:35:38Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "points": 475,
+    "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
+  },
+  {
+    "id": "5581b549d9c3",
+    "title": "Got PQC?",
+    "url": "https://www.gotpqc.com",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T11:50:20Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Got PQC?",
+    "points": 257,
+    "path": "news/2026/12/04/5581b549d9c3-got-pqc.md"
+  },
+  {
     "id": "8103cf293751",
     "title": "Intellectual Debt After Generative AI",
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "source": "hackernews",
     "publishedAt": "2026-12-04T07:24:44Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 108,
+    "points": 354,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -20,9 +134,9 @@
     "tags": [
       "funding"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "points": 186,
+    "points": 344,
     "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
   },
   {
@@ -36,7 +150,7 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 674,
+    "points": 945,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
   },
   {
@@ -48,7 +162,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 566,
+    "points": 814,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
@@ -60,9 +174,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Personal Finance in Claude",
-    "points": 163,
+    "points": 201,
     "path": "news/2026/12/04/259ab2eb05b0-personal-finance-in-claude.md"
   },
   {
@@ -88,7 +202,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Redmond WA Police secretly implemented AI mass surveillance",
-    "points": 248,
+    "points": 257,
     "path": "news/2026/12/03/bd343b14b53e-redmond-wa-police-secretly-implemented-ai-mass-surveillance.md"
   },
   {
@@ -102,7 +216,7 @@
     ],
     "importance": 3,
     "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "points": 329,
+    "points": 393,
     "path": "news/2026/12/03/23975f90e815-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.md"
   },
   {
@@ -129,7 +243,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "points": 110,
+    "points": 115,
     "path": "news/2026/12/03/5896c70632a4-goldman-sachs-is-seeing-the-first-signs-of-ai-taking-america.md"
   },
   {
@@ -142,6 +256,18 @@
     "importance": 2,
     "summary": "The latest AI news we announced in November 2026",
     "path": "news/2026/12/03/b609acd62fea-the-latest-ai-news-we-announced-in-november-2026.md"
+  },
+  {
+    "id": "7cee71b21dd0",
+    "title": "Mamdani: You can't just park anywhere you want because you want a slice",
+    "url": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T15:59:52Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Mamdani: You can't just park anywhere you want because you want a slice",
+    "points": 51,
+    "path": "news/2026/12/03/7cee71b21dd0-mamdani-you-can-t-just-park-anywhere-you-want-because-you-wa.md"
   },
   {
     "id": "c86dc9c84cf7",
@@ -169,7 +295,7 @@
     ],
     "importance": 3,
     "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "points": 491,
+    "points": 557,
     "path": "news/2026/12/03/5e91394e5e18-minimax-m4-an-open-weight-natively-multimodal-mixture-of-exp.md"
   },
   {
@@ -183,7 +309,7 @@
     ],
     "importance": 2,
     "summary": "Mistral Crash Dynamics, aka Crashtral",
-    "points": 163,
+    "points": 171,
     "path": "news/2026/12/03/1ccb733e36ad-mistral-crash-dynamics-aka-crashtral.md"
   },
   {
@@ -232,7 +358,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anatomy of an AI Kill Chain",
-    "points": 539,
+    "points": 545,
     "path": "news/2026/12/03/1a9955bd3dee-anatomy-of-an-ai-kill-chain.md"
   },
   {
@@ -245,6 +371,20 @@
     "importance": 2,
     "summary": "Pillsbury is rethinking access to its collective legal knowledge",
     "path": "news/2026/12/03/3e66faa090f5-pillsbury-is-rethinking-access-to-its-collective-legal-knowl.md"
+  },
+  {
+    "id": "a94fb36c5136",
+    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "url": "https://github.com/adriantips/boltossource",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T06:51:12Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "points": 54,
+    "path": "news/2026/12/03/a94fb36c5136-show-hn-custom-x64-86-operating-system-written-from-scratch.md"
   },
   {
     "id": "cbe7fe7c43bf",
@@ -268,7 +408,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Sanders Declares a National Emergency on AI",
-    "points": 57,
+    "points": 58,
     "path": "news/2026/12/03/bb07574c647f-sanders-declares-a-national-emergency-on-ai.md"
   },
   {
@@ -282,7 +422,7 @@
     ],
     "importance": 2,
     "summary": "Iran threatens to attack AI data centers; US residents send facility addresses",
-    "points": 52,
+    "points": 54,
     "path": "news/2026/12/03/4adf28966971-iran-threatens-to-attack-ai-data-centers-us-residents-send-f.md"
   },
   {
@@ -296,7 +436,7 @@
     ],
     "importance": 2,
     "summary": "Introducing FLUX 3.1 Image",
-    "points": 147,
+    "points": 179,
     "path": "news/2026/12/03/797f46c05499-introducing-flux-3-1-image.md"
   },
   {
@@ -319,7 +459,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "points": 988,
+    "points": 992,
     "path": "news/2026/12/02/e7398d2446d8-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-a.md"
   },
   {
@@ -333,7 +473,7 @@
     ],
     "importance": 3,
     "summary": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "points": 220,
+    "points": 270,
     "path": "news/2026/12/02/50ed8f581d0d-man-hooks-up-his-1994-jeep-cherokee-to-chatgpt.md"
   },
   {
@@ -348,7 +488,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic and OpenAI should release their secret internal models",
-    "points": 865,
+    "points": 874,
     "path": "news/2026/12/02/89948834ef1a-anthropic-and-openai-should-release-their-secret-internal-mo.md"
   },
   {
@@ -382,7 +522,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI adoption is an org design problem",
-    "points": 189,
+    "points": 192,
     "path": "news/2026/12/02/3dcb6ae8df63-ai-adoption-is-an-org-design-problem.md"
   },
   {
@@ -394,7 +534,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The end of freelance web development",
-    "points": 619,
+    "points": 624,
     "path": "news/2026/12/02/8ff195f91ea5-the-end-of-freelance-web-development.md"
   },
   {
@@ -420,7 +560,7 @@
     "tags": [],
     "importance": 2,
     "summary": "We moved 1.7 TB off pgvector to our own Rust search engine",
-    "points": 61,
+    "points": 67,
     "path": "news/2026/12/02/0d2660735665-we-moved-1-7-tb-off-pgvector-to-our-own-rust-search-engine.md"
   },
   {
@@ -434,7 +574,7 @@
     ],
     "importance": 2,
     "summary": "SubQSavant: 4M Context Window LLM",
-    "points": 63,
+    "points": 64,
     "path": "news/2026/12/02/52fb9cfc2eb6-subqsavant-4m-context-window-llm.md"
   },
   {
@@ -477,7 +617,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-    "points": 103,
+    "points": 108,
     "path": "news/2026/12/02/332cd10de9a8-show-hn-warpspec-tla-model-checking-on-a-gpu-4-600-faster-th.md"
   },
   {
@@ -492,7 +632,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-    "points": 164,
+    "points": 170,
     "path": "news/2026/12/02/6a6969e8ddaf-show-hn-pryzmera-fast-pdf-viewer-fully-rendering-on-the-gpu.md"
   },
   {
@@ -530,7 +670,7 @@
     ],
     "importance": 3,
     "summary": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "points": 242,
+    "points": 243,
     "path": "news/2026/12/02/9a9ec8024826-gamemaker-adopts-godot-s-ai-policy-hoping-to-establish-consi.md"
   },
   {
@@ -553,7 +693,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Objections to \"AI\"",
-    "points": 494,
+    "points": 497,
     "path": "news/2026/12/02/0cf6ad0d8f69-objections-to-ai.md"
   },
   {
@@ -565,7 +705,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson ate your AI factory",
-    "points": 430,
+    "points": 441,
     "path": "news/2026/12/02/7741a74a0ba6-the-bitter-lesson-ate-your-ai-factory.md"
   },
   {
@@ -614,7 +754,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Navigating Stanisław Lem",
-    "points": 133,
+    "points": 140,
     "path": "news/2026/12/02/d357ce354991-navigating-stanis-aw-lem.md"
   },
   {
@@ -626,7 +766,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 467,
+    "points": 469,
     "path": "news/2026/12/02/5bd1befd09e0-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
@@ -654,7 +794,7 @@
     ],
     "importance": 3,
     "summary": "Code-driven AI illustrations are more useful than images from image models",
-    "points": 465,
+    "points": 469,
     "path": "news/2026/12/02/e9d4642a1f7c-code-driven-ai-illustrations-are-more-useful-than-images-fro.md"
   },
   {
@@ -729,7 +869,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 64,
+    "points": 65,
     "path": "news/2026/12/02/4c2c7dfad467-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
