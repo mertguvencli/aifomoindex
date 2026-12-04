@@ -1,5 +1,229 @@
 [
   {
+    "id": "8103cf293751",
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T07:24:44Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Intellectual Debt After Generative AI",
+    "points": 108,
+    "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
+  },
+  {
+    "id": "838c23a05f14",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T04:14:12Z",
+    "tags": [
+      "funding"
+    ],
+    "importance": 2,
+    "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "points": 186,
+    "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
+  },
+  {
+    "id": "479aad624a0c",
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T02:12:12Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Qwen4-35B-A3B",
+    "points": 674,
+    "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
+  },
+  {
+    "id": "7e2258c27f96",
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T00:55:48Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "I quit big tech to build with AI",
+    "points": 566,
+    "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
+  },
+  {
+    "id": "259ab2eb05b0",
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T00:23:05Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Personal Finance in Claude",
+    "points": 163,
+    "path": "news/2026/12/04/259ab2eb05b0-personal-finance-in-claude.md"
+  },
+  {
+    "id": "5eca8860eaeb",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "source": "huggingface",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "path": "news/2026/12/04/5eca8860eaeb-welcome-qwen-4-cutting-edge-intelligence-on-device.md"
+  },
+  {
+    "id": "bd343b14b53e",
+    "title": "Redmond WA Police secretly implemented AI mass surveillance",
+    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T20:58:47Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Redmond WA Police secretly implemented AI mass surveillance",
+    "points": 248,
+    "path": "news/2026/12/03/bd343b14b53e-redmond-wa-police-secretly-implemented-ai-mass-surveillance.md"
+  },
+  {
+    "id": "23975f90e815",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T20:30:54Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "points": 329,
+    "path": "news/2026/12/03/23975f90e815-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.md"
+  },
+  {
+    "id": "4346a676d698",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "googleai",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "tags": [
+      "model",
+      "tool",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing mid-conversation instructions in the Gemini API",
+    "path": "news/2026/12/03/4346a676d698-introducing-mid-conversation-instructions-in-the-gemini-api.md"
+  },
+  {
+    "id": "5896c70632a4",
+    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+    "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T17:59:50Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+    "points": 110,
+    "path": "news/2026/12/03/5896c70632a4-goldman-sachs-is-seeing-the-first-signs-of-ai-taking-america.md"
+  },
+  {
+    "id": "b609acd62fea",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The latest AI news we announced in November 2026",
+    "path": "news/2026/12/03/b609acd62fea-the-latest-ai-news-we-announced-in-november-2026.md"
+  },
+  {
+    "id": "c86dc9c84cf7",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "huggingface",
+    "publishedAt": "2026-12-03T15:55:32.000Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "path": "news/2026/12/03/c86dc9c84cf7-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v.md"
+  },
+  {
+    "id": "5e91394e5e18",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T15:52:34Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "points": 491,
+    "path": "news/2026/12/03/5e91394e5e18-minimax-m4-an-open-weight-natively-multimodal-mixture-of-exp.md"
+  },
+  {
+    "id": "1ccb733e36ad",
+    "title": "Mistral Crash Dynamics, aka Crashtral",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T14:02:25Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Mistral Crash Dynamics, aka Crashtral",
+    "points": 163,
+    "path": "news/2026/12/03/1ccb733e36ad-mistral-crash-dynamics-aka-crashtral.md"
+  },
+  {
+    "id": "4cb875fa8c03",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "openai",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "path": "news/2026/12/03/4cb875fa8c03-intuit-and-openai-build-nightfalcon-to-secure-complex-workfl.md"
+  },
+  {
+    "id": "f72d1d409366",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "3 Gemini holiday trends — and prompts to try",
+    "path": "news/2026/12/03/f72d1d409366-3-gemini-holiday-trends-and-prompts-to-try.md"
+  },
+  {
+    "id": "945434b71ed2",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "openai",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "How we measure alignment",
+    "path": "news/2026/12/03/945434b71ed2-how-we-measure-alignment.md"
+  },
+  {
     "id": "1a9955bd3dee",
     "title": "Anatomy of an AI Kill Chain",
     "url": "https://ai-killchain.airwars.org",
@@ -8,8 +232,19 @@
     "tags": [],
     "importance": 3,
     "summary": "Anatomy of an AI Kill Chain",
-    "points": 333,
+    "points": 539,
     "path": "news/2026/12/03/1a9955bd3dee-anatomy-of-an-ai-kill-chain.md"
+  },
+  {
+    "id": "3e66faa090f5",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "openai",
+    "publishedAt": "2026-12-03T08:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Pillsbury is rethinking access to its collective legal knowledge",
+    "path": "news/2026/12/03/3e66faa090f5-pillsbury-is-rethinking-access-to-its-collective-legal-knowl.md"
   },
   {
     "id": "cbe7fe7c43bf",
@@ -33,8 +268,47 @@
     "tags": [],
     "importance": 2,
     "summary": "Sanders Declares a National Emergency on AI",
-    "points": 52,
+    "points": 57,
     "path": "news/2026/12/03/bb07574c647f-sanders-declares-a-national-emergency-on-ai.md"
+  },
+  {
+    "id": "4adf28966971",
+    "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T00:23:12Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Iran threatens to attack AI data centers; US residents send facility addresses",
+    "points": 52,
+    "path": "news/2026/12/03/4adf28966971-iran-threatens-to-attack-ai-data-centers-us-residents-send-f.md"
+  },
+  {
+    "id": "797f46c05499",
+    "title": "Introducing FLUX 3.1 Image",
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "source": "bfl",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing FLUX 3.1 Image",
+    "points": 147,
+    "path": "news/2026/12/03/797f46c05499-introducing-flux-3-1-image.md"
+  },
+  {
+    "id": "fdbb46dfdd6e",
+    "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections",
+    "url": "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections",
+    "source": "agility",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections",
+    "path": "news/2026/12/03/fdbb46dfdd6e-asylon-robotics-wins-multi-million-dollar-u-s-air-force-cont.md"
   },
   {
     "id": "e7398d2446d8",
@@ -45,8 +319,22 @@
     "tags": [],
     "importance": 3,
     "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "points": 895,
+    "points": 988,
     "path": "news/2026/12/02/e7398d2446d8-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-a.md"
+  },
+  {
+    "id": "50ed8f581d0d",
+    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T21:04:24Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 3,
+    "summary": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "points": 220,
+    "path": "news/2026/12/02/50ed8f581d0d-man-hooks-up-his-1994-jeep-cherokee-to-chatgpt.md"
   },
   {
     "id": "89948834ef1a",
@@ -60,7 +348,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic and OpenAI should release their secret internal models",
-    "points": 801,
+    "points": 865,
     "path": "news/2026/12/02/89948834ef1a-anthropic-and-openai-should-release-their-secret-internal-mo.md"
   },
   {
@@ -94,7 +382,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI adoption is an org design problem",
-    "points": 177,
+    "points": 189,
     "path": "news/2026/12/02/3dcb6ae8df63-ai-adoption-is-an-org-design-problem.md"
   },
   {
@@ -106,7 +394,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The end of freelance web development",
-    "points": 559,
+    "points": 619,
     "path": "news/2026/12/02/8ff195f91ea5-the-end-of-freelance-web-development.md"
   },
   {
@@ -120,8 +408,20 @@
     ],
     "importance": 2,
     "summary": "Gemini 4 Live and Gemini 4 Live Translate",
-    "points": 128,
+    "points": 132,
     "path": "news/2026/12/02/8914fd3ef0b5-gemini-4-live-and-gemini-4-live-translate.md"
+  },
+  {
+    "id": "0d2660735665",
+    "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+    "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+    "source": "hackernews",
+    "publishedAt": "2026-12-02T17:05:49Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "We moved 1.7 TB off pgvector to our own Rust search engine",
+    "points": 61,
+    "path": "news/2026/12/02/0d2660735665-we-moved-1-7-tb-off-pgvector-to-our-own-rust-search-engine.md"
   },
   {
     "id": "52fb9cfc2eb6",
@@ -134,7 +434,7 @@
     ],
     "importance": 2,
     "summary": "SubQSavant: 4M Context Window LLM",
-    "points": 57,
+    "points": 63,
     "path": "news/2026/12/02/52fb9cfc2eb6-subqsavant-4m-context-window-llm.md"
   },
   {
@@ -146,7 +446,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI 'prepping' for the medium term",
-    "points": 161,
+    "points": 162,
     "path": "news/2026/12/02/62473773bf69-ai-prepping-for-the-medium-term.md"
   },
   {
@@ -177,7 +477,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-    "points": 99,
+    "points": 103,
     "path": "news/2026/12/02/332cd10de9a8-show-hn-warpspec-tla-model-checking-on-a-gpu-4-600-faster-th.md"
   },
   {
@@ -192,7 +492,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-    "points": 155,
+    "points": 164,
     "path": "news/2026/12/02/6a6969e8ddaf-show-hn-pryzmera-fast-pdf-viewer-fully-rendering-on-the-gpu.md"
   },
   {
@@ -230,7 +530,7 @@
     ],
     "importance": 3,
     "summary": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "points": 231,
+    "points": 242,
     "path": "news/2026/12/02/9a9ec8024826-gamemaker-adopts-godot-s-ai-policy-hoping-to-establish-consi.md"
   },
   {
@@ -253,7 +553,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Objections to \"AI\"",
-    "points": 487,
+    "points": 494,
     "path": "news/2026/12/02/0cf6ad0d8f69-objections-to-ai.md"
   },
   {
@@ -265,7 +565,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson ate your AI factory",
-    "points": 391,
+    "points": 430,
     "path": "news/2026/12/02/7741a74a0ba6-the-bitter-lesson-ate-your-ai-factory.md"
   },
   {
@@ -314,7 +614,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Navigating Stanisław Lem",
-    "points": 110,
+    "points": 133,
     "path": "news/2026/12/02/d357ce354991-navigating-stanis-aw-lem.md"
   },
   {
@@ -326,7 +626,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 409,
+    "points": 467,
     "path": "news/2026/12/02/5bd1befd09e0-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
@@ -354,7 +654,7 @@
     ],
     "importance": 3,
     "summary": "Code-driven AI illustrations are more useful than images from image models",
-    "points": 454,
+    "points": 465,
     "path": "news/2026/12/02/e9d4642a1f7c-code-driven-ai-illustrations-are-more-useful-than-images-fro.md"
   },
   {
@@ -429,7 +729,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 58,
+    "points": 64,
     "path": "news/2026/12/02/4c2c7dfad467-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
@@ -443,7 +743,7 @@
     ],
     "importance": 3,
     "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "points": 303,
+    "points": 304,
     "path": "news/2026/12/01/aefb1c923428-cellgemma-predicting-cell-responses-to-help-accelerate-cance.md"
   },
   {
@@ -492,7 +792,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "points": 460,
+    "points": 461,
     "path": "news/2026/12/01/f703f48cf0eb-claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost.md"
   },
   {
@@ -533,7 +833,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic suspended us in the busiest week of the year",
-    "points": 506,
+    "points": 508,
     "path": "news/2026/12/01/90d01c48af2c-anthropic-suspended-us-in-the-busiest-week-of-the-year.md"
   },
   {
@@ -545,7 +845,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Cryptopocalypse",
-    "points": 767,
+    "points": 776,
     "path": "news/2026/12/01/beba7e355510-cryptopocalypse.md"
   },
   {
@@ -571,7 +871,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Squashfs: Fix a lot of AI issues and AI style issues",
-    "points": 240,
+    "points": 243,
     "path": "news/2026/12/01/785781b94028-squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues.md"
   },
   {
@@ -1294,6 +1594,20 @@
     "summary": "Woman evicted after landlord's AI assistant told her she could delay rent",
     "points": 235,
     "path": "news/2026/11/28/37881cc6652c-woman-evicted-after-landlord-s-ai-assistant-told-her-she-cou.md"
+  },
+  {
+    "id": "edaed740a369",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "huggingface",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "tags": [
+      "tool",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Evaluating agents entirely on the Hub",
+    "path": "news/2026/11/28/edaed740a369-evaluating-agents-entirely-on-the-hub.md"
   },
   {
     "id": "93b83a445340",
