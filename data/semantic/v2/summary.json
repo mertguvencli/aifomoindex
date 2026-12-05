@@ -1,11 +1,11 @@
 {
   "protocol": "jev-excerpts-v2",
   "rubricSha256": "a94951ec14bb562a23e21521c39f1b4fc740451957103d0468fa2319b3cf5d6a",
-  "updatedAt": "2026-12-05T04:55:11.682Z",
-  "annotated": 15883,
+  "updatedAt": "2026-12-05T14:48:25.034Z",
+  "annotated": 15886,
   "withExcerpt": 2463,
   "byMode": {
-    "crawl": 1235,
+    "crawl": 1238,
     "backfill": 14648
   },
   "models": [
@@ -14,19 +14,19 @@
   "flagged": 7,
   "relevance": {
     "insufficient": 579,
-    "relevant": 12998,
-    "unrelated": 2306
+    "relevant": 13000,
+    "unrelated": 2307
   },
   "concreteChange": {
-    "commentary": 5638,
-    "insufficient": 1781,
+    "commentary": 5640,
+    "insufficient": 1782,
     "reported": 8464
   },
   "significance": {
-    "insufficient": 5853,
+    "insufficient": 5856,
     "major": 3455,
     "minor": 6575
   },
-  "recordedCostUsd": 0.6336464820000058,
+  "recordedCostUsd": 0.6337651320000058,
   "note": "Headline plus source excerpt; excerpts are not stored. crawl rows are prospective; backfill rows are retrospective, from pages fetched later. No human accuracy benchmark; zero index weight."
 }

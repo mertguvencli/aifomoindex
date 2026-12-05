@@ -5,8 +5,8 @@ url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-dete
 source: hackernews
 published_at: 2026-12-05T01:56:13Z
 fetched_at: 2026-12-05T04:55:11.210Z
-importance: 2
-points: 123
+importance: 3
+points: 228
 tags: []
 ---
 

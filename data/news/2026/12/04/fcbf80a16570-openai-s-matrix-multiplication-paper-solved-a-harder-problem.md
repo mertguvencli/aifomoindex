@@ -5,8 +5,8 @@ url: https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-i
 source: hackernews
 published_at: 2026-12-04T22:01:24Z
 fetched_at: 2026-12-05T04:55:11.210Z
-importance: 2
-points: 125
+importance: 3
+points: 222
 tags: [research]
 ---
 
