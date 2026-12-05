@@ -5,8 +5,8 @@ url: https://github.com/weavon/weavon
 source: hackernews
 published_at: 2026-12-04T16:03:19Z
 fetched_at: 2026-12-04T19:58:42.011Z
-importance: 2
-points: 124
+importance: 3
+points: 247
 tags: [opensource]
 ---
 

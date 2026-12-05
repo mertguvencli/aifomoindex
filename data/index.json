@@ -1,5 +1,97 @@
 [
   {
+    "id": "3b443485d171",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T01:56:13Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "points": 123,
+    "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
+  },
+  {
+    "id": "5744c98383a2",
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T01:08:51Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "points": 97,
+    "path": "news/2026/12/05/5744c98383a2-openai-math-papers-exotic-four-spheres-smooth-poincar-conjec.md"
+  },
+  {
+    "id": "cb84aa9c14cf",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T00:32:42Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "My OpenAI Dot made a discovery without me asking",
+    "points": 353,
+    "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
+  },
+  {
+    "id": "fcbf80a16570",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T22:01:24Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "points": 125,
+    "path": "news/2026/12/04/fcbf80a16570-openai-s-matrix-multiplication-paper-solved-a-harder-problem.md"
+  },
+  {
+    "id": "b48e79ea5894",
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T20:35:27Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Minimax M4 Benchmarks on Artificial Analysis",
+    "points": 55,
+    "path": "news/2026/12/04/b48e79ea5894-minimax-m4-benchmarks-on-artificial-analysis.md"
+  },
+  {
+    "id": "c95369e8183e",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T19:33:25Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "C64 3D first person game written in assembly by an LLM",
+    "points": 113,
+    "path": "news/2026/12/04/c95369e8183e-c64-3d-first-person-game-written-in-assembly-by-an-llm.md"
+  },
+  {
+    "id": "6e69e73d9436",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T19:32:35Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Measuring model capabilities for pacing the frontier",
+    "points": 159,
+    "path": "news/2026/12/04/6e69e73d9436-measuring-model-capabilities-for-pacing-the-frontier.md"
+  },
+  {
     "id": "0c179031d1f4",
     "title": "Claude still falls for old jailbreak exploits",
     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -9,9 +101,9 @@
       "model",
       "safety"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Claude still falls for old jailbreak exploits",
-    "points": 128,
+    "points": 333,
     "path": "news/2026/12/04/0c179031d1f4-claude-still-falls-for-old-jailbreak-exploits.md"
   },
   {
@@ -23,7 +115,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The spectrum between coding and vibe coding",
-    "points": 63,
+    "points": 172,
     "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
   },
   {
@@ -35,9 +127,9 @@
     "tags": [
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "points": 124,
+    "points": 247,
     "path": "news/2026/12/04/577d91c08063-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-.md"
   },
   {
@@ -49,7 +141,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "points": 472,
+    "points": 825,
     "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
   },
   {
@@ -86,7 +178,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "points": 207,
+    "points": 256,
     "path": "news/2026/12/04/6d1fea6f87c6-fears-over-openai-missing-revenue-targets-prompt-tech-sell-o.md"
   },
   {
@@ -98,7 +190,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "points": 475,
+    "points": 583,
     "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
   },
   {
@@ -110,7 +202,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Got PQC?",
-    "points": 257,
+    "points": 321,
     "path": "news/2026/12/04/5581b549d9c3-got-pqc.md"
   },
   {
@@ -122,7 +214,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 354,
+    "points": 522,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -136,7 +228,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "points": 344,
+    "points": 361,
     "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
   },
   {
@@ -150,7 +242,7 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 945,
+    "points": 976,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
   },
   {
@@ -162,7 +254,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 814,
+    "points": 844,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
@@ -176,7 +268,7 @@
     ],
     "importance": 3,
     "summary": "Personal Finance in Claude",
-    "points": 201,
+    "points": 208,
     "path": "news/2026/12/04/259ab2eb05b0-personal-finance-in-claude.md"
   },
   {
@@ -194,6 +286,19 @@
     "path": "news/2026/12/04/5eca8860eaeb-welcome-qwen-4-cutting-edge-intelligence-on-device.md"
   },
   {
+    "id": "d5586bff1aad",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "openai",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Sierra completes 3 months of work in 2 days with Codex",
+    "path": "news/2026/12/04/d5586bff1aad-sierra-completes-3-months-of-work-in-2-days-with-codex.md"
+  },
+  {
     "id": "bd343b14b53e",
     "title": "Redmond WA Police secretly implemented AI mass surveillance",
     "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
@@ -202,7 +307,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Redmond WA Police secretly implemented AI mass surveillance",
-    "points": 257,
+    "points": 262,
     "path": "news/2026/12/03/bd343b14b53e-redmond-wa-police-secretly-implemented-ai-mass-surveillance.md"
   },
   {
@@ -216,7 +321,7 @@
     ],
     "importance": 3,
     "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "points": 393,
+    "points": 403,
     "path": "news/2026/12/03/23975f90e815-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.md"
   },
   {
@@ -243,8 +348,22 @@
     "tags": [],
     "importance": 2,
     "summary": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-    "points": 115,
+    "points": 116,
     "path": "news/2026/12/03/5896c70632a4-goldman-sachs-is-seeing-the-first-signs-of-ai-taking-america.md"
+  },
+  {
+    "id": "ea140642dfa5",
+    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "url": "https://arktype.io/docs/blog/3.0",
+    "source": "hackernews",
+    "publishedAt": "2026-12-03T17:15:40Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "points": 51,
+    "path": "news/2026/12/03/ea140642dfa5-show-hn-arktype-3-0-set-theoretic-precompiled-ts-validator.md"
   },
   {
     "id": "b609acd62fea",
@@ -266,7 +385,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Mamdani: You can't just park anywhere you want because you want a slice",
-    "points": 51,
+    "points": 52,
     "path": "news/2026/12/03/7cee71b21dd0-mamdani-you-can-t-just-park-anywhere-you-want-because-you-wa.md"
   },
   {
@@ -295,7 +414,7 @@
     ],
     "importance": 3,
     "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "points": 557,
+    "points": 563,
     "path": "news/2026/12/03/5e91394e5e18-minimax-m4-an-open-weight-natively-multimodal-mixture-of-exp.md"
   },
   {
@@ -309,7 +428,7 @@
     ],
     "importance": 2,
     "summary": "Mistral Crash Dynamics, aka Crashtral",
-    "points": 171,
+    "points": 174,
     "path": "news/2026/12/03/1ccb733e36ad-mistral-crash-dynamics-aka-crashtral.md"
   },
   {
@@ -358,7 +477,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anatomy of an AI Kill Chain",
-    "points": 545,
+    "points": 546,
     "path": "news/2026/12/03/1a9955bd3dee-anatomy-of-an-ai-kill-chain.md"
   },
   {
@@ -422,7 +541,7 @@
     ],
     "importance": 2,
     "summary": "Iran threatens to attack AI data centers; US residents send facility addresses",
-    "points": 54,
+    "points": 55,
     "path": "news/2026/12/03/4adf28966971-iran-threatens-to-attack-ai-data-centers-us-residents-send-f.md"
   },
   {
@@ -436,7 +555,7 @@
     ],
     "importance": 2,
     "summary": "Introducing FLUX 3.1 Image",
-    "points": 179,
+    "points": 183,
     "path": "news/2026/12/03/797f46c05499-introducing-flux-3-1-image.md"
   },
   {
@@ -459,7 +578,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "points": 992,
+    "points": 996,
     "path": "news/2026/12/02/e7398d2446d8-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-a.md"
   },
   {
@@ -473,7 +592,7 @@
     ],
     "importance": 3,
     "summary": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "points": 270,
+    "points": 277,
     "path": "news/2026/12/02/50ed8f581d0d-man-hooks-up-his-1994-jeep-cherokee-to-chatgpt.md"
   },
   {
@@ -488,7 +607,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic and OpenAI should release their secret internal models",
-    "points": 874,
+    "points": 877,
     "path": "news/2026/12/02/89948834ef1a-anthropic-and-openai-should-release-their-secret-internal-mo.md"
   },
   {
@@ -522,7 +641,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI adoption is an org design problem",
-    "points": 192,
+    "points": 193,
     "path": "news/2026/12/02/3dcb6ae8df63-ai-adoption-is-an-org-design-problem.md"
   },
   {
@@ -534,7 +653,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The end of freelance web development",
-    "points": 624,
+    "points": 626,
     "path": "news/2026/12/02/8ff195f91ea5-the-end-of-freelance-web-development.md"
   },
   {
@@ -560,7 +679,7 @@
     "tags": [],
     "importance": 2,
     "summary": "We moved 1.7 TB off pgvector to our own Rust search engine",
-    "points": 67,
+    "points": 68,
     "path": "news/2026/12/02/0d2660735665-we-moved-1-7-tb-off-pgvector-to-our-own-rust-search-engine.md"
   },
   {
@@ -617,7 +736,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-    "points": 108,
+    "points": 109,
     "path": "news/2026/12/02/332cd10de9a8-show-hn-warpspec-tla-model-checking-on-a-gpu-4-600-faster-th.md"
   },
   {
@@ -632,7 +751,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-    "points": 170,
+    "points": 174,
     "path": "news/2026/12/02/6a6969e8ddaf-show-hn-pryzmera-fast-pdf-viewer-fully-rendering-on-the-gpu.md"
   },
   {
@@ -705,7 +824,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson ate your AI factory",
-    "points": 441,
+    "points": 444,
     "path": "news/2026/12/02/7741a74a0ba6-the-bitter-lesson-ate-your-ai-factory.md"
   },
   {
@@ -754,7 +873,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Navigating Stanisław Lem",
-    "points": 140,
+    "points": 141,
     "path": "news/2026/12/02/d357ce354991-navigating-stanis-aw-lem.md"
   },
   {
@@ -766,7 +885,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 469,
+    "points": 470,
     "path": "news/2026/12/02/5bd1befd09e0-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
