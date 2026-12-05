@@ -5,8 +5,8 @@ url: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a
 source: hackernews
 published_at: 2026-12-05T04:34:53Z
 fetched_at: 2026-12-05T14:48:24.441Z
-importance: 2
-points: 165
+importance: 3
+points: 205
 tags: []
 ---
 

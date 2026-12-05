@@ -1,14 +1,131 @@
 [
   {
+    "id": "e2b0e5e39def",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T21:20:56Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "points": 111,
+    "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
+  },
+  {
+    "id": "da5cce201bec",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Anthropic is not living up to its ideals",
+    "points": 212,
+    "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
+  },
+  {
+    "id": "e2c29b06b594",
+    "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+    "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T17:04:27Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+    "points": 54,
+    "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
+  },
+  {
+    "id": "415333925118",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T15:38:36Z",
+    "tags": [
+      "model",
+      "tool"
+    ],
+    "importance": 3,
+    "summary": "Mistral Vibe: The coding agent for chonky codebases",
+    "points": 284,
+    "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
+  },
+  {
+    "id": "2ea48ab7c00e",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T15:34:07Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "points": 76,
+    "path": "news/2026/12/05/2ea48ab7c00e-ai-cyberattack-on-the-government-of-canada-has-left-defence-.md"
+  },
+  {
+    "id": "6f826dc815f6",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T14:23:49Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "points": 98,
+    "path": "news/2026/12/05/6f826dc815f6-ai-driven-scam-economy-persuasion-knowledge-consumer-vulnera.md"
+  },
+  {
+    "id": "da462dec4ef6",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T14:04:26Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude refuses to share information on Dario Amodei's wife",
+    "points": 152,
+    "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
+  },
+  {
+    "id": "31a5d4a34c03",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T13:06:08Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "OpenAI mcpfs: MCP Filesystem Tools",
+    "points": 108,
+    "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
+  },
+  {
+    "id": "4f74d0be6288",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "openai",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "points": 89,
+    "path": "news/2026/12/05/4f74d0be6288-joint-statement-from-openai-and-anthropic-on-recent-advances.md"
+  },
+  {
     "id": "bd3b9d155bc1",
     "title": "What broke when I enabled PQC for Git and SSH",
     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
     "source": "hackernews",
     "publishedAt": "2026-12-05T04:34:53Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "What broke when I enabled PQC for Git and SSH",
-    "points": 165,
+    "points": 205,
     "path": "news/2026/12/05/bd3b9d155bc1-what-broke-when-i-enabled-pqc-for-git-and-ssh.md"
   },
   {
@@ -20,7 +137,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 228,
+    "points": 252,
     "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
   },
   {
@@ -44,8 +161,20 @@
     "tags": [],
     "importance": 3,
     "summary": "My OpenAI Dot made a discovery without me asking",
-    "points": 706,
+    "points": 792,
     "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
+  },
+  {
+    "id": "93a73f8c941c",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "anthropic",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "points": 777,
+    "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {
     "id": "fcbf80a16570",
@@ -58,7 +187,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "points": 222,
+    "points": 241,
     "path": "news/2026/12/04/fcbf80a16570-openai-s-matrix-multiplication-paper-solved-a-harder-problem.md"
   },
   {
@@ -72,7 +201,7 @@
     ],
     "importance": 2,
     "summary": "Minimax M4 Benchmarks on Artificial Analysis",
-    "points": 71,
+    "points": 74,
     "path": "news/2026/12/04/b48e79ea5894-minimax-m4-benchmarks-on-artificial-analysis.md"
   },
   {
@@ -86,7 +215,7 @@
     ],
     "importance": 2,
     "summary": "C64 3D first person game written in assembly by an LLM",
-    "points": 124,
+    "points": 128,
     "path": "news/2026/12/04/c95369e8183e-c64-3d-first-person-game-written-in-assembly-by-an-llm.md"
   },
   {
@@ -100,7 +229,7 @@
     ],
     "importance": 2,
     "summary": "Measuring model capabilities for pacing the frontier",
-    "points": 174,
+    "points": 183,
     "path": "news/2026/12/04/6e69e73d9436-measuring-model-capabilities-for-pacing-the-frontier.md"
   },
   {
@@ -112,7 +241,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Who is accountable for the acts of AI systems?",
-    "points": 54,
+    "points": 56,
     "path": "news/2026/12/04/b25a3b6e9e8d-who-is-accountable-for-the-acts-of-ai-systems.md"
   },
   {
@@ -139,7 +268,7 @@
     ],
     "importance": 3,
     "summary": "Claude still falls for old jailbreak exploits",
-    "points": 384,
+    "points": 400,
     "path": "news/2026/12/04/0c179031d1f4-claude-still-falls-for-old-jailbreak-exploits.md"
   },
   {
@@ -151,7 +280,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The spectrum between coding and vibe coding",
-    "points": 223,
+    "points": 234,
     "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
   },
   {
@@ -165,7 +294,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "points": 331,
+    "points": 339,
     "path": "news/2026/12/04/577d91c08063-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-.md"
   },
   {
@@ -177,7 +306,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "points": 950,
+    "points": 981,
     "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
   },
   {
@@ -214,7 +343,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "points": 264,
+    "points": 267,
     "path": "news/2026/12/04/6d1fea6f87c6-fears-over-openai-missing-revenue-targets-prompt-tech-sell-o.md"
   },
   {
@@ -226,7 +355,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "points": 605,
+    "points": 611,
     "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
   },
   {
@@ -238,7 +367,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Got PQC?",
-    "points": 331,
+    "points": 334,
     "path": "news/2026/12/04/5581b549d9c3-got-pqc.md"
   },
   {
@@ -250,7 +379,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 628,
+    "points": 684,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -264,7 +393,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "points": 364,
+    "points": 370,
     "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
   },
   {
@@ -278,7 +407,7 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 995,
+    "points": 1015,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
   },
   {
@@ -290,7 +419,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 854,
+    "points": 868,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
@@ -304,7 +433,7 @@
     ],
     "importance": 3,
     "summary": "Personal Finance in Claude",
-    "points": 212,
+    "points": 214,
     "path": "news/2026/12/04/259ab2eb05b0-personal-finance-in-claude.md"
   },
   {
@@ -343,7 +472,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Redmond WA Police secretly implemented AI mass surveillance",
-    "points": 263,
+    "points": 264,
     "path": "news/2026/12/03/bd343b14b53e-redmond-wa-police-secretly-implemented-ai-mass-surveillance.md"
   },
   {
@@ -357,7 +486,7 @@
     ],
     "importance": 3,
     "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "points": 404,
+    "points": 405,
     "path": "news/2026/12/03/23975f90e815-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.md"
   },
   {
@@ -450,7 +579,7 @@
     ],
     "importance": 3,
     "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "points": 564,
+    "points": 567,
     "path": "news/2026/12/03/5e91394e5e18-minimax-m4-an-open-weight-natively-multimodal-mixture-of-exp.md"
   },
   {
@@ -513,7 +642,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anatomy of an AI Kill Chain",
-    "points": 546,
+    "points": 547,
     "path": "news/2026/12/03/1a9955bd3dee-anatomy-of-an-ai-kill-chain.md"
   },
   {
@@ -591,7 +720,7 @@
     ],
     "importance": 2,
     "summary": "Introducing FLUX 3.1 Image",
-    "points": 185,
+    "points": 186,
     "path": "news/2026/12/03/797f46c05499-introducing-flux-3-1-image.md"
   },
   {
@@ -921,7 +1050,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement on transition to post-quantum cryptography",
-    "points": 473,
+    "points": 474,
     "path": "news/2026/12/02/5bd1befd09e0-joint-statement-on-transition-to-post-quantum-cryptography.md"
   },
   {
