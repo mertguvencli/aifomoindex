@@ -1,5 +1,72 @@
 [
   {
+    "id": "e6a3f9753f5a",
+    "title": "StudyBolt – Every AI study tool combined into one platform",
+    "url": "https://studybolt.ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T20:59:31Z",
+    "tags": [
+      "tool",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "StudyBolt – Every AI study tool combined into one platform",
+    "points": 101,
+    "path": "news/2026/12/06/e6a3f9753f5a-studybolt-every-ai-study-tool-combined-into-one-platform.md"
+  },
+  {
+    "id": "80a81712645a",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T20:29:13Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "NSA weighing restrictions on AI-powered cryptography work",
+    "points": 52,
+    "path": "news/2026/12/06/80a81712645a-nsa-weighing-restrictions-on-ai-powered-cryptography-work.md"
+  },
+  {
+    "id": "d41c1bffcfa1",
+    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "url": "https://cactuscompute.com/blog/mirage",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T16:35:19Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+    "points": 58,
+    "path": "news/2026/12/06/d41c1bffcfa1-mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-2.md"
+  },
+  {
+    "id": "15836b6a47a7",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T16:04:41Z",
+    "tags": [
+      "model",
+      "research",
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "Making open-source models reliable research assistants for mathematicians",
+    "points": 725,
+    "path": "news/2026/12/06/15836b6a47a7-making-open-source-models-reliable-research-assistants-for-m.md"
+  },
+  {
+    "id": "1340e8f9aae7",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T14:46:23Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "points": 332,
+    "path": "news/2026/12/06/1340e8f9aae7-openai-s-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-d.md"
+  },
+  {
     "id": "a433a1cb678b",
     "title": "LLM UI Smells and How to Avoid Them",
     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -8,9 +75,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "LLM UI Smells and How to Avoid Them",
-    "points": 62,
+    "points": 617,
     "path": "news/2026/12/06/a433a1cb678b-llm-ui-smells-and-how-to-avoid-them.md"
   },
   {
@@ -22,7 +89,7 @@
     "tags": [],
     "importance": 3,
     "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "points": 312,
+    "points": 401,
     "path": "news/2026/12/06/d54e10d2ce1b-mai-transcribe-2-5-the-new-frontier-of-speech-recognition.md"
   },
   {
@@ -36,7 +103,7 @@
     ],
     "importance": 2,
     "summary": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "points": 90,
+    "points": 109,
     "path": "news/2026/12/06/274e613128a6-plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-oth.md"
   },
   {
@@ -51,7 +118,7 @@
     ],
     "importance": 2,
     "summary": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "points": 108,
+    "points": 125,
     "path": "news/2026/12/06/17bdd4a537fa-claude-coke-would-al-agents-buy-cocaine-from-the-dark-web.md"
   },
   {
@@ -65,7 +132,7 @@
     ],
     "importance": 3,
     "summary": "I gave Claude a $100 drone and some instructions",
-    "points": 263,
+    "points": 318,
     "path": "news/2026/12/05/dcdb472b1120-i-gave-claude-a-100-drone-and-some-instructions.md"
   },
   {
@@ -77,7 +144,7 @@
     "tags": [],
     "importance": 2,
     "summary": "“I know better than you”: Evaluating silent instruction overrides",
-    "points": 67,
+    "points": 73,
     "path": "news/2026/12/05/a538ec5e3dc2-i-know-better-than-you-evaluating-silent-instruction-overrid.md"
   },
   {
@@ -89,7 +156,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "points": 191,
+    "points": 199,
     "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
   },
   {
@@ -101,7 +168,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is not living up to its ideals",
-    "points": 378,
+    "points": 397,
     "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
   },
   {
@@ -113,7 +180,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
   },
   {
@@ -128,7 +195,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Vibe: The coding agent for chonky codebases",
-    "points": 447,
+    "points": 479,
     "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
   },
   {
@@ -142,7 +209,7 @@
     ],
     "importance": 2,
     "summary": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "points": 81,
+    "points": 82,
     "path": "news/2026/12/05/2ea48ab7c00e-ai-cyberattack-on-the-government-of-canada-has-left-defence-.md"
   },
   {
@@ -154,7 +221,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "points": 147,
+    "points": 152,
     "path": "news/2026/12/05/6f826dc815f6-ai-driven-scam-economy-persuasion-knowledge-consumer-vulnera.md"
   },
   {
@@ -168,7 +235,7 @@
     ],
     "importance": 2,
     "summary": "Claude refuses to share information on Dario Amodei's wife",
-    "points": 160,
+    "points": 162,
     "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
   },
   {
@@ -182,7 +249,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 132,
+    "points": 135,
     "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
   },
   {
@@ -206,7 +273,7 @@
     "tags": [],
     "importance": 3,
     "summary": "What broke when I enabled PQC for Git and SSH",
-    "points": 210,
+    "points": 215,
     "path": "news/2026/12/05/bd3b9d155bc1-what-broke-when-i-enabled-pqc-for-git-and-ssh.md"
   },
   {
@@ -218,7 +285,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 254,
+    "points": 259,
     "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
   },
   {
@@ -230,7 +297,7 @@
     "tags": [],
     "importance": 2,
     "summary": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-    "points": 97,
+    "points": 98,
     "path": "news/2026/12/05/5744c98383a2-openai-math-papers-exotic-four-spheres-smooth-poincar-conjec.md"
   },
   {
@@ -242,7 +309,7 @@
     "tags": [],
     "importance": 3,
     "summary": "My OpenAI Dot made a discovery without me asking",
-    "points": 805,
+    "points": 812,
     "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
   },
   {
@@ -254,7 +321,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "points": 1167,
+    "points": 1215,
     "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {
@@ -282,7 +349,7 @@
     ],
     "importance": 2,
     "summary": "Minimax M4 Benchmarks on Artificial Analysis",
-    "points": 75,
+    "points": 76,
     "path": "news/2026/12/04/b48e79ea5894-minimax-m4-benchmarks-on-artificial-analysis.md"
   },
   {
@@ -296,7 +363,7 @@
     ],
     "importance": 2,
     "summary": "C64 3D first person game written in assembly by an LLM",
-    "points": 128,
+    "points": 129,
     "path": "news/2026/12/04/c95369e8183e-c64-3d-first-person-game-written-in-assembly-by-an-llm.md"
   },
   {
@@ -310,7 +377,7 @@
     ],
     "importance": 2,
     "summary": "Measuring model capabilities for pacing the frontier",
-    "points": 184,
+    "points": 185,
     "path": "news/2026/12/04/6e69e73d9436-measuring-model-capabilities-for-pacing-the-frontier.md"
   },
   {
@@ -322,7 +389,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Who is accountable for the acts of AI systems?",
-    "points": 56,
+    "points": 57,
     "path": "news/2026/12/04/b25a3b6e9e8d-who-is-accountable-for-the-acts-of-ai-systems.md"
   },
   {
@@ -349,7 +416,7 @@
     ],
     "importance": 3,
     "summary": "Claude still falls for old jailbreak exploits",
-    "points": 404,
+    "points": 407,
     "path": "news/2026/12/04/0c179031d1f4-claude-still-falls-for-old-jailbreak-exploits.md"
   },
   {
@@ -361,7 +428,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The spectrum between coding and vibe coding",
-    "points": 236,
+    "points": 238,
     "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
   },
   {
@@ -387,7 +454,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "points": 989,
+    "points": 994,
     "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
   },
   {
@@ -424,7 +491,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "points": 268,
+    "points": 271,
     "path": "news/2026/12/04/6d1fea6f87c6-fears-over-openai-missing-revenue-targets-prompt-tech-sell-o.md"
   },
   {
@@ -436,7 +503,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "points": 618,
+    "points": 620,
     "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
   },
   {
@@ -460,7 +527,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 707,
+    "points": 714,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -474,7 +541,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "points": 371,
+    "points": 372,
     "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
   },
   {
@@ -488,7 +555,7 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 1023,
+    "points": 1026,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
   },
   {
@@ -500,9 +567,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-    "points": 147,
+    "points": 219,
     "path": "news/2026/12/04/47ddcc8845ee-stanford-lecture-dr-don-knuth-claude-and-the-art-of-computer.md"
   },
   {
@@ -514,7 +581,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 873,
+    "points": 875,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
@@ -528,7 +595,7 @@
     ],
     "importance": 3,
     "summary": "Personal Finance in Claude",
-    "points": 214,
+    "points": 215,
     "path": "news/2026/12/04/259ab2eb05b0-personal-finance-in-claude.md"
   },
   {
@@ -597,7 +664,8 @@
     ],
     "importance": 2,
     "summary": "Introducing mid-conversation instructions in the Gemini API",
-    "path": "news/2026/12/03/4346a676d698-introducing-mid-conversation-instructions-in-the-gemini-api.md"
+    "path": "news/2026/12/03/4346a676d698-introducing-mid-conversation-instructions-in-the-gemini-api.md",
+    "points": 77
   },
   {
     "id": "5896c70632a4",

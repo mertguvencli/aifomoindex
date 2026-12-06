@@ -5,8 +5,8 @@ url: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
 source: hackernews
 published_at: 2026-12-06T13:36:11Z
 fetched_at: 2026-12-06T14:47:00.192Z
-importance: 2
-points: 62
+importance: 3
+points: 617
 tags: [model]
 ---
 

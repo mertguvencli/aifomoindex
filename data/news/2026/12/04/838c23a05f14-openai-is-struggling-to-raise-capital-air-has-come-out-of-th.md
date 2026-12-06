@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-04T04:14:12Z
 fetched_at: 2026-12-04T09:20:41.282Z
 importance: 3
-points: 371
+points: 372
 tags: [funding]
 ---
 
