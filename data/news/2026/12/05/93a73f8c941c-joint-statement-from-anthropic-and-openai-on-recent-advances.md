@@ -6,7 +6,7 @@ source: anthropic
 published_at: 2026-12-05T00:00:00.000Z
 fetched_at: 2026-12-05T23:32:09.055Z
 importance: 3
-points: 777
+points: 985
 tags: []
 ---
 

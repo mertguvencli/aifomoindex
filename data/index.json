@@ -1,5 +1,19 @@
 [
   {
+    "id": "dcdb472b1120",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T23:13:03Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "I gave Claude a $100 drone and some instructions",
+    "points": 93,
+    "path": "news/2026/12/05/dcdb472b1120-i-gave-claude-a-100-drone-and-some-instructions.md"
+  },
+  {
     "id": "e2b0e5e39def",
     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
@@ -8,7 +22,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "points": 111,
+    "points": 173,
     "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
   },
   {
@@ -20,7 +34,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is not living up to its ideals",
-    "points": 212,
+    "points": 323,
     "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
   },
   {
@@ -32,7 +46,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "points": 54,
+    "points": 56,
     "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
   },
   {
@@ -47,7 +61,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Vibe: The coding agent for chonky codebases",
-    "points": 284,
+    "points": 355,
     "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
   },
   {
@@ -61,7 +75,7 @@
     ],
     "importance": 2,
     "summary": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "points": 76,
+    "points": 80,
     "path": "news/2026/12/05/2ea48ab7c00e-ai-cyberattack-on-the-government-of-canada-has-left-defence-.md"
   },
   {
@@ -73,7 +87,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "points": 98,
+    "points": 128,
     "path": "news/2026/12/05/6f826dc815f6-ai-driven-scam-economy-persuasion-knowledge-consumer-vulnera.md"
   },
   {
@@ -87,7 +101,7 @@
     ],
     "importance": 2,
     "summary": "Claude refuses to share information on Dario Amodei's wife",
-    "points": 152,
+    "points": 155,
     "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
   },
   {
@@ -101,7 +115,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 108,
+    "points": 121,
     "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
   },
   {
@@ -113,7 +127,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "points": 89,
+    "points": 90,
     "path": "news/2026/12/05/4f74d0be6288-joint-statement-from-openai-and-anthropic-on-recent-advances.md"
   },
   {
@@ -125,7 +139,7 @@
     "tags": [],
     "importance": 3,
     "summary": "What broke when I enabled PQC for Git and SSH",
-    "points": 205,
+    "points": 206,
     "path": "news/2026/12/05/bd3b9d155bc1-what-broke-when-i-enabled-pqc-for-git-and-ssh.md"
   },
   {
@@ -137,7 +151,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 252,
+    "points": 253,
     "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
   },
   {
@@ -161,7 +175,7 @@
     "tags": [],
     "importance": 3,
     "summary": "My OpenAI Dot made a discovery without me asking",
-    "points": 792,
+    "points": 798,
     "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
   },
   {
@@ -173,7 +187,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "points": 777,
+    "points": 985,
     "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {
@@ -187,7 +201,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "points": 241,
+    "points": 242,
     "path": "news/2026/12/04/fcbf80a16570-openai-s-matrix-multiplication-paper-solved-a-harder-problem.md"
   },
   {
@@ -201,7 +215,7 @@
     ],
     "importance": 2,
     "summary": "Minimax M4 Benchmarks on Artificial Analysis",
-    "points": 74,
+    "points": 75,
     "path": "news/2026/12/04/b48e79ea5894-minimax-m4-benchmarks-on-artificial-analysis.md"
   },
   {
@@ -229,7 +243,7 @@
     ],
     "importance": 2,
     "summary": "Measuring model capabilities for pacing the frontier",
-    "points": 183,
+    "points": 184,
     "path": "news/2026/12/04/6e69e73d9436-measuring-model-capabilities-for-pacing-the-frontier.md"
   },
   {
@@ -268,7 +282,7 @@
     ],
     "importance": 3,
     "summary": "Claude still falls for old jailbreak exploits",
-    "points": 400,
+    "points": 404,
     "path": "news/2026/12/04/0c179031d1f4-claude-still-falls-for-old-jailbreak-exploits.md"
   },
   {
@@ -280,7 +294,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The spectrum between coding and vibe coding",
-    "points": 234,
+    "points": 235,
     "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
   },
   {
@@ -294,7 +308,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "points": 339,
+    "points": 343,
     "path": "news/2026/12/04/577d91c08063-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-.md"
   },
   {
@@ -306,7 +320,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "points": 981,
+    "points": 985,
     "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
   },
   {
@@ -343,7 +357,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "points": 267,
+    "points": 268,
     "path": "news/2026/12/04/6d1fea6f87c6-fears-over-openai-missing-revenue-targets-prompt-tech-sell-o.md"
   },
   {
@@ -355,7 +369,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "points": 611,
+    "points": 613,
     "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
   },
   {
@@ -367,7 +381,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Got PQC?",
-    "points": 334,
+    "points": 336,
     "path": "news/2026/12/04/5581b549d9c3-got-pqc.md"
   },
   {
@@ -379,7 +393,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 684,
+    "points": 697,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -393,7 +407,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "points": 370,
+    "points": 371,
     "path": "news/2026/12/04/838c23a05f14-openai-is-struggling-to-raise-capital-air-has-come-out-of-th.md"
   },
   {
@@ -407,7 +421,7 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 1015,
+    "points": 1019,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
   },
   {
@@ -419,7 +433,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 868,
+    "points": 871,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
