@@ -1,5 +1,60 @@
 [
   {
+    "id": "a433a1cb678b",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T13:36:11Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "LLM UI Smells and How to Avoid Them",
+    "points": 62,
+    "path": "news/2026/12/06/a433a1cb678b-llm-ui-smells-and-how-to-avoid-them.md"
+  },
+  {
+    "id": "d54e10d2ce1b",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T04:03:56Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "points": 312,
+    "path": "news/2026/12/06/d54e10d2ce1b-mai-transcribe-2-5-the-new-frontier-of-speech-recognition.md"
+  },
+  {
+    "id": "274e613128a6",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T02:30:00Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "points": 90,
+    "path": "news/2026/12/06/274e613128a6-plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-oth.md"
+  },
+  {
+    "id": "17bdd4a537fa",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T00:06:27Z",
+    "tags": [
+      "model",
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "points": 108,
+    "path": "news/2026/12/06/17bdd4a537fa-claude-coke-would-al-agents-buy-cocaine-from-the-dark-web.md"
+  },
+  {
     "id": "dcdb472b1120",
     "title": "I gave Claude a $100 drone and some instructions",
     "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -8,10 +63,22 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "I gave Claude a $100 drone and some instructions",
-    "points": 93,
+    "points": 263,
     "path": "news/2026/12/05/dcdb472b1120-i-gave-claude-a-100-drone-and-some-instructions.md"
+  },
+  {
+    "id": "a538ec5e3dc2",
+    "title": "“I know better than you”: Evaluating silent instruction overrides",
+    "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T22:28:18Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "“I know better than you”: Evaluating silent instruction overrides",
+    "points": 67,
+    "path": "news/2026/12/05/a538ec5e3dc2-i-know-better-than-you-evaluating-silent-instruction-overrid.md"
   },
   {
     "id": "e2b0e5e39def",
@@ -22,7 +89,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "points": 173,
+    "points": 191,
     "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
   },
   {
@@ -34,7 +101,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is not living up to its ideals",
-    "points": 323,
+    "points": 378,
     "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
   },
   {
@@ -46,7 +113,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "points": 56,
+    "points": 59,
     "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
   },
   {
@@ -61,7 +128,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Vibe: The coding agent for chonky codebases",
-    "points": 355,
+    "points": 447,
     "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
   },
   {
@@ -75,7 +142,7 @@
     ],
     "importance": 2,
     "summary": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "points": 80,
+    "points": 81,
     "path": "news/2026/12/05/2ea48ab7c00e-ai-cyberattack-on-the-government-of-canada-has-left-defence-.md"
   },
   {
@@ -87,7 +154,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "points": 128,
+    "points": 147,
     "path": "news/2026/12/05/6f826dc815f6-ai-driven-scam-economy-persuasion-knowledge-consumer-vulnera.md"
   },
   {
@@ -101,7 +168,7 @@
     ],
     "importance": 2,
     "summary": "Claude refuses to share information on Dario Amodei's wife",
-    "points": 155,
+    "points": 160,
     "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
   },
   {
@@ -115,7 +182,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 121,
+    "points": 132,
     "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
   },
   {
@@ -139,7 +206,7 @@
     "tags": [],
     "importance": 3,
     "summary": "What broke when I enabled PQC for Git and SSH",
-    "points": 206,
+    "points": 210,
     "path": "news/2026/12/05/bd3b9d155bc1-what-broke-when-i-enabled-pqc-for-git-and-ssh.md"
   },
   {
@@ -151,7 +218,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 253,
+    "points": 254,
     "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
   },
   {
@@ -175,7 +242,7 @@
     "tags": [],
     "importance": 3,
     "summary": "My OpenAI Dot made a discovery without me asking",
-    "points": 798,
+    "points": 805,
     "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
   },
   {
@@ -187,7 +254,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "points": 985,
+    "points": 1167,
     "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {
@@ -201,7 +268,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "points": 242,
+    "points": 244,
     "path": "news/2026/12/04/fcbf80a16570-openai-s-matrix-multiplication-paper-solved-a-harder-problem.md"
   },
   {
@@ -294,7 +361,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The spectrum between coding and vibe coding",
-    "points": 235,
+    "points": 236,
     "path": "news/2026/12/04/4511ddf7ad70-the-spectrum-between-coding-and-vibe-coding.md"
   },
   {
@@ -308,7 +375,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "points": 343,
+    "points": 348,
     "path": "news/2026/12/04/577d91c08063-show-hn-weavon-99-93-pandoc-in-9-3-mb-of-rust-15-50x-faster-.md"
   },
   {
@@ -320,7 +387,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "points": 985,
+    "points": 989,
     "path": "news/2026/12/04/98356b0beb3c-did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since.md"
   },
   {
@@ -369,7 +436,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "points": 613,
+    "points": 618,
     "path": "news/2026/12/04/152ed6b33d22-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10.md"
   },
   {
@@ -393,7 +460,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Intellectual Debt After Generative AI",
-    "points": 697,
+    "points": 707,
     "path": "news/2026/12/04/8103cf293751-intellectual-debt-after-generative-ai.md"
   },
   {
@@ -421,8 +488,22 @@
     ],
     "importance": 3,
     "summary": "Qwen4-35B-A3B",
-    "points": 1019,
+    "points": 1023,
     "path": "news/2026/12/04/479aad624a0c-qwen4-35b-a3b.md"
+  },
+  {
+    "id": "47ddcc8845ee",
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T01:36:36Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "points": 147,
+    "path": "news/2026/12/04/47ddcc8845ee-stanford-lecture-dr-don-knuth-claude-and-the-art-of-computer.md"
   },
   {
     "id": "7e2258c27f96",
@@ -433,7 +514,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I quit big tech to build with AI",
-    "points": 871,
+    "points": 873,
     "path": "news/2026/12/04/7e2258c27f96-i-quit-big-tech-to-build-with-ai.md"
   },
   {
@@ -500,7 +581,7 @@
     ],
     "importance": 3,
     "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "points": 405,
+    "points": 406,
     "path": "news/2026/12/03/23975f90e815-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.md"
   },
   {
@@ -734,7 +815,7 @@
     ],
     "importance": 2,
     "summary": "Introducing FLUX 3.1 Image",
-    "points": 186,
+    "points": 187,
     "path": "news/2026/12/03/797f46c05499-introducing-flux-3-1-image.md"
   },
   {

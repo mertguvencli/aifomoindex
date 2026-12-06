@@ -5,8 +5,8 @@ url: https://oleksgorpynich.com/blog/claude-drone
 source: hackernews
 published_at: 2026-12-05T23:13:03Z
 fetched_at: 2026-12-06T04:33:25.180Z
-importance: 2
-points: 93
+importance: 3
+points: 263
 tags: [model]
 ---
 
