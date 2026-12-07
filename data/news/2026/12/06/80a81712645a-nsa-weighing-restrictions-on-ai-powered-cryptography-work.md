@@ -5,8 +5,8 @@ url: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-crypt
 source: hackernews
 published_at: 2026-12-06T20:29:13Z
 fetched_at: 2026-12-06T23:41:24.665Z
-importance: 2
-points: 52
+importance: 3
+points: 231
 tags: []
 ---
 

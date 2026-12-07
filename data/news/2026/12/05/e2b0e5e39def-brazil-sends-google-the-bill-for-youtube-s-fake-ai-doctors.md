@@ -5,8 +5,8 @@ url: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-
 source: hackernews
 published_at: 2026-12-05T21:20:56Z
 fetched_at: 2026-12-05T23:32:09.055Z
-importance: 2
-points: 199
+importance: 3
+points: 203
 tags: []
 ---
 
