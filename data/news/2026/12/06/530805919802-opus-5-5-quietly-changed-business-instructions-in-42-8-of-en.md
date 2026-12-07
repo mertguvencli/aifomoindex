@@ -5,8 +5,8 @@ url: https://twitter.com/rohanpaul_ai/status/2128994665320079536
 source: hackernews
 published_at: 2026-12-06T22:32:45Z
 fetched_at: 2026-12-07T04:53:21.248Z
-importance: 2
-points: 176
+importance: 3
+points: 289
 tags: []
 ---
 

@@ -1,5 +1,57 @@
 [
   {
+    "id": "f5d981d9a146",
+    "title": "The Flattening of Culture Enters the A.I. Era",
+    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T13:37:15Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The Flattening of Culture Enters the A.I. Era",
+    "points": 111,
+    "path": "news/2026/12/07/f5d981d9a146-the-flattening-of-culture-enters-the-a-i-era.md"
+  },
+  {
+    "id": "e79b87259e03",
+    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T08:28:33Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "points": 99,
+    "path": "news/2026/12/07/e79b87259e03-maxwell-made-deepseek-v4-1-flash-on-b200s-faster-than-compar.md"
+  },
+  {
+    "id": "dd70f690ead1",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T07:08:03Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "points": 195,
+    "path": "news/2026/12/07/dd70f690ead1-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplicat.md"
+  },
+  {
+    "id": "8ef5bfadb43f",
+    "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T03:57:18Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+    "points": 125,
+    "path": "news/2026/12/07/8ef5bfadb43f-a-dispute-over-a-startup-ceo-s-4-6m-loan-leads-to-wrongful-t.md"
+  },
+  {
     "id": "7fb347ad2525",
     "title": "Data centers in space don't work",
     "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
@@ -10,8 +62,21 @@
     ],
     "importance": 2,
     "summary": "Data centers in space don't work",
-    "points": 101,
+    "points": 123,
     "path": "news/2026/12/07/7fb347ad2525-data-centers-in-space-don-t-work.md"
+  },
+  {
+    "id": "d46886757902",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "huggingface",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Harness Adapters for All, Now!",
+    "path": "news/2026/12/07/d46886757902-harness-adapters-for-all-now.md"
   },
   {
     "id": "0bd986effd75",
@@ -24,7 +89,7 @@
     ],
     "importance": 3,
     "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-    "points": 251,
+    "points": 544,
     "path": "news/2026/12/06/0bd986effd75-claude-now-burns-your-own-tokens-preparing-bug-reports-for-a.md"
   },
   {
@@ -34,9 +99,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-06T22:32:45Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-    "points": 176,
+    "points": 289,
     "path": "news/2026/12/06/530805919802-opus-5-5-quietly-changed-business-instructions-in-42-8-of-en.md"
   },
   {
@@ -51,7 +116,7 @@
     ],
     "importance": 2,
     "summary": "StudyBolt – Every AI study tool combined into one platform",
-    "points": 102,
+    "points": 103,
     "path": "news/2026/12/06/e6a3f9753f5a-studybolt-every-ai-study-tool-combined-into-one-platform.md"
   },
   {
@@ -63,7 +128,7 @@
     "tags": [],
     "importance": 3,
     "summary": "NSA weighing restrictions on AI-powered cryptography work",
-    "points": 231,
+    "points": 446,
     "path": "news/2026/12/06/80a81712645a-nsa-weighing-restrictions-on-ai-powered-cryptography-work.md"
   },
   {
@@ -77,7 +142,7 @@
     ],
     "importance": 2,
     "summary": "Learnings from running an LLM honeypot network",
-    "points": 89,
+    "points": 114,
     "path": "news/2026/12/06/a589910bee44-learnings-from-running-an-llm-honeypot-network.md"
   },
   {
@@ -89,7 +154,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-    "points": 70,
+    "points": 79,
     "path": "news/2026/12/06/d41c1bffcfa1-mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-2.md"
   },
   {
@@ -105,7 +170,7 @@
     ],
     "importance": 3,
     "summary": "Making open-source models reliable research assistants for mathematicians",
-    "points": 831,
+    "points": 961,
     "path": "news/2026/12/06/15836b6a47a7-making-open-source-models-reliable-research-assistants-for-m.md"
   },
   {
@@ -117,7 +182,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-    "points": 341,
+    "points": 358,
     "path": "news/2026/12/06/1340e8f9aae7-openai-s-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-d.md"
   },
   {
@@ -131,7 +196,7 @@
     ],
     "importance": 3,
     "summary": "LLM UI Smells and How to Avoid Them",
-    "points": 852,
+    "points": 1053,
     "path": "news/2026/12/06/a433a1cb678b-llm-ui-smells-and-how-to-avoid-them.md"
   },
   {
@@ -143,8 +208,20 @@
     "tags": [],
     "importance": 3,
     "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "points": 412,
+    "points": 424,
     "path": "news/2026/12/06/d54e10d2ce1b-mai-transcribe-2-5-the-new-frontier-of-speech-recognition.md"
+  },
+  {
+    "id": "905afd3261ac",
+    "title": "Time to Replace the Managers with AI?",
+    "url": "https://openexecutive.ai",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T03:58:28Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Time to Replace the Managers with AI?",
+    "points": 51,
+    "path": "news/2026/12/06/905afd3261ac-time-to-replace-the-managers-with-ai.md"
   },
   {
     "id": "274e613128a6",
@@ -157,7 +234,7 @@
     ],
     "importance": 2,
     "summary": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "points": 110,
+    "points": 111,
     "path": "news/2026/12/06/274e613128a6-plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-oth.md"
   },
   {
@@ -172,7 +249,7 @@
     ],
     "importance": 2,
     "summary": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "points": 127,
+    "points": 133,
     "path": "news/2026/12/06/17bdd4a537fa-claude-coke-would-al-agents-buy-cocaine-from-the-dark-web.md"
   },
   {
@@ -186,7 +263,7 @@
     ],
     "importance": 3,
     "summary": "I gave Claude a $100 drone and some instructions",
-    "points": 320,
+    "points": 325,
     "path": "news/2026/12/05/dcdb472b1120-i-gave-claude-a-100-drone-and-some-instructions.md"
   },
   {
@@ -210,7 +287,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "points": 203,
+    "points": 204,
     "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
   },
   {
@@ -222,7 +299,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is not living up to its ideals",
-    "points": 402,
+    "points": 406,
     "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
   },
   {
@@ -234,7 +311,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "points": 60,
+    "points": 61,
     "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
   },
   {
@@ -249,7 +326,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Vibe: The coding agent for chonky codebases",
-    "points": 482,
+    "points": 486,
     "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
   },
   {
@@ -267,6 +344,18 @@
     "path": "news/2026/12/05/2ea48ab7c00e-ai-cyberattack-on-the-government-of-canada-has-left-defence-.md"
   },
   {
+    "id": "14b27314bc5e",
+    "title": "Nepotism at Anthropic",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-05T15:16:06Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Nepotism at Anthropic",
+    "points": 51,
+    "path": "news/2026/12/05/14b27314bc5e-nepotism-at-anthropic.md"
+  },
+  {
     "id": "6f826dc815f6",
     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
@@ -275,7 +364,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "points": 152,
+    "points": 154,
     "path": "news/2026/12/05/6f826dc815f6-ai-driven-scam-economy-persuasion-knowledge-consumer-vulnera.md"
   },
   {
@@ -289,7 +378,7 @@
     ],
     "importance": 2,
     "summary": "Claude refuses to share information on Dario Amodei's wife",
-    "points": 162,
+    "points": 163,
     "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
   },
   {
@@ -303,7 +392,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 136,
+    "points": 137,
     "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
   },
   {
@@ -339,7 +428,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 259,
+    "points": 265,
     "path": "news/2026/12/05/3b443485d171-openai-smooth-four-dimensional-poincar-conjecture-disproved-.md"
   },
   {
@@ -363,7 +452,7 @@
     "tags": [],
     "importance": 3,
     "summary": "My OpenAI Dot made a discovery without me asking",
-    "points": 813,
+    "points": 814,
     "path": "news/2026/12/05/cb84aa9c14cf-my-openai-dot-made-a-discovery-without-me-asking.md"
   },
   {
@@ -375,7 +464,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "points": 1225,
+    "points": 1242,
     "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {
@@ -417,7 +506,7 @@
     ],
     "importance": 2,
     "summary": "C64 3D first person game written in assembly by an LLM",
-    "points": 129,
+    "points": 130,
     "path": "news/2026/12/04/c95369e8183e-c64-3d-first-person-game-written-in-assembly-by-an-llm.md"
   },
   {
@@ -445,6 +534,20 @@
     "summary": "Who is accountable for the acts of AI systems?",
     "points": 57,
     "path": "news/2026/12/04/b25a3b6e9e8d-who-is-accountable-for-the-acts-of-ai-systems.md"
+  },
+  {
+    "id": "2608b780c546",
+    "title": "Show HN: Plastic disk force chain simulator",
+    "url": "https://forcechains.jkool.dev/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-04T19:15:57Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Plastic disk force chain simulator",
+    "points": 53,
+    "path": "news/2026/12/04/2608b780c546-show-hn-plastic-disk-force-chain-simulator.md"
   },
   {
     "id": "22a6902ffd20",
@@ -731,7 +834,7 @@
     "importance": 2,
     "summary": "Introducing mid-conversation instructions in the Gemini API",
     "path": "news/2026/12/03/4346a676d698-introducing-mid-conversation-instructions-in-the-gemini-api.md",
-    "points": 92
+    "points": 99
   },
   {
     "id": "5896c70632a4",
