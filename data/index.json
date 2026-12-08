@@ -1,5 +1,63 @@
 [
   {
+    "id": "776278e8d86e",
+    "title": "AI circular financing, mapped: is there an AI bubble?",
+    "url": "https://ai-circular-economy.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T00:08:07Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI circular financing, mapped: is there an AI bubble?",
+    "points": 51,
+    "path": "news/2026/12/08/776278e8d86e-ai-circular-financing-mapped-is-there-an-ai-bubble.md"
+  },
+  {
+    "id": "505696335fa9",
+    "title": "Beyond the Theorem Economy",
+    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T23:56:19Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Beyond the Theorem Economy",
+    "points": 78,
+    "path": "news/2026/12/07/505696335fa9-beyond-the-theorem-economy.md"
+  },
+  {
+    "id": "a75bcf2f4d8c",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T18:47:02Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "points": 115,
+    "path": "news/2026/12/07/a75bcf2f4d8c-nyc-schools-shut-off-ai-features-in-google-search-we-are-tak.md"
+  },
+  {
+    "id": "cc0676b03359",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "source": "googleai",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "path": "news/2026/12/07/cc0676b03359-join-google-and-kaggle-s-new-ai-evaluation-intensive.md"
+  },
+  {
+    "id": "cb963eb1c89e",
+    "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+    "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+    "source": "suno",
+    "publishedAt": "2026-12-07T17:18:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Promoting Human Artistry and a Healthy Music Ecosystem",
+    "path": "news/2026/12/07/cb963eb1c89e-promoting-human-artistry-and-a-healthy-music-ecosystem.md"
+  },
+  {
     "id": "f5d981d9a146",
     "title": "The Flattening of Culture Enters the A.I. Era",
     "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
@@ -8,7 +66,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The Flattening of Culture Enters the A.I. Era",
-    "points": 111,
+    "points": 157,
     "path": "news/2026/12/07/f5d981d9a146-the-flattening-of-culture-enters-the-a-i-era.md"
   },
   {
@@ -22,7 +80,7 @@
     ],
     "importance": 2,
     "summary": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-    "points": 99,
+    "points": 108,
     "path": "news/2026/12/07/e79b87259e03-maxwell-made-deepseek-v4-1-flash-on-b200s-faster-than-compar.md"
   },
   {
@@ -32,9 +90,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-07T07:08:03Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "points": 195,
+    "points": 243,
     "path": "news/2026/12/07/dd70f690ead1-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplicat.md"
   },
   {
@@ -48,7 +106,7 @@
     ],
     "importance": 2,
     "summary": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-    "points": 125,
+    "points": 129,
     "path": "news/2026/12/07/8ef5bfadb43f-a-dispute-over-a-startup-ceo-s-4-6m-loan-leads-to-wrongful-t.md"
   },
   {
@@ -62,7 +120,7 @@
     ],
     "importance": 2,
     "summary": "Data centers in space don't work",
-    "points": 123,
+    "points": 130,
     "path": "news/2026/12/07/7fb347ad2525-data-centers-in-space-don-t-work.md"
   },
   {
@@ -89,7 +147,7 @@
     ],
     "importance": 3,
     "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-    "points": 544,
+    "points": 584,
     "path": "news/2026/12/06/0bd986effd75-claude-now-burns-your-own-tokens-preparing-bug-reports-for-a.md"
   },
   {
@@ -101,7 +159,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-    "points": 289,
+    "points": 306,
     "path": "news/2026/12/06/530805919802-opus-5-5-quietly-changed-business-instructions-in-42-8-of-en.md"
   },
   {
@@ -116,7 +174,7 @@
     ],
     "importance": 2,
     "summary": "StudyBolt – Every AI study tool combined into one platform",
-    "points": 103,
+    "points": 106,
     "path": "news/2026/12/06/e6a3f9753f5a-studybolt-every-ai-study-tool-combined-into-one-platform.md"
   },
   {
@@ -128,7 +186,7 @@
     "tags": [],
     "importance": 3,
     "summary": "NSA weighing restrictions on AI-powered cryptography work",
-    "points": 446,
+    "points": 475,
     "path": "news/2026/12/06/80a81712645a-nsa-weighing-restrictions-on-ai-powered-cryptography-work.md"
   },
   {
@@ -142,7 +200,7 @@
     ],
     "importance": 2,
     "summary": "Learnings from running an LLM honeypot network",
-    "points": 114,
+    "points": 116,
     "path": "news/2026/12/06/a589910bee44-learnings-from-running-an-llm-honeypot-network.md"
   },
   {
@@ -154,7 +212,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-    "points": 79,
+    "points": 81,
     "path": "news/2026/12/06/d41c1bffcfa1-mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-2.md"
   },
   {
@@ -170,7 +228,7 @@
     ],
     "importance": 3,
     "summary": "Making open-source models reliable research assistants for mathematicians",
-    "points": 961,
+    "points": 974,
     "path": "news/2026/12/06/15836b6a47a7-making-open-source-models-reliable-research-assistants-for-m.md"
   },
   {
@@ -196,7 +254,7 @@
     ],
     "importance": 3,
     "summary": "LLM UI Smells and How to Avoid Them",
-    "points": 1053,
+    "points": 1104,
     "path": "news/2026/12/06/a433a1cb678b-llm-ui-smells-and-how-to-avoid-them.md"
   },
   {
@@ -208,7 +266,7 @@
     "tags": [],
     "importance": 3,
     "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "points": 424,
+    "points": 427,
     "path": "news/2026/12/06/d54e10d2ce1b-mai-transcribe-2-5-the-new-frontier-of-speech-recognition.md"
   },
   {
@@ -220,7 +278,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Time to Replace the Managers with AI?",
-    "points": 51,
+    "points": 54,
     "path": "news/2026/12/06/905afd3261ac-time-to-replace-the-managers-with-ai.md"
   },
   {
@@ -234,8 +292,22 @@
     ],
     "importance": 2,
     "summary": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "points": 111,
+    "points": 112,
     "path": "news/2026/12/06/274e613128a6-plato-s-key-a-rotation-and-a-global-scale-let-an-llm-use-oth.md"
+  },
+  {
+    "id": "0b498806f574",
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "source": "hackernews",
+    "publishedAt": "2026-12-06T00:55:53Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "points": 125,
+    "path": "news/2026/12/06/0b498806f574-openrouter-has-gpt-4-and-gpt-3-5-endpoints-but-they-go-to-gp.md"
   },
   {
     "id": "17bdd4a537fa",
@@ -249,7 +321,7 @@
     ],
     "importance": 2,
     "summary": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "points": 133,
+    "points": 134,
     "path": "news/2026/12/06/17bdd4a537fa-claude-coke-would-al-agents-buy-cocaine-from-the-dark-web.md"
   },
   {
@@ -263,7 +335,7 @@
     ],
     "importance": 3,
     "summary": "I gave Claude a $100 drone and some instructions",
-    "points": 325,
+    "points": 329,
     "path": "news/2026/12/05/dcdb472b1120-i-gave-claude-a-100-drone-and-some-instructions.md"
   },
   {
@@ -287,7 +359,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "points": 204,
+    "points": 206,
     "path": "news/2026/12/05/e2b0e5e39def-brazil-sends-google-the-bill-for-youtube-s-fake-ai-doctors.md"
   },
   {
@@ -299,7 +371,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is not living up to its ideals",
-    "points": 406,
+    "points": 409,
     "path": "news/2026/12/05/da5cce201bec-anthropic-is-not-living-up-to-its-ideals.md"
   },
   {
@@ -311,7 +383,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-    "points": 61,
+    "points": 62,
     "path": "news/2026/12/05/e2c29b06b594-google-rushed-to-swap-chrome-p-256-key-11-days-before-nsa-ai.md"
   },
   {
@@ -326,7 +398,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Vibe: The coding agent for chonky codebases",
-    "points": 486,
+    "points": 487,
     "path": "news/2026/12/05/415333925118-mistral-vibe-the-coding-agent-for-chonky-codebases.md"
   },
   {
@@ -378,7 +450,7 @@
     ],
     "importance": 2,
     "summary": "Claude refuses to share information on Dario Amodei's wife",
-    "points": 163,
+    "points": 164,
     "path": "news/2026/12/05/da462dec4ef6-claude-refuses-to-share-information-on-dario-amodei-s-wife.md"
   },
   {
@@ -392,7 +464,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 137,
+    "points": 139,
     "path": "news/2026/12/05/31a5d4a34c03-openai-mcpfs-mcp-filesystem-tools.md"
   },
   {
@@ -464,7 +536,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "points": 1242,
+    "points": 1249,
     "path": "news/2026/12/05/93a73f8c941c-joint-statement-from-anthropic-and-openai-on-recent-advances.md"
   },
   {

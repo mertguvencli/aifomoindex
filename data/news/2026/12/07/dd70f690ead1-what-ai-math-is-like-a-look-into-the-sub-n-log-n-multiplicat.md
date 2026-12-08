@@ -5,8 +5,8 @@ url: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_int
 source: hackernews
 published_at: 2026-12-07T07:08:03Z
 fetched_at: 2026-12-07T17:42:55.536Z
-importance: 2
-points: 195
+importance: 3
+points: 243
 tags: []
 ---
 
