@@ -5,8 +5,8 @@ url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-o
 source: hackernews
 published_at: 2026-12-08T17:50:55Z
 fetched_at: 2026-12-09T02:57:47.482Z
-importance: 2
-points: 165
+importance: 3
+points: 219
 tags: [tool]
 ---
 
