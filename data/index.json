@@ -1,5 +1,135 @@
 [
   {
+    "id": "1a9b2a6c5f81",
+    "title": "AI made me quit my developer career",
+    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T00:33:18Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI made me quit my developer career",
+    "points": 56,
+    "path": "news/2026/12/09/1a9b2a6c5f81-ai-made-me-quit-my-developer-career.md"
+  },
+  {
+    "id": "bc1a5592c9e6",
+    "title": "Introducing Visual Vibration Inspection",
+    "url": "https://bostondynamics.com/blog/introducing-visual-vibration-inspection/",
+    "source": "bostondynamics",
+    "publishedAt": "2026-12-08T21:48:15.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing Visual Vibration Inspection",
+    "path": "news/2026/12/08/bc1a5592c9e6-introducing-visual-vibration-inspection.md"
+  },
+  {
+    "id": "4816f202c85e",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "source": "huggingface",
+    "publishedAt": "2026-12-08T20:06:21.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "path": "news/2026/12/08/4816f202c85e-specter3-embeddings-for-scientific-search-and-patent-retriev.md"
+  },
+  {
+    "id": "c065b1239f22",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T19:57:30Z",
+    "tags": [
+      "model",
+      "research"
+    ],
+    "importance": 3,
+    "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "points": 229,
+    "path": "news/2026/12/08/c065b1239f22-un-cri-de-c-ur-chiffr-restricting-llm-usage-for-cryptography.md"
+  },
+  {
+    "id": "a94a24eb4149",
+    "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T18:09:27Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "points": 551,
+    "path": "news/2026/12/08/a94a24eb4149-senators-at-jensen-huang-s-hearing-got-1-2m-in-anthropic-rel.md"
+  },
+  {
+    "id": "ed1489c8631c",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "openai",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Scaling a coordinated response to critical vulnerabilities",
+    "path": "news/2026/12/08/ed1489c8631c-scaling-a-coordinated-response-to-critical-vulnerabilities.md"
+  },
+  {
+    "id": "f58d010746db",
+    "title": "Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T17:50:55Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Copilot Fusion",
+    "points": 165,
+    "path": "news/2026/12/08/f58d010746db-copilot-fusion.md"
+  },
+  {
+    "id": "bca5bf63b0e2",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T17:19:39Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "points": 125,
+    "path": "news/2026/12/08/bca5bf63b0e2-updates-to-our-usage-policy-and-cyber-safeguards-for-cryptan.md"
+  },
+  {
+    "id": "7bf182a7c578",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T17:03:55Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Nano Banana 3",
+    "points": 879,
+    "path": "news/2026/12/08/7bf182a7c578-nano-banana-3.md"
+  },
+  {
+    "id": "c4edf539eef4",
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T17:00:16Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "State of AI, 2026",
+    "points": 334,
+    "path": "news/2026/12/08/c4edf539eef4-state-of-ai-2026.md"
+  },
+  {
     "id": "dd8cfd0a4d0e",
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -32,8 +162,22 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic makes first payment in record £1.1B settlement",
-    "points": 68,
+    "points": 146,
     "path": "news/2026/12/08/dd90a28ef700-anthropic-makes-first-payment-in-record-1-1b-settlement.md"
+  },
+  {
+    "id": "d499cbfade67",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T14:48:53Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "points": 697,
+    "path": "news/2026/12/08/d499cbfade67-on-donald-knuth-s-lecture-claude-and-the-art-of-computer-pro.md"
   },
   {
     "id": "d8b919d25b69",
@@ -56,10 +200,23 @@
       "model",
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Local LLM Development is here?",
-    "points": 86,
+    "points": 264,
     "path": "news/2026/12/08/98f6b37d8224-local-llm-development-is-here.md"
+  },
+  {
+    "id": "6e720a665ec5",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "openai",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "path": "news/2026/12/08/6e720a665ec5-perplexity-builds-and-secures-ai-search-with-codex-and-daybr.md"
   },
   {
     "id": "9d9823e93f22",
@@ -83,7 +240,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI circular financing, mapped: is there an AI bubble?",
-    "points": 57,
+    "points": 58,
     "path": "news/2026/12/08/776278e8d86e-ai-circular-financing-mapped-is-there-an-ai-bubble.md"
   },
   {
@@ -111,6 +268,17 @@
     "path": "news/2026/12/08/2e0e52be551d-technology-that-works-for-the-public.md"
   },
   {
+    "id": "d725ffaed757",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "url": "https://www.worldlabs.ai/blog/atlas-paper",
+    "source": "worldlabs",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "path": "news/2026/12/08/d725ffaed757-atlas-autoregressive-view-synthesis-from-reconstruction-to-g.md"
+  },
+  {
     "id": "505696335fa9",
     "title": "Beyond the Theorem Economy",
     "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
@@ -119,8 +287,23 @@
     "tags": [],
     "importance": 2,
     "summary": "Beyond the Theorem Economy",
-    "points": 111,
+    "points": 116,
     "path": "news/2026/12/07/505696335fa9-beyond-the-theorem-economy.md"
+  },
+  {
+    "id": "c7f4e97f9ef1",
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "url": "https://getfrostbyte.dev/?via=hn",
+    "source": "hackernews",
+    "publishedAt": "2026-12-07T23:38:36Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "points": 53,
+    "path": "news/2026/12/07/c7f4e97f9ef1-show-hn-frostbyte-a-lightweight-linear-alternative-for-you-a.md"
   },
   {
     "id": "a75bcf2f4d8c",
@@ -165,7 +348,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The Flattening of Culture Enters the A.I. Era",
-    "points": 168,
+    "points": 169,
     "path": "news/2026/12/07/f5d981d9a146-the-flattening-of-culture-enters-the-a-i-era.md"
   },
   {
@@ -179,7 +362,7 @@
     ],
     "importance": 2,
     "summary": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-    "points": 110,
+    "points": 111,
     "path": "news/2026/12/07/e79b87259e03-maxwell-made-deepseek-v4-1-flash-on-b200s-faster-than-compar.md"
   },
   {
@@ -191,7 +374,7 @@
     "tags": [],
     "importance": 3,
     "summary": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "points": 255,
+    "points": 263,
     "path": "news/2026/12/07/dd70f690ead1-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplicat.md"
   },
   {
@@ -219,7 +402,7 @@
     ],
     "importance": 2,
     "summary": "Data centers in space don't work",
-    "points": 132,
+    "points": 133,
     "path": "news/2026/12/07/7fb347ad2525-data-centers-in-space-don-t-work.md"
   },
   {
@@ -246,7 +429,7 @@
     ],
     "importance": 3,
     "summary": "Claude now burns your own tokens preparing bug reports for Anthropic",
-    "points": 599,
+    "points": 600,
     "path": "news/2026/12/06/0bd986effd75-claude-now-burns-your-own-tokens-preparing-bug-reports-for-a.md"
   },
   {
@@ -258,7 +441,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-    "points": 311,
+    "points": 313,
     "path": "news/2026/12/06/530805919802-opus-5-5-quietly-changed-business-instructions-in-42-8-of-en.md"
   },
   {
@@ -285,7 +468,7 @@
     "tags": [],
     "importance": 3,
     "summary": "NSA weighing restrictions on AI-powered cryptography work",
-    "points": 477,
+    "points": 479,
     "path": "news/2026/12/06/80a81712645a-nsa-weighing-restrictions-on-ai-powered-cryptography-work.md"
   },
   {
@@ -353,7 +536,7 @@
     ],
     "importance": 3,
     "summary": "LLM UI Smells and How to Avoid Them",
-    "points": 1125,
+    "points": 1134,
     "path": "news/2026/12/06/a433a1cb678b-llm-ui-smells-and-how-to-avoid-them.md"
   },
   {
