@@ -5,8 +5,8 @@ url: https://www.bbc.com/news/articles/cmg46px4gee7o
 source: hackernews
 published_at: 2026-12-09T17:06:21Z
 fetched_at: 2026-12-09T19:31:19.230Z
-importance: 2
-points: 136
+importance: 3
+points: 229
 tags: [model, safety]
 ---
 

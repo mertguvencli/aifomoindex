@@ -1,5 +1,99 @@
 [
   {
+    "id": "83f53d7fcbd4",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "huggingface",
+    "publishedAt": "2026-12-10T09:18:08.000Z",
+    "tags": [
+      "infra",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "path": "news/2026/12/10/83f53d7fcbd4-qvac-transcribepsy2-more-accurate-multilingual-speech-recogn.md"
+  },
+  {
+    "id": "8ee2c7a9922f",
+    "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "source": "bfl",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "tags": [
+      "funding"
+    ],
+    "importance": 2,
+    "summary": "A note from the team: Black Forest Labs acquires mimic robotics",
+    "path": "news/2026/12/10/8ee2c7a9922f-a-note-from-the-team-black-forest-labs-acquires-mimic-roboti.md"
+  },
+  {
+    "id": "8f147ba9fed4",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-10T04:24:35Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "points": 356,
+    "path": "news/2026/12/10/8f147ba9fed4-a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf.md"
+  },
+  {
+    "id": "e472e806ce23",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "source": "googleai",
+    "publishedAt": "2026-12-09T22:30:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Try your Google AI Ultra plan in eligible coding agents",
+    "points": 91,
+    "path": "news/2026/12/09/e472e806ce23-try-your-google-ai-ultra-plan-in-eligible-coding-agents.md"
+  },
+  {
+    "id": "5dc09b126d19",
+    "title": "The Last Boring Slide",
+    "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T22:02:28Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The Last Boring Slide",
+    "points": 81,
+    "path": "news/2026/12/09/5dc09b126d19-the-last-boring-slide.md"
+  },
+  {
+    "id": "2973dea73102",
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T21:50:25Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Anthropic announces Explore, a Claude artifacts app store",
+    "points": 145,
+    "path": "news/2026/12/09/2973dea73102-anthropic-announces-explore-a-claude-artifacts-app-store.md"
+  },
+  {
+    "id": "89099b131c81",
+    "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+    "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T20:56:23Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+    "points": 94,
+    "path": "news/2026/12/09/89099b131c81-chatgpt-flattering-a-17-year-old-for-fantasizing-about-carry.md"
+  },
+  {
     "id": "28093f77227e",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -15,6 +109,60 @@
     "path": "news/2026/12/09/28093f77227e-what-you-can-build-in-24-hours-with-small-language-models-on.md"
   },
   {
+    "id": "20c6a17d423e",
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T18:43:50Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 3,
+    "summary": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "points": 1023,
+    "path": "news/2026/12/09/20c6a17d423e-dario-amodei-approved-torrenting-5m-books-from-libgen-lawsui.md"
+  },
+  {
+    "id": "4b9f1658a18c",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T18:24:12Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "points": 424,
+    "path": "news/2026/12/09/4b9f1658a18c-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-.md"
+  },
+  {
+    "id": "f357c446c39d",
+    "title": "Proofs for Free",
+    "url": "https://elm-lang.org/news/proofs-for-free",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T18:22:51Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Proofs for Free",
+    "points": 225,
+    "path": "news/2026/12/09/f357c446c39d-proofs-for-free.md"
+  },
+  {
+    "id": "9aaa3714ce73",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "openai",
+    "publishedAt": "2026-12-09T18:00:00.000Z",
+    "tags": [
+      "product",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "path": "news/2026/12/09/9aaa3714ce73-openai-and-moonshot-partner-to-introduce-earlier-interventio.md"
+  },
+  {
     "id": "652168069b83",
     "title": "Anthropic tries to block Claude from being used to crack security systems",
     "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
@@ -24,9 +172,9 @@
       "model",
       "safety"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic tries to block Claude from being used to crack security systems",
-    "points": 136,
+    "points": 229,
     "path": "news/2026/12/09/652168069b83-anthropic-tries-to-block-claude-from-being-used-to-crack-sec.md"
   },
   {
@@ -57,6 +205,20 @@
     "path": "news/2026/12/09/ab54aee8fed5-we-re-co-designing-an-ai-research-assistant-for-policymakers.md"
   },
   {
+    "id": "3f6e3bca2943",
+    "title": "AI's water use is colossal – scientists are now revealing just how big",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8",
+    "source": "hackernews",
+    "publishedAt": "2026-12-09T16:43:20Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "AI's water use is colossal – scientists are now revealing just how big",
+    "points": 56,
+    "path": "news/2026/12/09/3f6e3bca2943-ai-s-water-use-is-colossal-scientists-are-now-revealing-just.md"
+  },
+  {
     "id": "8e6b1c07d0ac",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -79,7 +241,7 @@
     ],
     "importance": 3,
     "summary": "Theta – A foundation model trained on neural network weights directly",
-    "points": 355,
+    "points": 561,
     "path": "news/2026/12/09/b5c656f20056-theta-a-foundation-model-trained-on-neural-network-weights-d.md"
   },
   {
@@ -93,8 +255,20 @@
     ],
     "importance": 2,
     "summary": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-    "points": 103,
+    "points": 117,
     "path": "news/2026/12/09/a536bbb3f5f7-americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-i.md"
+  },
+  {
+    "id": "d07834eb3d56",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "openai",
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "How much water and electricity does AI use?",
+    "points": 243,
+    "path": "news/2026/12/09/d07834eb3d56-how-much-water-and-electricity-does-ai-use.md"
   },
   {
     "id": "cbafc0cc6f94",
@@ -121,7 +295,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI made me quit my developer career",
-    "points": 104,
+    "points": 115,
     "path": "news/2026/12/09/1a9b2a6c5f81-ai-made-me-quit-my-developer-career.md"
   },
   {
@@ -188,7 +362,7 @@
     ],
     "importance": 3,
     "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "points": 473,
+    "points": 499,
     "path": "news/2026/12/08/c065b1239f22-un-cri-de-c-ur-chiffr-restricting-llm-usage-for-cryptography.md"
   },
   {
@@ -200,7 +374,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I worry about superhuman AI persuasion",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/08/12f0d5a58b98-why-i-worry-about-superhuman-ai-persuasion.md"
   },
   {
@@ -215,7 +389,7 @@
     ],
     "importance": 2,
     "summary": "A.I. may threaten vital tool for digital security, NSA fears",
-    "points": 57,
+    "points": 58,
     "path": "news/2026/12/08/48d97d642a8b-a-i-may-threaten-vital-tool-for-digital-security-nsa-fears.md"
   },
   {
@@ -227,7 +401,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I am curious about the anti-AI motivations",
-    "points": 446,
+    "points": 505,
     "path": "news/2026/12/08/939a906a9d05-i-am-curious-about-the-anti-ai-motivations.md"
   },
   {
@@ -239,7 +413,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "points": 585,
+    "points": 588,
     "path": "news/2026/12/08/a94a24eb4149-senators-at-jensen-huang-s-hearing-got-1-2m-in-anthropic-rel.md"
   },
   {
@@ -266,7 +440,7 @@
     ],
     "importance": 3,
     "summary": "Copilot Fusion",
-    "points": 219,
+    "points": 224,
     "path": "news/2026/12/08/f58d010746db-copilot-fusion.md"
   },
   {
@@ -280,7 +454,7 @@
     ],
     "importance": 3,
     "summary": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-    "points": 225,
+    "points": 227,
     "path": "news/2026/12/08/bca5bf63b0e2-updates-to-our-usage-policy-and-cyber-safeguards-for-cryptan.md"
   },
   {
@@ -292,7 +466,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Nano Banana 3",
-    "points": 1265,
+    "points": 1299,
     "path": "news/2026/12/08/7bf182a7c578-nano-banana-3.md"
   },
   {
@@ -304,7 +478,7 @@
     "tags": [],
     "importance": 3,
     "summary": "State of AI, 2026",
-    "points": 586,
+    "points": 622,
     "path": "news/2026/12/08/c4edf539eef4-state-of-ai-2026.md"
   },
   {
@@ -340,7 +514,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
-    "points": 54,
+    "points": 56,
     "path": "news/2026/12/08/fa8309bb4723-muse-ember-1-1-pushing-the-intelligence-efficiency-frontier.md"
   },
   {
@@ -352,7 +526,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic makes first payment in record £1.1B settlement",
-    "points": 157,
+    "points": 159,
     "path": "news/2026/12/08/dd90a28ef700-anthropic-makes-first-payment-in-record-1-1b-settlement.md"
   },
   {
@@ -366,7 +540,7 @@
     ],
     "importance": 3,
     "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "points": 1048,
+    "points": 1092,
     "path": "news/2026/12/08/d499cbfade67-on-donald-knuth-s-lecture-claude-and-the-art-of-computer-pro.md"
   },
   {
@@ -381,6 +555,21 @@
     "path": "news/2026/12/08/d8b919d25b69-nano-banana-3-brings-precise-creative-control-to-your-images.md"
   },
   {
+    "id": "d41cf6f493c7",
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "url": "https://github.com/riseandignite/minimail",
+    "source": "hackernews",
+    "publishedAt": "2026-12-08T12:47:36Z",
+    "tags": [
+      "tool",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "points": 53,
+    "path": "news/2026/12/08/d41cf6f493c7-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai.md"
+  },
+  {
     "id": "98f6b37d8224",
     "title": "Local LLM Development is here?",
     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
@@ -392,7 +581,7 @@
     ],
     "importance": 3,
     "summary": "Local LLM Development is here?",
-    "points": 479,
+    "points": 504,
     "path": "news/2026/12/08/98f6b37d8224-local-llm-development-is-here.md"
   },
   {
@@ -430,7 +619,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI circular financing, mapped: is there an AI bubble?",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/08/776278e8d86e-ai-circular-financing-mapped-is-there-an-ai-bubble.md"
   },
   {
@@ -477,7 +666,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Beyond the Theorem Economy",
-    "points": 122,
+    "points": 123,
     "path": "news/2026/12/07/505696335fa9-beyond-the-theorem-economy.md"
   },
   {
@@ -504,7 +693,7 @@
     "tags": [],
     "importance": 2,
     "summary": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-    "points": 118,
+    "points": 119,
     "path": "news/2026/12/07/a75bcf2f4d8c-nyc-schools-shut-off-ai-features-in-google-search-we-are-tak.md"
   },
   {
