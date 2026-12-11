@@ -5,8 +5,8 @@ url: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
 source: hackernews
 published_at: 2026-12-10T08:34:00Z
 fetched_at: 2026-12-11T04:53:43.695Z
-importance: 2
-points: 196
+importance: 3
+points: 210
 tags: [model]
 ---
 
