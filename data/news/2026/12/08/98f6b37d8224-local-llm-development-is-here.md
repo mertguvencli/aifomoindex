@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-08T11:43:29Z
 fetched_at: 2026-12-08T17:19:22.715Z
 importance: 3
-points: 504
+points: 509
 tags: [model, opensource]
 ---
 

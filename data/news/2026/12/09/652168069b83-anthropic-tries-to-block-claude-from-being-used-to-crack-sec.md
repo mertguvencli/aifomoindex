@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-09T17:06:21Z
 fetched_at: 2026-12-09T19:31:19.230Z
 importance: 3
-points: 229
+points: 235
 tags: [model, safety]
 ---
 
