@@ -6,7 +6,7 @@ source: openai
 published_at: 2026-12-11T19:00:00.000Z
 fetched_at: 2026-12-11T22:32:57.434Z
 importance: 3
-points: 826
+points: 1512
 tags: [product]
 ---
 

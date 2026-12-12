@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-10T19:11:45Z
 fetched_at: 2026-12-11T22:32:57.434Z
 importance: 3
-points: 439
+points: 469
 tags: [model, funding]
 ---
 

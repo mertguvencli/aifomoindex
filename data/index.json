@@ -1,5 +1,71 @@
 [
   {
+    "id": "68ba022bdf55",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T06:09:21Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 3,
+    "summary": "Search smuggling: AI rigs its research to prove its point",
+    "points": 206,
+    "path": "news/2026/12/12/68ba022bdf55-search-smuggling-ai-rigs-its-research-to-prove-its-point.md"
+  },
+  {
+    "id": "c1d738d73939",
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "url": "https://eraofai.org/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T01:34:36Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "points": 70,
+    "path": "news/2026/12/12/c1d738d73939-show-hn-ai-era-an-open-timeline-of-artificial-intelligence-s.md"
+  },
+  {
+    "id": "4bd05a44d495",
+    "title": "PostHog got attacked and what we're doing about it",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-11T22:46:00Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "PostHog got attacked and what we're doing about it",
+    "points": 169,
+    "path": "news/2026/12/11/4bd05a44d495-posthog-got-attacked-and-what-we-re-doing-about-it.md"
+  },
+  {
+    "id": "56d49c410435",
+    "title": "AI is about to bestow income inequality we've never seen before",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "source": "hackernews",
+    "publishedAt": "2026-12-11T22:36:40Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI is about to bestow income inequality we've never seen before",
+    "points": 64,
+    "path": "news/2026/12/11/56d49c410435-ai-is-about-to-bestow-income-inequality-we-ve-never-seen-bef.md"
+  },
+  {
+    "id": "a784a5303c50",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "source": "hackernews",
+    "publishedAt": "2026-12-11T21:12:51Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "points": 432,
+    "path": "news/2026/12/11/a784a5303c50-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower.md"
+  },
+  {
     "id": "c530ccf18939",
     "title": "Introducing GPT‑6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -10,7 +76,7 @@
     ],
     "importance": 3,
     "summary": "Introducing GPT‑6.3 Astra",
-    "points": 826,
+    "points": 1512,
     "path": "news/2026/12/11/c530ccf18939-introducing-gpt-6-3-astra.md"
   },
   {
@@ -22,9 +88,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "points": 148,
+    "points": 211,
     "path": "news/2026/12/11/1dff474bfb30-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinfor.md"
   },
   {
@@ -38,7 +104,7 @@
     ],
     "importance": 3,
     "summary": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-    "points": 274,
+    "points": 461,
     "path": "news/2026/12/11/8f02912c4466-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-.md"
   },
   {
@@ -65,7 +131,7 @@
     ],
     "importance": 3,
     "summary": "A Statement from Cryptography Researchers",
-    "points": 283,
+    "points": 463,
     "path": "news/2026/12/11/c81598cfb837-a-statement-from-cryptography-researchers.md"
   },
   {
@@ -79,7 +145,7 @@
     ],
     "importance": 3,
     "summary": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "points": 1691,
+    "points": 2008,
     "path": "news/2026/12/11/0e6525780b25-dario-amodei-wants-to-destroy-open-llms-through-the-trace-ac.md"
   },
   {
@@ -91,7 +157,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "points": 389,
+    "points": 399,
     "path": "news/2026/12/11/6cc2f319c585-whoops-we-all-relied-on-microsoft-and-got-burned-again.md"
   },
   {
@@ -106,7 +172,7 @@
     ],
     "importance": 3,
     "summary": "OpenFace – A permanent archive for open-source AI models",
-    "points": 809,
+    "points": 959,
     "path": "news/2026/12/11/bcdc7d0a0d0f-openface-a-permanent-archive-for-open-source-ai-models.md"
   },
   {
@@ -118,7 +184,7 @@
     "tags": [],
     "importance": 3,
     "summary": "How to Make Real Pixel Art Games with AI",
-    "points": 240,
+    "points": 242,
     "path": "news/2026/12/11/610a1ab61313-how-to-make-real-pixel-art-games-with-ai.md"
   },
   {
@@ -132,7 +198,7 @@
     ],
     "importance": 3,
     "summary": "Is your son an open source AI hacker?",
-    "points": 1068,
+    "points": 1123,
     "path": "news/2026/12/11/ecd1b873a8d9-is-your-son-an-open-source-ai-hacker.md"
   },
   {
@@ -147,7 +213,7 @@
     ],
     "importance": 3,
     "summary": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-    "points": 911,
+    "points": 952,
     "path": "news/2026/12/11/ff5432ff1ab8-us-govt-and-frontier-ai-labs-plotting-to-quickly-kill-off-op.md"
   },
   {
@@ -161,7 +227,7 @@
     ],
     "importance": 3,
     "summary": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "points": 509,
+    "points": 526,
     "path": "news/2026/12/11/4eeefaf6e7b5-claude-tried-to-hide-its-thinking-in-a-made-up-language-a-li.md"
   },
   {
@@ -173,7 +239,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Pretraining Data Can Play a Large Role in Misalignment",
-    "points": 245,
+    "points": 250,
     "path": "news/2026/12/11/c8d864f0a976-pretraining-data-can-play-a-large-role-in-misalignment.md"
   },
   {
@@ -187,7 +253,7 @@
     ],
     "importance": 2,
     "summary": "A Show HN with 2 points and no comments got 60 cold emails",
-    "points": 103,
+    "points": 106,
     "path": "news/2026/12/11/48cb0549aa17-a-show-hn-with-2-points-and-no-comments-got-60-cold-emails.md"
   },
   {
@@ -197,9 +263,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-11T00:31:36Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Artex: AI autonomous penetration testing system",
-    "points": 192,
+    "points": 207,
     "path": "news/2026/12/11/d613713582a8-artex-ai-autonomous-penetration-testing-system.md"
   },
   {
@@ -250,7 +316,7 @@
     "tags": [],
     "importance": 2,
     "summary": "David Fowler has decided to leave Microsoft",
-    "points": 60,
+    "points": 70,
     "path": "news/2026/12/10/a2cc9cc66366-david-fowler-has-decided-to-leave-microsoft.md"
   },
   {
@@ -294,7 +360,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-    "points": 439,
+    "points": 469,
     "path": "news/2026/12/10/e1f9a5d791bf-deepseek-weighs-250b-ipo-valuation-filing-by-early-february-.md"
   },
   {
@@ -310,7 +376,7 @@
     ],
     "importance": 3,
     "summary": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-    "points": 212,
+    "points": 215,
     "path": "news/2026/12/10/20fc6456c4f7-two-house-bills-target-open-weight-ai-with-kyc-checks-and-we.md"
   },
   {
@@ -324,7 +390,7 @@
     ],
     "importance": 2,
     "summary": "Claude likes to silently change your contracts",
-    "points": 95,
+    "points": 96,
     "path": "news/2026/12/10/8f201f59da00-claude-likes-to-silently-change-your-contracts.md"
   },
   {
@@ -350,7 +416,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Transcribe 1",
-    "points": 577,
+    "points": 583,
     "path": "news/2026/12/10/3ac70b86c0c6-gemini-transcribe-1.md"
   },
   {
@@ -373,7 +439,7 @@
     "tags": [],
     "importance": 2,
     "summary": "What 490k people told Anthropic they want from AI",
-    "points": 94,
+    "points": 95,
     "path": "news/2026/12/10/fa18a197ceed-what-490k-people-told-anthropic-they-want-from-ai.md"
   },
   {
@@ -455,7 +521,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-    "points": 93,
+    "points": 94,
     "path": "news/2026/12/10/f75d64128de6-google-translate-engineer-resigns-in-protest-of-ai-recursive.md"
   },
   {
@@ -518,7 +584,7 @@
     ],
     "importance": 3,
     "summary": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "points": 210,
+    "points": 212,
     "path": "news/2026/12/10/1a5204b835d8-unbricking-six-google-wifi-pucks-for-7-by-rubberducking-clau.md"
   },
   {
@@ -556,7 +622,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Ultra-wideband pt. 1 – how it works",
-    "points": 67,
+    "points": 68,
     "path": "news/2026/12/10/6b7d96a03f76-show-hn-ultra-wideband-pt-1-how-it-works.md"
   },
   {
@@ -568,7 +634,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A bill to provide for federal oversight of frontier AI [pdf]",
-    "points": 444,
+    "points": 446,
     "path": "news/2026/12/10/8f147ba9fed4-a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf.md"
   },
   {
@@ -625,7 +691,7 @@
     "importance": 2,
     "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
     "path": "news/2026/12/10/1b61f1688c13-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-.md",
-    "points": 119
+    "points": 123
   },
   {
     "id": "e472e806ce23",
@@ -638,7 +704,7 @@
     ],
     "importance": 2,
     "summary": "Try your Google AI Ultra plan in eligible coding agents",
-    "points": 94,
+    "points": 95,
     "path": "news/2026/12/09/e472e806ce23-try-your-google-ai-ultra-plan-in-eligible-coding-agents.md"
   },
   {
@@ -708,7 +774,7 @@
     ],
     "importance": 3,
     "summary": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-    "points": 1143,
+    "points": 1148,
     "path": "news/2026/12/09/20c6a17d423e-dario-amodei-approved-torrenting-5m-books-from-libgen-lawsui.md"
   },
   {
@@ -722,7 +788,7 @@
     ],
     "importance": 3,
     "summary": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-    "points": 460,
+    "points": 461,
     "path": "news/2026/12/09/4b9f1658a18c-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-.md"
   },
   {
@@ -734,7 +800,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Proofs for Free",
-    "points": 246,
+    "points": 247,
     "path": "news/2026/12/09/f357c446c39d-proofs-for-free.md"
   },
   {
@@ -830,7 +896,7 @@
     ],
     "importance": 3,
     "summary": "Theta – A foundation model trained on neural network weights directly",
-    "points": 604,
+    "points": 605,
     "path": "news/2026/12/09/b5c656f20056-theta-a-foundation-model-trained-on-neural-network-weights-d.md"
   },
   {
@@ -844,7 +910,7 @@
     ],
     "importance": 2,
     "summary": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-    "points": 118,
+    "points": 119,
     "path": "news/2026/12/09/a536bbb3f5f7-americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-i.md"
   },
   {
@@ -856,7 +922,7 @@
     "tags": [],
     "importance": 3,
     "summary": "How much water and electricity does AI use?",
-    "points": 263,
+    "points": 264,
     "path": "news/2026/12/09/d07834eb3d56-how-much-water-and-electricity-does-ai-use.md"
   },
   {
