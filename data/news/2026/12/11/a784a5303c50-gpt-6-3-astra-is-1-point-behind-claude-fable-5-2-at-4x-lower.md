@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-11T21:12:51Z
 fetched_at: 2026-12-12T12:42:10.071Z
 importance: 3
-points: 432
+points: 507
 tags: [model]
 ---
 
