@@ -1,5 +1,253 @@
 [
   {
+    "id": "227cc7531f91",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "huggingface",
+    "publishedAt": "2026-12-14T21:49:44.000Z",
+    "tags": [
+      "infra",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "path": "news/2026/12/14/227cc7531f91-programmatic-inference-compiling-requests-into-self-verifyin.md"
+  },
+  {
+    "id": "974ad9b2839a",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "openai",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "path": "news/2026/12/14/974ad9b2839a-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-sa.md"
+  },
+  {
+    "id": "501879353eb1",
+    "title": "I got hacked and now treat local security with more care",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T19:14:50Z",
+    "tags": [
+      "opensource",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "I got hacked and now treat local security with more care",
+    "points": 127,
+    "path": "news/2026/12/14/501879353eb1-i-got-hacked-and-now-treat-local-security-with-more-care.md"
+  },
+  {
+    "id": "db0dc8bb8f48",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "openai",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Meet Skydive",
+    "points": 889,
+    "path": "news/2026/12/14/db0dc8bb8f48-meet-skydive.md"
+  },
+  {
+    "id": "07658956d3a4",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "openai",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Is insurance the answer?",
+    "path": "news/2026/12/14/07658956d3a4-is-insurance-the-answer.md"
+  },
+  {
+    "id": "6c2e4ad3655e",
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "url": "https://github.com/gradiated/grad",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T17:25:06Z",
+    "tags": [
+      "research",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Grad – open-source post-training stack for developers",
+    "points": 140,
+    "path": "news/2026/12/14/6c2e4ad3655e-show-hn-grad-open-source-post-training-stack-for-developers.md"
+  },
+  {
+    "id": "300e45c3aa4c",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T17:12:31Z",
+    "tags": [
+      "model",
+      "tool"
+    ],
+    "importance": 3,
+    "summary": "Gemini Agent",
+    "points": 361,
+    "path": "news/2026/12/14/300e45c3aa4c-gemini-agent.md"
+  },
+  {
+    "id": "8b46455bbf20",
+    "title": "v6.1 and v6.1-wild: crisper vocals and more control",
+    "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+    "source": "suno",
+    "publishedAt": "2026-12-14T16:53:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "v6.1 and v6.1-wild: crisper vocals and more control",
+    "path": "news/2026/12/14/8b46455bbf20-v6-1-and-v6-1-wild-crisper-vocals-and-more-control.md"
+  },
+  {
+    "id": "252b45e91cb0",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "url": "https://agentjam.com",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T15:50:47Z",
+    "tags": [
+      "tool",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "points": 55,
+    "path": "news/2026/12/14/252b45e91cb0-launch-hn-agentjam-yc-w25-allow-your-agent-to-speak-to-any-a.md"
+  },
+  {
+    "id": "448633e6d390",
+    "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+    "url": "https://bbodi.github.io/pomarlang/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T15:18:16Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Pomar – Small, fast compiling, system programming language",
+    "points": 52,
+    "path": "news/2026/12/14/448633e6d390-show-hn-pomar-small-fast-compiling-system-programming-langua.md"
+  },
+  {
+    "id": "b226f23f9be6",
+    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T13:59:18Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "DeepSeek v4.1 Flash 1214 after an hour of use",
+    "points": 161,
+    "path": "news/2026/12/14/b226f23f9be6-deepseek-v4-1-flash-1214-after-an-hour-of-use.md"
+  },
+  {
+    "id": "f7e4c71be154",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T12:40:17Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "DeepSeek-v4.1-Flash-1214",
+    "points": 1786,
+    "path": "news/2026/12/14/f7e4c71be154-deepseek-v4-1-flash-1214.md"
+  },
+  {
+    "id": "f3b1cb7a9a76",
+    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T12:20:10Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+    "points": 68,
+    "path": "news/2026/12/14/f3b1cb7a9a76-radio-ga-ga-replaces-screens-with-analog-dials-and-e-ink-dis.md"
+  },
+  {
+    "id": "050531955e6e",
+    "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T12:06:02Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "DeepSeek-v4.1-Flash-1214 weights are out",
+    "points": 77,
+    "path": "news/2026/12/14/050531955e6e-deepseek-v4-1-flash-1214-weights-are-out.md"
+  },
+  {
+    "id": "062ab09e0119",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "openai",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Preserving human understanding in the age of superintelligence",
+    "path": "news/2026/12/14/062ab09e0119-preserving-human-understanding-in-the-age-of-superintelligen.md"
+  },
+  {
+    "id": "deda461cdf16",
+    "title": "How AI is impacting Math 55 at Harvard",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T06:52:28Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "How AI is impacting Math 55 at Harvard",
+    "points": 69,
+    "path": "news/2026/12/14/deda461cdf16-how-ai-is-impacting-math-55-at-harvard.md"
+  },
+  {
+    "id": "26262658936a",
+    "title": "Young viewers are losing interest in AI-made content",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T01:37:28Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Young viewers are losing interest in AI-made content",
+    "points": 565,
+    "path": "news/2026/12/14/26262658936a-young-viewers-are-losing-interest-in-ai-made-content.md"
+  },
+  {
+    "id": "5410625b4f9d",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "openai",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "path": "news/2026/12/14/5410625b4f9d-at-coderabbit-a-designer-turns-ideas-into-software-with-code.md"
+  },
+  {
+    "id": "f6243db8f522",
+    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "source": "deepseek",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+    "path": "news/2026/12/14/f6243db8f522-deepseek-v4-1-flash-1214-more-autonomy-less-effort.md"
+  },
+  {
     "id": "978fdd44d265",
     "title": "AI is writing the equivalent of the public internet every 15 days",
     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
@@ -8,7 +256,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI is writing the equivalent of the public internet every 15 days",
-    "points": 358,
+    "points": 438,
     "path": "news/2026/12/13/978fdd44d265-ai-is-writing-the-equivalent-of-the-public-internet-every-15.md"
   },
   {
@@ -22,7 +270,7 @@
     ],
     "importance": 2,
     "summary": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "points": 91,
+    "points": 105,
     "path": "news/2026/12/13/3cdcdfe6834c-ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-sp.md"
   },
   {
@@ -34,7 +282,7 @@
     "tags": [],
     "importance": 2,
     "summary": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "points": 141,
+    "points": 149,
     "path": "news/2026/12/13/6d946cb0ad8e-s-transistors-reports-99-86-pilot-line-wafer-yield-for-graph.md"
   },
   {
@@ -58,7 +306,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Algebraic Independence of Odd Zeta Values [pdf]",
-    "points": 67,
+    "points": 69,
     "path": "news/2026/12/12/9ea7545e862f-algebraic-independence-of-odd-zeta-values-pdf.md"
   },
   {
@@ -70,7 +318,7 @@
     "tags": [],
     "importance": 2,
     "summary": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "points": 122,
+    "points": 124,
     "path": "news/2026/12/12/03fade185dea-openai-claims-a-proof-of-schanuel-s-conjecture-pdf.md"
   },
   {
@@ -84,7 +332,7 @@
     ],
     "importance": 3,
     "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "points": 444,
+    "points": 694,
     "path": "news/2026/12/12/7b9eec91640a-ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30.md"
   },
   {
@@ -96,7 +344,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-    "points": 58,
+    "points": 63,
     "path": "news/2026/12/12/8954d4e45862-ai-has-cracked-russia-s-doomsday-radio-the-most-famous-numbe.md"
   },
   {
@@ -110,7 +358,7 @@
     ],
     "importance": 2,
     "summary": "Claude Ultra Plan now only 10x Pro",
-    "points": 68,
+    "points": 70,
     "path": "news/2026/12/12/58333316475e-claude-ultra-plan-now-only-10x-pro.md"
   },
   {
@@ -122,7 +370,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI reportedly sees major revenue slowdown",
-    "points": 205,
+    "points": 214,
     "path": "news/2026/12/12/bf85c74ca7ee-openai-reportedly-sees-major-revenue-slowdown.md"
   },
   {
@@ -134,7 +382,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-    "points": 70,
+    "points": 71,
     "path": "news/2026/12/12/27a11defed6f-anthropic-employees-using-newfound-wealth-to-build-sprawling.md"
   },
   {
@@ -146,7 +394,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The abc conjecture [pdf]",
-    "points": 619,
+    "points": 633,
     "path": "news/2026/12/12/02592788b837-the-abc-conjecture-pdf.md"
   },
   {
@@ -158,9 +406,9 @@
     "tags": [
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Show HN: No Slop UI",
-    "points": 198,
+    "points": 207,
     "path": "news/2026/12/12/d068d7989d4f-show-hn-no-slop-ui.md"
   },
   {
@@ -174,7 +422,7 @@
     ],
     "importance": 3,
     "summary": "Search smuggling: AI rigs its research to prove its point",
-    "points": 766,
+    "points": 781,
     "path": "news/2026/12/12/68ba022bdf55-search-smuggling-ai-rigs-its-research-to-prove-its-point.md"
   },
   {
