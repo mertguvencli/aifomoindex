@@ -1,5 +1,31 @@
 [
   {
+    "id": "978fdd44d265",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "source": "hackernews",
+    "publishedAt": "2026-12-13T19:06:06Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "AI is writing the equivalent of the public internet every 15 days",
+    "points": 358,
+    "path": "news/2026/12/13/978fdd44d265-ai-is-writing-the-equivalent-of-the-public-internet-every-15.md"
+  },
+  {
+    "id": "3cdcdfe6834c",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "source": "hackernews",
+    "publishedAt": "2026-12-13T18:47:49Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "points": 91,
+    "path": "news/2026/12/13/3cdcdfe6834c-ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-sp.md"
+  },
+  {
     "id": "6d946cb0ad8e",
     "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
     "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
@@ -8,7 +34,7 @@
     "tags": [],
     "importance": 2,
     "summary": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "points": 66,
+    "points": 141,
     "path": "news/2026/12/13/6d946cb0ad8e-s-transistors-reports-99-86-pilot-line-wafer-yield-for-graph.md"
   },
   {
@@ -32,7 +58,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Algebraic Independence of Odd Zeta Values [pdf]",
-    "points": 59,
+    "points": 67,
     "path": "news/2026/12/12/9ea7545e862f-algebraic-independence-of-odd-zeta-values-pdf.md"
   },
   {
@@ -44,8 +70,34 @@
     "tags": [],
     "importance": 2,
     "summary": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-    "points": 116,
+    "points": 122,
     "path": "news/2026/12/12/03fade185dea-openai-claims-a-proof-of-schanuel-s-conjecture-pdf.md"
+  },
+  {
+    "id": "7b9eec91640a",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T21:18:38Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 3,
+    "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "points": 444,
+    "path": "news/2026/12/12/7b9eec91640a-ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30.md"
+  },
+  {
+    "id": "8954d4e45862",
+    "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+    "url": "https://100toolkit.com/blog/uvb-76/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-12T21:12:56Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+    "points": 58,
+    "path": "news/2026/12/12/8954d4e45862-ai-has-cracked-russia-s-doomsday-radio-the-most-famous-numbe.md"
   },
   {
     "id": "58333316475e",
@@ -58,7 +110,7 @@
     ],
     "importance": 2,
     "summary": "Claude Ultra Plan now only 10x Pro",
-    "points": 60,
+    "points": 68,
     "path": "news/2026/12/12/58333316475e-claude-ultra-plan-now-only-10x-pro.md"
   },
   {
@@ -68,9 +120,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-12T21:00:02Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "OpenAI reportedly sees major revenue slowdown",
-    "points": 156,
+    "points": 205,
     "path": "news/2026/12/12/bf85c74ca7ee-openai-reportedly-sees-major-revenue-slowdown.md"
   },
   {
@@ -82,7 +134,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-    "points": 66,
+    "points": 70,
     "path": "news/2026/12/12/27a11defed6f-anthropic-employees-using-newfound-wealth-to-build-sprawling.md"
   },
   {
@@ -94,7 +146,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The abc conjecture [pdf]",
-    "points": 537,
+    "points": 619,
     "path": "news/2026/12/12/02592788b837-the-abc-conjecture-pdf.md"
   },
   {
@@ -108,7 +160,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: No Slop UI",
-    "points": 162,
+    "points": 198,
     "path": "news/2026/12/12/d068d7989d4f-show-hn-no-slop-ui.md"
   },
   {
@@ -122,7 +174,7 @@
     ],
     "importance": 3,
     "summary": "Search smuggling: AI rigs its research to prove its point",
-    "points": 720,
+    "points": 766,
     "path": "news/2026/12/12/68ba022bdf55-search-smuggling-ai-rigs-its-research-to-prove-its-point.md"
   },
   {
@@ -136,7 +188,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-    "points": 96,
+    "points": 100,
     "path": "news/2026/12/12/c1d738d73939-show-hn-ai-era-an-open-timeline-of-artificial-intelligence-s.md"
   },
   {
@@ -148,7 +200,7 @@
     "tags": [],
     "importance": 2,
     "summary": "PostHog got attacked and what we're doing about it",
-    "points": 183,
+    "points": 187,
     "path": "news/2026/12/11/4bd05a44d495-posthog-got-attacked-and-what-we-re-doing-about-it.md"
   },
   {
@@ -160,7 +212,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI is about to bestow income inequality we've never seen before",
-    "points": 69,
+    "points": 70,
     "path": "news/2026/12/11/56d49c410435-ai-is-about-to-bestow-income-inequality-we-ve-never-seen-bef.md"
   },
   {
@@ -174,7 +226,7 @@
     ],
     "importance": 3,
     "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "points": 507,
+    "points": 521,
     "path": "news/2026/12/11/a784a5303c50-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower.md"
   },
   {
@@ -188,7 +240,7 @@
     ],
     "importance": 3,
     "summary": "Introducing GPT‑6.3 Astra",
-    "points": 1724,
+    "points": 1745,
     "path": "news/2026/12/11/c530ccf18939-introducing-gpt-6-3-astra.md"
   },
   {
@@ -202,7 +254,7 @@
     ],
     "importance": 3,
     "summary": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "points": 223,
+    "points": 224,
     "path": "news/2026/12/11/1dff474bfb30-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinfor.md"
   },
   {
@@ -216,7 +268,7 @@
     ],
     "importance": 3,
     "summary": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-    "points": 517,
+    "points": 524,
     "path": "news/2026/12/11/8f02912c4466-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-.md"
   },
   {
@@ -243,7 +295,7 @@
     ],
     "importance": 3,
     "summary": "A Statement from Cryptography Researchers",
-    "points": 552,
+    "points": 566,
     "path": "news/2026/12/11/c81598cfb837-a-statement-from-cryptography-researchers.md"
   },
   {
@@ -257,7 +309,7 @@
     ],
     "importance": 3,
     "summary": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "points": 2083,
+    "points": 2093,
     "path": "news/2026/12/11/0e6525780b25-dario-amodei-wants-to-destroy-open-llms-through-the-trace-ac.md"
   },
   {
@@ -269,7 +321,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "points": 401,
+    "points": 403,
     "path": "news/2026/12/11/6cc2f319c585-whoops-we-all-relied-on-microsoft-and-got-burned-again.md"
   },
   {
@@ -284,7 +336,7 @@
     ],
     "importance": 3,
     "summary": "OpenFace – A permanent archive for open-source AI models",
-    "points": 991,
+    "points": 1000,
     "path": "news/2026/12/11/bcdc7d0a0d0f-openface-a-permanent-archive-for-open-source-ai-models.md"
   },
   {
@@ -296,7 +348,7 @@
     "tags": [],
     "importance": 3,
     "summary": "How to Make Real Pixel Art Games with AI",
-    "points": 244,
+    "points": 246,
     "path": "news/2026/12/11/610a1ab61313-how-to-make-real-pixel-art-games-with-ai.md"
   },
   {
@@ -310,7 +362,7 @@
     ],
     "importance": 3,
     "summary": "Is your son an open source AI hacker?",
-    "points": 1149,
+    "points": 1161,
     "path": "news/2026/12/11/ecd1b873a8d9-is-your-son-an-open-source-ai-hacker.md"
   },
   {
@@ -815,7 +867,7 @@
     "importance": 2,
     "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
     "path": "news/2026/12/10/1b61f1688c13-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-.md",
-    "points": 125
+    "points": 126
   },
   {
     "id": "e472e806ce23",

@@ -5,8 +5,8 @@ url: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-rid
 source: hackernews
 published_at: 2026-12-12T21:00:02Z
 fetched_at: 2026-12-13T07:07:54.502Z
-importance: 2
-points: 156
+importance: 3
+points: 205
 tags: []
 ---
 
