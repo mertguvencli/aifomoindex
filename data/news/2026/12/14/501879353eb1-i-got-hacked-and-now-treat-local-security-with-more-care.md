@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-14T19:14:50Z
 fetched_at: 2026-12-14T23:42:43.385Z
 importance: 3
-points: 423
+points: 428
 tags: [opensource, safety]
 ---
 

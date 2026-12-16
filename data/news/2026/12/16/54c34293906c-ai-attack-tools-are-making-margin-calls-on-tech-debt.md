@@ -5,8 +5,8 @@ url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls
 source: hackernews
 published_at: 2026-12-16T03:26:39Z
 fetched_at: 2026-12-16T08:12:12.997Z
-importance: 2
-points: 172
+importance: 3
+points: 475
 tags: [tool]
 ---
 
