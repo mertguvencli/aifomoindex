@@ -1,5 +1,211 @@
 [
   {
+    "id": "54c34293906c",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T03:26:39Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "AI attack tools are making margin calls on tech debt",
+    "points": 172,
+    "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
+  },
+  {
+    "id": "b15104217f6b",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T01:42:12Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Way faster lossless compression with LLMs",
+    "points": 120,
+    "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
+  },
+  {
+    "id": "5252525a077a",
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T01:02:34Z",
+    "tags": [
+      "model",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "points": 54,
+    "path": "news/2026/12/16/5252525a077a-can-ai-models-think-creatively-scientists-fed-them-fake-univ.md"
+  },
+  {
+    "id": "c876e3b0ceac",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T22:07:20Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Gemini Decision 2",
+    "points": 382,
+    "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
+  },
+  {
+    "id": "6ecec3291e53",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T21:57:34Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "AI was cheap until we couldn't work without it",
+    "points": 206,
+    "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
+  },
+  {
+    "id": "f3f6dc27be45",
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T19:14:36Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "OpenPilot 1.0",
+    "points": 813,
+    "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
+  },
+  {
+    "id": "b96ae86f7e96",
+    "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T18:44:36Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "points": 64,
+    "path": "news/2026/12/15/b96ae86f7e96-meta-is-ripping-books-apart-to-scan-them-in-bid-to-catch-up-.md"
+  },
+  {
+    "id": "4301242bde4f",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T18:36:08Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Lyria 4: Evolving music generation into co-production",
+    "points": 108,
+    "path": "news/2026/12/15/4301242bde4f-lyria-4-evolving-music-generation-into-co-production.md"
+  },
+  {
+    "id": "f32437f6f03e",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-15T18:01:30.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Lyria 4: Evolving music generation into co-production",
+    "path": "news/2026/12/15/f32437f6f03e-lyria-4-evolving-music-generation-into-co-production.md"
+  },
+  {
+    "id": "470c3da240f3",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "huggingface",
+    "publishedAt": "2026-12-15T18:00:53.000Z",
+    "tags": [
+      "model",
+      "infra",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "path": "news/2026/12/15/470c3da240f3-nvidia-kumo-labs-tabular-language-prediction-model-brings-ta.md"
+  },
+  {
+    "id": "4e15380ee7ce",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "openai",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The judgement bubble",
+    "path": "news/2026/12/15/4e15380ee7ce-the-judgement-bubble.md"
+  },
+  {
+    "id": "e86aae62215a",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "openai",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Dynamic Weird Machine Programming",
+    "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md"
+  },
+  {
+    "id": "a1bd67d34520",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "googleai",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "A more helpful creative agent in Google Flow",
+    "path": "news/2026/12/15/a1bd67d34520-a-more-helpful-creative-agent-in-google-flow.md"
+  },
+  {
+    "id": "c6f69cb6981c",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-15T17:53:30.000Z",
+    "tags": [
+      "model",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "How Gemini 4 is helping scientists accelerate their research",
+    "path": "news/2026/12/15/c6f69cb6981c-how-gemini-4-is-helping-scientists-accelerate-their-research.md"
+  },
+  {
+    "id": "a97f5886210b",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "googleai",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
+    "tags": [
+      "model",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "How Gemini 4 is helping scientists accelerate their research",
+    "path": "news/2026/12/15/a97f5886210b-how-gemini-4-is-helping-scientists-accelerate-their-research.md"
+  },
+  {
+    "id": "ebdaebc3f1af",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T16:19:24Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "points": 208,
+    "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
+  },
+  {
     "id": "b0322f4778df",
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -13,6 +219,32 @@
     "path": "news/2026/12/15/b0322f4778df-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-.md"
   },
   {
+    "id": "9f09ffaf35ee",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T15:44:26Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "points": 54,
+    "path": "news/2026/12/15/9f09ffaf35ee-harnesskg-evolving-hypergraph-memory-for-llm-context-enginee.md"
+  },
+  {
+    "id": "3f2ae2b1f277",
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T15:15:41Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "points": 91,
+    "path": "news/2026/12/15/3f2ae2b1f277-beal-s-conjecture-has-been-solved-by-openai-pdf.md"
+  },
+  {
     "id": "fa7c3af4218f",
     "title": "Perplexity: The Browser in the Agent API",
     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
@@ -23,7 +255,7 @@
     ],
     "importance": 2,
     "summary": "Perplexity: The Browser in the Agent API",
-    "points": 53,
+    "points": 91,
     "path": "news/2026/12/15/fa7c3af4218f-perplexity-the-browser-in-the-agent-api.md"
   },
   {
@@ -54,6 +286,20 @@
     "path": "news/2026/12/15/8ab900543df3-how-scientists-really-use-ai-according-to-new-data.md"
   },
   {
+    "id": "6dee9d87e9d0",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source": "hackernews",
+    "publishedAt": "2026-12-15T14:53:47Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Go Contributions in the LLM Era",
+    "points": 410,
+    "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
+  },
+  {
     "id": "b0ddd4a0b8bb",
     "title": "3 things we learned from 60 million AI interactions",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -65,6 +311,19 @@
     "path": "news/2026/12/15/b0ddd4a0b8bb-3-things-we-learned-from-60-million-ai-interactions.md"
   },
   {
+    "id": "33f75fa8623c",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-15T09:55:26.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Gemini Decision 2: A frontier decision model",
+    "path": "news/2026/12/15/33f75fa8623c-gemini-decision-2-a-frontier-decision-model.md"
+  },
+  {
     "id": "e53160b15da2",
     "title": "Beal's Conjecture Solved [pdf]",
     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
@@ -73,8 +332,21 @@
     "tags": [],
     "importance": 2,
     "summary": "Beal's Conjecture Solved [pdf]",
-    "points": 116,
+    "points": 168,
     "path": "news/2026/12/15/e53160b15da2-beal-s-conjecture-solved-pdf.md"
+  },
+  {
+    "id": "4e8d7ac29fe6",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "openai",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "How Meesho lets AI clear low-risk pull requests",
+    "path": "news/2026/12/15/4e8d7ac29fe6-how-meesho-lets-ai-clear-low-risk-pull-requests.md"
   },
   {
     "id": "297804c941d4",
@@ -98,7 +370,7 @@
     ],
     "importance": 2,
     "summary": "Brazil's Nubank will provide an MCP server for AI agents",
-    "points": 109,
+    "points": 128,
     "path": "news/2026/12/15/15dd2ae9f3a2-brazil-s-nubank-will-provide-an-mcp-server-for-ai-agents.md"
   },
   {
@@ -112,7 +384,7 @@
     ],
     "importance": 3,
     "summary": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "points": 831,
+    "points": 919,
     "path": "news/2026/12/15/36f69b9bba56-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.md"
   },
   {
@@ -126,7 +398,7 @@
     ],
     "importance": 2,
     "summary": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "points": 142,
+    "points": 148,
     "path": "news/2026/12/15/d40b1de74d36-verification-of-the-alp-ge-anonymous-claude-lean-proofs.md"
   },
   {
@@ -166,6 +438,33 @@
     "path": "news/2026/12/15/c4ed461cab65-agility-robotics-to-showcase-next-generation-humanoid-robot-.md"
   },
   {
+    "id": "1e8315f87eba",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "source": "huggingface",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "tags": [
+      "opensource",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "path": "news/2026/12/15/1e8315f87eba-introducing-diffusers-js-local-image-video-and-music-generat.md"
+  },
+  {
+    "id": "e4e10d2574f0",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "source": "anthropic",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "path": "news/2026/12/15/e4e10d2574f0-policy-principles-for-embedding-independent-evaluators-in-fr.md"
+  },
+  {
     "id": "227cc7531f91",
     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -202,7 +501,7 @@
     ],
     "importance": 3,
     "summary": "I got hacked and now treat local security with more care",
-    "points": 399,
+    "points": 423,
     "path": "news/2026/12/14/501879353eb1-i-got-hacked-and-now-treat-local-security-with-more-care.md"
   },
   {
@@ -214,7 +513,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "points": 303,
+    "points": 328,
     "path": "news/2026/12/14/68dc811e5623-wait-till-ai-turns-its-attention-to-papers-in-the-humanities.md"
   },
   {
@@ -226,7 +525,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Meet Skydive",
-    "points": 1612,
+    "points": 1676,
     "path": "news/2026/12/14/db0dc8bb8f48-meet-skydive.md"
   },
   {
@@ -252,7 +551,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Grad – open-source post-training stack for developers",
-    "points": 214,
+    "points": 223,
     "path": "news/2026/12/14/6c2e4ad3655e-show-hn-grad-open-source-post-training-stack-for-developers.md"
   },
   {
@@ -267,7 +566,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Agent",
-    "points": 606,
+    "points": 625,
     "path": "news/2026/12/14/300e45c3aa4c-gemini-agent.md"
   },
   {
@@ -292,7 +591,7 @@
     ],
     "importance": 2,
     "summary": "LLM Memory Calculator",
-    "points": 148,
+    "points": 159,
     "path": "news/2026/12/14/a6499067baf1-llm-memory-calculator.md"
   },
   {
@@ -321,7 +620,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pomar – Small, fast compiling, system programming language",
-    "points": 63,
+    "points": 64,
     "path": "news/2026/12/14/448633e6d390-show-hn-pomar-small-fast-compiling-system-programming-langua.md"
   },
   {
@@ -336,7 +635,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-    "points": 51,
+    "points": 53,
     "path": "news/2026/12/14/a10b8a8c8a6e-show-hn-tabretake-re-record-app-demos-from-json-using-playwr.md"
   },
   {
@@ -350,7 +649,7 @@
     ],
     "importance": 2,
     "summary": "DeepSeek v4.1 Flash 1214 after an hour of use",
-    "points": 184,
+    "points": 187,
     "path": "news/2026/12/14/b226f23f9be6-deepseek-v4-1-flash-1214-after-an-hour-of-use.md"
   },
   {
@@ -364,7 +663,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek-v4.1-Flash-1214",
-    "points": 2296,
+    "points": 2337,
     "path": "news/2026/12/14/f7e4c71be154-deepseek-v4-1-flash-1214.md"
   },
   {
@@ -376,7 +675,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "points": 73,
+    "points": 74,
     "path": "news/2026/12/14/f3b1cb7a9a76-radio-ga-ga-replaces-screens-with-analog-dials-and-e-ink-dis.md"
   },
   {
@@ -413,7 +712,7 @@
     "tags": [],
     "importance": 2,
     "summary": "How AI is impacting Math 55 at Harvard",
-    "points": 102,
+    "points": 106,
     "path": "news/2026/12/14/deda461cdf16-how-ai-is-impacting-math-55-at-harvard.md"
   },
   {
@@ -425,7 +724,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Young viewers are losing interest in AI-made content",
-    "points": 580,
+    "points": 585,
     "path": "news/2026/12/14/26262658936a-young-viewers-are-losing-interest-in-ai-made-content.md"
   },
   {
@@ -501,7 +800,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI is writing the equivalent of the public internet every 15 days",
-    "points": 449,
+    "points": 452,
     "path": "news/2026/12/13/978fdd44d265-ai-is-writing-the-equivalent-of-the-public-internet-every-15.md"
   },
   {
@@ -208739,7 +209038,7 @@
     ],
     "importance": 2,
     "summary": "ChatGPT January 9th Release Notes",
-    "points": 78,
+    "points": 149,
     "path": "news/2023/01/11/3930e8dede76-chatgpt-january-9th-release-notes.md"
   },
   {
