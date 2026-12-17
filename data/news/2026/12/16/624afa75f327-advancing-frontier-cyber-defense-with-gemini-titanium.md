@@ -6,7 +6,7 @@ source: googleai
 published_at: 2026-12-16T16:00:00.000Z
 fetched_at: 2026-12-16T20:29:39.358Z
 importance: 3
-points: 655
+points: 711
 tags: [model]
 ---
 

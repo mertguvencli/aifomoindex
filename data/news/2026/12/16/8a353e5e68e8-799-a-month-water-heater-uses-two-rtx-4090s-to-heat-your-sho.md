@@ -5,8 +5,8 @@ url: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-40
 source: hackernews
 published_at: 2026-12-16T16:24:50Z
 fetched_at: 2026-12-16T20:29:39.358Z
-importance: 2
-points: 198
+importance: 3
+points: 214
 tags: []
 ---
 

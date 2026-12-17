@@ -1,5 +1,42 @@
 [
   {
+    "id": "8dfd323c45da",
+    "title": "Make an audio model yours: Introducing Signature Models",
+    "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+    "source": "stability",
+    "publishedAt": "2026-12-17T06:23:58.000Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Make an audio model yours: Introducing Signature Models",
+    "path": "news/2026/12/17/8dfd323c45da-make-an-audio-model-yours-introducing-signature-models.md"
+  },
+  {
+    "id": "2012b529e3c7",
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T04:20:49Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "points": 272,
+    "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
+  },
+  {
+    "id": "a9e79e8ade0e",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "openai",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "PerfectTed is making AI everyone’s advantage",
+    "path": "news/2026/12/17/a9e79e8ade0e-perfectted-is-making-ai-everyone-s-advantage.md"
+  },
+  {
     "id": "0779379bd84f",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "url": "https://wisdomtable.ai/",
@@ -8,9 +45,9 @@
     "tags": [
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 160,
+    "points": 333,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -22,7 +59,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Muse Ember 1.1",
-    "points": 141,
+    "points": 196,
     "path": "news/2026/12/16/bd48a4f3622a-muse-ember-1-1.md"
   },
   {
@@ -36,7 +73,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 248,
+    "points": 325,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -63,7 +100,7 @@
     ],
     "importance": 2,
     "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "points": 137,
+    "points": 170,
     "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
   },
   {
@@ -75,7 +112,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 126,
+    "points": 135,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
@@ -89,7 +126,7 @@
     ],
     "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 214,
+    "points": 228,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -99,9 +136,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-16T16:24:50Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "points": 198,
+    "points": 214,
     "path": "news/2026/12/16/8a353e5e68e8-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-sho.md"
   },
   {
@@ -115,7 +152,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 401,
+    "points": 529,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -129,7 +166,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 442,
+    "points": 509,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -156,7 +193,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 655,
+    "points": 711,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -168,7 +205,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 569,
+    "points": 600,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -182,7 +219,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 454,
+    "points": 534,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -222,7 +259,7 @@
     ],
     "importance": 3,
     "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 560,
+    "points": 570,
     "path": "news/2026/12/16/b81c1160125b-10-years-after-stop-training-radiologists-ai-fails-81-93-of-.md"
   },
   {
@@ -251,7 +288,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 502,
+    "points": 506,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -265,7 +302,7 @@
     ],
     "importance": 2,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 193,
+    "points": 194,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -355,7 +392,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Decision 2",
-    "points": 607,
+    "points": 608,
     "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
   },
   {
@@ -367,7 +404,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 388,
+    "points": 397,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -379,7 +416,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1102,
+    "points": 1109,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -453,7 +490,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 101
+    "points": 105
   },
   {
     "id": "a1bd67d34520",
@@ -505,7 +542,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "points": 246,
+    "points": 247,
     "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
   },
   {
@@ -599,7 +636,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 521,
+    "points": 523,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
@@ -804,7 +841,7 @@
     ],
     "importance": 3,
     "summary": "I got hacked and now treat local security with more care",
-    "points": 431,
+    "points": 432,
     "path": "news/2026/12/14/501879353eb1-i-got-hacked-and-now-treat-local-security-with-more-care.md"
   },
   {
@@ -816,7 +853,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "points": 336,
+    "points": 337,
     "path": "news/2026/12/14/68dc811e5623-wait-till-ai-turns-its-attention-to-papers-in-the-humanities.md"
   },
   {
@@ -828,7 +865,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Meet Skydive",
-    "points": 1689,
+    "points": 1692,
     "path": "news/2026/12/14/db0dc8bb8f48-meet-skydive.md"
   },
   {
@@ -869,7 +906,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Agent",
-    "points": 633,
+    "points": 634,
     "path": "news/2026/12/14/300e45c3aa4c-gemini-agent.md"
   },
   {
@@ -966,7 +1003,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek-v4.1-Flash-1214",
-    "points": 2359,
+    "points": 2362,
     "path": "news/2026/12/14/f7e4c71be154-deepseek-v4-1-flash-1214.md"
   },
   {
@@ -209353,7 +209390,7 @@
     ],
     "importance": 2,
     "summary": "ChatGPT January 9th Release Notes",
-    "points": 158,
+    "points": 159,
     "path": "news/2023/01/11/3930e8dede76-chatgpt-january-9th-release-notes.md"
   },
   {
