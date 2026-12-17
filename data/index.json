@@ -1,5 +1,104 @@
 [
   {
+    "id": "c2b78674804b",
+    "title": "Start a Spin: a new way to create on Suno",
+    "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+    "source": "suno",
+    "publishedAt": "2026-12-17T21:05:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Start a Spin: a new way to create on Suno",
+    "path": "news/2026/12/17/c2b78674804b-start-a-spin-a-new-way-to-create-on-suno.md"
+  },
+  {
+    "id": "87588e29dd02",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "openai",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Global post-election report",
+    "path": "news/2026/12/17/87588e29dd02-global-post-election-report.md"
+  },
+  {
+    "id": "78f8c504bb7b",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "googleai",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "path": "news/2026/12/17/78f8c504bb7b-try-the-new-google-finance-app-on-ios-for-real-time-market-d.md"
+  },
+  {
+    "id": "fc6d02599e32",
+    "title": "Riding the Wayve into 2027",
+    "url": "https://wayve.ai/thinking/riding-the-wayve-2026/",
+    "source": "wayve",
+    "publishedAt": "2026-12-17T16:31:26.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Riding the Wayve into 2027",
+    "path": "news/2026/12/17/fc6d02599e32-riding-the-wayve-into-2027.md"
+  },
+  {
+    "id": "1868313c1684",
+    "title": "Mistral 5 Flash and Nano",
+    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T16:05:10Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Mistral 5 Flash and Nano",
+    "points": 196,
+    "path": "news/2026/12/17/1868313c1684-mistral-5-flash-and-nano.md"
+  },
+  {
+    "id": "8eeafae52fcb",
+    "title": "New Mistral Model",
+    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T15:30:01Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "New Mistral Model",
+    "points": 96,
+    "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
+  },
+  {
+    "id": "a510a3146ad2",
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T15:01:06Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "points": 394,
+    "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
+  },
+  {
+    "id": "9c77a1b5e0b6",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "What artists taught us about creative tools in 2026",
+    "path": "news/2026/12/17/9c77a1b5e0b6-what-artists-taught-us-about-creative-tools-in-2026.md"
+  },
+  {
     "id": "8dfd323c45da",
     "title": "Make an audio model yours: Introducing Signature Models",
     "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
@@ -22,7 +121,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 272,
+    "points": 288,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -37,6 +136,32 @@
     "path": "news/2026/12/17/a9e79e8ade0e-perfectted-is-making-ai-everyone-s-advantage.md"
   },
   {
+    "id": "995fb32450b5",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "huggingface",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "path": "news/2026/12/17/995fb32450b5-mapping-the-ai-evaluation-ecosystem-expertise-access-and-ope.md"
+  },
+  {
+    "id": "41ca1e71c1d1",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "huggingface",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "SmolSwarm: learning to collaborate through self-distillation",
+    "path": "news/2026/12/17/41ca1e71c1d1-smolswarm-learning-to-collaborate-through-self-distillation.md"
+  },
+  {
     "id": "0779379bd84f",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "url": "https://wisdomtable.ai/",
@@ -47,7 +172,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 333,
+    "points": 445,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -57,9 +182,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-16T20:31:53Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Muse Ember 1.1",
-    "points": 196,
+    "points": 221,
     "path": "news/2026/12/16/bd48a4f3622a-muse-ember-1-1.md"
   },
   {
@@ -73,7 +198,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 325,
+    "points": 352,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -100,7 +225,7 @@
     ],
     "importance": 2,
     "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "points": 170,
+    "points": 173,
     "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
   },
   {
@@ -116,6 +241,19 @@
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
+    "id": "4b512fbdde87",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "googleai",
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing EmbeddingGemma for Biomedicine",
+    "path": "news/2026/12/16/4b512fbdde87-introducing-embeddinggemma-for-biomedicine.md"
+  },
+  {
     "id": "0f1f3859357e",
     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
@@ -126,7 +264,7 @@
     ],
     "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 228,
+    "points": 233,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -138,7 +276,7 @@
     "tags": [],
     "importance": 3,
     "summary": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "points": 214,
+    "points": 218,
     "path": "news/2026/12/16/8a353e5e68e8-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-sho.md"
   },
   {
@@ -152,7 +290,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 529,
+    "points": 597,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -166,7 +304,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 509,
+    "points": 543,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -193,7 +331,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 711,
+    "points": 733,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -205,7 +343,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 600,
+    "points": 615,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -219,7 +357,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 534,
+    "points": 581,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -259,7 +397,7 @@
     ],
     "importance": 3,
     "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 570,
+    "points": 575,
     "path": "news/2026/12/16/b81c1160125b-10-years-after-stop-training-radiologists-ai-fails-81-93-of-.md"
   },
   {
@@ -288,7 +426,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 506,
+    "points": 514,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -302,7 +440,7 @@
     ],
     "importance": 2,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 194,
+    "points": 199,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -392,7 +530,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Decision 2",
-    "points": 608,
+    "points": 613,
     "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
   },
   {
@@ -404,7 +542,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 397,
+    "points": 399,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -416,7 +554,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1109,
+    "points": 1117,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -440,7 +578,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Lyria 4: Evolving music generation into co-production",
-    "points": 128,
+    "points": 129,
     "path": "news/2026/12/15/4301242bde4f-lyria-4-evolving-music-generation-into-co-production.md"
   },
   {
@@ -490,7 +628,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 105
+    "points": 106
   },
   {
     "id": "a1bd67d34520",
@@ -542,7 +680,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "points": 247,
+    "points": 248,
     "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
   },
   {
@@ -636,7 +774,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 523,
+    "points": 524,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
@@ -724,7 +862,7 @@
     ],
     "importance": 3,
     "summary": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "points": 944,
+    "points": 947,
     "path": "news/2026/12/15/36f69b9bba56-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.md"
   },
   {
@@ -841,7 +979,7 @@
     ],
     "importance": 3,
     "summary": "I got hacked and now treat local security with more care",
-    "points": 432,
+    "points": 433,
     "path": "news/2026/12/14/501879353eb1-i-got-hacked-and-now-treat-local-security-with-more-care.md"
   },
   {
@@ -865,7 +1003,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Meet Skydive",
-    "points": 1692,
+    "points": 1695,
     "path": "news/2026/12/14/db0dc8bb8f48-meet-skydive.md"
   },
   {
