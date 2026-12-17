@@ -5,8 +5,8 @@ url: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
 source: hackernews
 published_at: 2026-12-16T16:53:55Z
 fetched_at: 2026-12-16T20:29:39.358Z
-importance: 2
-points: 164
+importance: 3
+points: 214
 tags: [model]
 ---
 

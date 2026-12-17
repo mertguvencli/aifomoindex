@@ -1,5 +1,45 @@
 [
   {
+    "id": "0779379bd84f",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T23:02:25Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "points": 160,
+    "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
+  },
+  {
+    "id": "bd48a4f3622a",
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T20:31:53Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Muse Ember 1.1",
+    "points": 141,
+    "path": "news/2026/12/16/bd48a4f3622a-muse-ember-1-1.md"
+  },
+  {
+    "id": "aca19848d698",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T20:07:25Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Gemini Live 1 and Gemini Live Duplex 1",
+    "points": 248,
+    "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
+  },
+  {
     "id": "426d0015ac99",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -13,6 +53,20 @@
     "path": "news/2026/12/16/426d0015ac99-pushing-the-frontier-of-natural-conversations-with-gemini-li.md"
   },
   {
+    "id": "75ff4be922ef",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T19:15:05Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "points": 137,
+    "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
+  },
+  {
     "id": "213b014f1072",
     "title": "Why I believe Anthropic is not trustworthy",
     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
@@ -21,7 +75,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 113,
+    "points": 126,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
@@ -33,9 +87,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 164,
+    "points": 214,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -47,7 +101,7 @@
     "tags": [],
     "importance": 2,
     "summary": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "points": 150,
+    "points": 198,
     "path": "news/2026/12/16/8a353e5e68e8-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-sho.md"
   },
   {
@@ -61,7 +115,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 202,
+    "points": 401,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -75,7 +129,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 311,
+    "points": 442,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -102,7 +156,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 532,
+    "points": 655,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -114,7 +168,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 431,
+    "points": 569,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -128,7 +182,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 306,
+    "points": 454,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -168,7 +222,7 @@
     ],
     "importance": 3,
     "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 554,
+    "points": 560,
     "path": "news/2026/12/16/b81c1160125b-10-years-after-stop-training-radiologists-ai-fails-81-93-of-.md"
   },
   {
@@ -183,7 +237,7 @@
     ],
     "importance": 2,
     "summary": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-    "points": 112,
+    "points": 115,
     "path": "news/2026/12/16/ca8f61438090-new-deepseek-flash-gains-12-points-on-the-artificial-analysi.md"
   },
   {
@@ -197,7 +251,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 475,
+    "points": 502,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -211,7 +265,7 @@
     ],
     "importance": 2,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 187,
+    "points": 193,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -226,7 +280,7 @@
     ],
     "importance": 2,
     "summary": "Can AI models think creatively? Scientists fed them fake universes to find out",
-    "points": 92,
+    "points": 97,
     "path": "news/2026/12/16/5252525a077a-can-ai-models-think-creatively-scientists-fed-them-fake-univ.md"
   },
   {
@@ -280,6 +334,17 @@
     "path": "news/2026/12/16/3c56acb3e5a0-advancing-the-model-hardware-standard-with-arm.md"
   },
   {
+    "id": "870d36943096",
+    "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+    "source": "agility",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+    "path": "news/2026/12/16/870d36943096-agility-robotics-highlights-growing-commercial-momentum-and-.md"
+  },
+  {
     "id": "c876e3b0ceac",
     "title": "Gemini Decision 2",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -290,7 +355,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Decision 2",
-    "points": 600,
+    "points": 607,
     "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
   },
   {
@@ -302,7 +367,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 370,
+    "points": 388,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -314,7 +379,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1084,
+    "points": 1102,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -338,7 +403,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Lyria 4: Evolving music generation into co-production",
-    "points": 127,
+    "points": 128,
     "path": "news/2026/12/15/4301242bde4f-lyria-4-evolving-music-generation-into-co-production.md"
   },
   {
@@ -388,7 +453,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 96
+    "points": 101
   },
   {
     "id": "a1bd67d34520",
@@ -440,7 +505,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "points": 243,
+    "points": 246,
     "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
   },
   {
@@ -534,7 +599,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 507,
+    "points": 521,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
@@ -570,7 +635,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Beal's Conjecture Solved [pdf]",
-    "points": 171,
+    "points": 175,
     "path": "news/2026/12/15/e53160b15da2-beal-s-conjecture-solved-pdf.md"
   },
   {
@@ -608,7 +673,7 @@
     ],
     "importance": 2,
     "summary": "Brazil's Nubank will provide an MCP server for AI agents",
-    "points": 131,
+    "points": 132,
     "path": "news/2026/12/15/15dd2ae9f3a2-brazil-s-nubank-will-provide-an-mcp-server-for-ai-agents.md"
   },
   {
@@ -622,7 +687,7 @@
     ],
     "importance": 3,
     "summary": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "points": 939,
+    "points": 944,
     "path": "news/2026/12/15/36f69b9bba56-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.md"
   },
   {
@@ -636,7 +701,7 @@
     ],
     "importance": 2,
     "summary": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "points": 152,
+    "points": 153,
     "path": "news/2026/12/15/d40b1de74d36-verification-of-the-alp-ge-anonymous-claude-lean-proofs.md"
   },
   {
@@ -739,7 +804,7 @@
     ],
     "importance": 3,
     "summary": "I got hacked and now treat local security with more care",
-    "points": 428,
+    "points": 431,
     "path": "news/2026/12/14/501879353eb1-i-got-hacked-and-now-treat-local-security-with-more-care.md"
   },
   {
@@ -751,7 +816,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "points": 334,
+    "points": 336,
     "path": "news/2026/12/14/68dc811e5623-wait-till-ai-turns-its-attention-to-papers-in-the-humanities.md"
   },
   {
@@ -763,7 +828,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Meet Skydive",
-    "points": 1688,
+    "points": 1689,
     "path": "news/2026/12/14/db0dc8bb8f48-meet-skydive.md"
   },
   {
@@ -789,7 +854,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Grad – open-source post-training stack for developers",
-    "points": 227,
+    "points": 229,
     "path": "news/2026/12/14/6c2e4ad3655e-show-hn-grad-open-source-post-training-stack-for-developers.md"
   },
   {
@@ -804,7 +869,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Agent",
-    "points": 632,
+    "points": 633,
     "path": "news/2026/12/14/300e45c3aa4c-gemini-agent.md"
   },
   {
@@ -829,7 +894,7 @@
     ],
     "importance": 2,
     "summary": "LLM Memory Calculator",
-    "points": 160,
+    "points": 161,
     "path": "news/2026/12/14/a6499067baf1-llm-memory-calculator.md"
   },
   {
@@ -858,7 +923,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pomar – Small, fast compiling, system programming language",
-    "points": 65,
+    "points": 67,
     "path": "news/2026/12/14/448633e6d390-show-hn-pomar-small-fast-compiling-system-programming-langua.md"
   },
   {
@@ -887,7 +952,7 @@
     ],
     "importance": 2,
     "summary": "DeepSeek v4.1 Flash 1214 after an hour of use",
-    "points": 189,
+    "points": 191,
     "path": "news/2026/12/14/b226f23f9be6-deepseek-v4-1-flash-1214-after-an-hour-of-use.md"
   },
   {
@@ -901,7 +966,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek-v4.1-Flash-1214",
-    "points": 2356,
+    "points": 2359,
     "path": "news/2026/12/14/f7e4c71be154-deepseek-v4-1-flash-1214.md"
   },
   {
@@ -942,6 +1007,18 @@
     "path": "news/2026/12/14/062ab09e0119-preserving-human-understanding-in-the-age-of-superintelligen.md"
   },
   {
+    "id": "5896924859f0",
+    "title": "Ugh, Fine, Let's Talk About AI",
+    "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-14T11:40:43Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Ugh, Fine, Let's Talk About AI",
+    "points": 51,
+    "path": "news/2026/12/14/5896924859f0-ugh-fine-let-s-talk-about-ai.md"
+  },
+  {
     "id": "deda461cdf16",
     "title": "How AI is impacting Math 55 at Harvard",
     "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
@@ -950,7 +1027,7 @@
     "tags": [],
     "importance": 2,
     "summary": "How AI is impacting Math 55 at Harvard",
-    "points": 106,
+    "points": 107,
     "path": "news/2026/12/14/deda461cdf16-how-ai-is-impacting-math-55-at-harvard.md"
   },
   {
@@ -209276,7 +209353,7 @@
     ],
     "importance": 2,
     "summary": "ChatGPT January 9th Release Notes",
-    "points": 155,
+    "points": 158,
     "path": "news/2023/01/11/3930e8dede76-chatgpt-january-9th-release-notes.md"
   },
   {
