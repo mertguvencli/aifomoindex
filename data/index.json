@@ -11,6 +11,61 @@
     "path": "news/2026/12/17/c2b78674804b-start-a-spin-a-new-way-to-create-on-suno.md"
   },
   {
+    "id": "26040c66e29c",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "huggingface",
+    "publishedAt": "2026-12-17T19:24:18.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "path": "news/2026/12/17/26040c66e29c-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo.md"
+  },
+  {
+    "id": "7f542a1bad19",
+    "title": "Mistral 5 Flash",
+    "url": "https://docs.mistral.ai/models/mistral-5-flash",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T17:56:25Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Mistral 5 Flash",
+    "points": 80,
+    "path": "news/2026/12/17/7f542a1bad19-mistral-5-flash.md"
+  },
+  {
+    "id": "ee706ac25855",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "huggingface",
+    "publishedAt": "2026-12-17T17:52:43.000Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "path": "news/2026/12/17/ee706ac25855-granite-switch-4-1-2-augmenting-frontier-models-with-granite.md"
+  },
+  {
+    "id": "dba874626752",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T17:05:34Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Claude Conjectures",
+    "points": 364,
+    "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
+  },
+  {
     "id": "87588e29dd02",
     "title": "Global post-election report",
     "url": "https://openai.com/index/global-post-election-report",
@@ -35,6 +90,20 @@
     "path": "news/2026/12/17/78f8c504bb7b-try-the-new-google-finance-app-on-ios-for-real-time-market-d.md"
   },
   {
+    "id": "095028da83b4",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T16:45:43Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "points": 364,
+    "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
+  },
+  {
     "id": "fc6d02599e32",
     "title": "Riding the Wayve into 2027",
     "url": "https://wayve.ai/thinking/riding-the-wayve-2026/",
@@ -54,9 +123,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Mistral 5 Flash and Nano",
-    "points": 196,
+    "points": 304,
     "path": "news/2026/12/17/1868313c1684-mistral-5-flash-and-nano.md"
   },
   {
@@ -70,7 +139,7 @@
     ],
     "importance": 2,
     "summary": "New Mistral Model",
-    "points": 96,
+    "points": 124,
     "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
   },
   {
@@ -82,7 +151,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 394,
+    "points": 702,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -97,6 +166,32 @@
     "importance": 2,
     "summary": "What artists taught us about creative tools in 2026",
     "path": "news/2026/12/17/9c77a1b5e0b6-what-artists-taught-us-about-creative-tools-in-2026.md"
+  },
+  {
+    "id": "a507719e966e",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T13:40:46Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "If AI takes all the jobs, what will people do all day?",
+    "points": 84,
+    "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
+  },
+  {
+    "id": "12be5a024826",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "source": "mistral",
+    "publishedAt": "2026-12-17T12:00:06.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Mistral 5. Nano and Flash",
+    "points": 537,
+    "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
     "id": "8dfd323c45da",
@@ -121,7 +216,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 288,
+    "points": 300,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -172,7 +267,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 445,
+    "points": 471,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -184,8 +279,20 @@
     "tags": [],
     "importance": 3,
     "summary": "Muse Ember 1.1",
-    "points": 221,
+    "points": 225,
     "path": "news/2026/12/16/bd48a4f3622a-muse-ember-1-1.md"
+  },
+  {
+    "id": "73cc76772476",
+    "title": "You have to be disagreeable to use AI well",
+    "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-16T20:28:57Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "You have to be disagreeable to use AI well",
+    "points": 51,
+    "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
     "id": "aca19848d698",
@@ -198,7 +305,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 352,
+    "points": 357,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -237,7 +344,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 135,
+    "points": 136,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
@@ -290,7 +397,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 597,
+    "points": 605,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -304,7 +411,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 543,
+    "points": 548,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -331,7 +438,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 733,
+    "points": 735,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -343,7 +450,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 615,
+    "points": 617,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -357,7 +464,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 581,
+    "points": 588,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -397,7 +504,7 @@
     ],
     "importance": 3,
     "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 575,
+    "points": 576,
     "path": "news/2026/12/16/b81c1160125b-10-years-after-stop-training-radiologists-ai-fails-81-93-of-.md"
   },
   {
@@ -426,7 +533,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 514,
+    "points": 517,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -438,9 +545,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 199,
+    "points": 200,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -542,7 +649,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 399,
+    "points": 402,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -554,7 +661,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1117,
+    "points": 1122,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -628,7 +735,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 106
+    "points": 108
   },
   {
     "id": "a1bd67d34520",
@@ -680,7 +787,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "points": 248,
+    "points": 249,
     "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
   },
   {
@@ -774,7 +881,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 524,
+    "points": 526,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
@@ -848,7 +955,7 @@
     ],
     "importance": 2,
     "summary": "Brazil's Nubank will provide an MCP server for AI agents",
-    "points": 132,
+    "points": 133,
     "path": "news/2026/12/15/15dd2ae9f3a2-brazil-s-nubank-will-provide-an-mcp-server-for-ai-agents.md"
   },
   {
@@ -862,7 +969,7 @@
     ],
     "importance": 3,
     "summary": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "points": 947,
+    "points": 948,
     "path": "news/2026/12/15/36f69b9bba56-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.md"
   },
   {
@@ -209528,7 +209635,7 @@
     ],
     "importance": 2,
     "summary": "ChatGPT January 9th Release Notes",
-    "points": 159,
+    "points": 160,
     "path": "news/2023/01/11/3930e8dede76-chatgpt-january-9th-release-notes.md"
   },
   {

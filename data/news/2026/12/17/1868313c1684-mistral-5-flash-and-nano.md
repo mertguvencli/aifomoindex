@@ -5,8 +5,8 @@ url: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-mod
 source: hackernews
 published_at: 2026-12-17T16:05:10Z
 fetched_at: 2026-12-17T17:39:32.644Z
-importance: 2
-points: 196
+importance: 3
+points: 304
 tags: [model]
 ---
 

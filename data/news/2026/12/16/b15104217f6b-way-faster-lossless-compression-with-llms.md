@@ -5,8 +5,8 @@ url: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-l
 source: hackernews
 published_at: 2026-12-16T01:42:12Z
 fetched_at: 2026-12-16T08:12:12.997Z
-importance: 2
-points: 199
+importance: 3
+points: 200
 tags: [model]
 ---
 
