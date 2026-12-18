@@ -5,8 +5,8 @@ url: https://hamel.dev/blog/posts/benchmarks/
 source: hackernews
 published_at: 2026-12-18T08:44:07Z
 fetched_at: 2026-12-18T11:41:49.893Z
-importance: 2
-points: 83
+importance: 3
+points: 322
 tags: [model]
 ---
 

@@ -1,5 +1,66 @@
 [
   {
+    "id": "9b4bed3ead29",
+    "title": "A look back at the Spark program",
+    "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
+    "source": "suno",
+    "publishedAt": "2026-12-18T20:57:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "A look back at the Spark program",
+    "path": "news/2026/12/18/9b4bed3ead29-a-look-back-at-the-spark-program.md"
+  },
+  {
+    "id": "bbc9f70e777a",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T16:33:12Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Gemini Helium",
+    "points": 97,
+    "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
+  },
+  {
+    "id": "496e24f30549",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T16:15:01Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic's Rattle Language",
+    "points": 106,
+    "path": "news/2026/12/18/496e24f30549-anthropic-s-rattle-language.md"
+  },
+  {
+    "id": "ace30183eba7",
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T14:10:45Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Contabo got pwned. How bad is it? They'd like to know too",
+    "points": 177,
+    "path": "news/2026/12/18/ace30183eba7-contabo-got-pwned-how-bad-is-it-they-d-like-to-know-too.md"
+  },
+  {
+    "id": "d65e200242c7",
+    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T09:50:47Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+    "points": 55,
+    "path": "news/2026/12/18/d65e200242c7-when-the-u-s-military-implemented-ai-civilian-deaths-rose.md"
+  },
+  {
     "id": "259b49d0f833",
     "title": "Lies, Damned Lies, and AI Benchmarks",
     "url": "https://hamel.dev/blog/posts/benchmarks/",
@@ -8,10 +69,24 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Lies, Damned Lies, and AI Benchmarks",
-    "points": 83,
+    "points": 322,
     "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
+  },
+  {
+    "id": "59a3bc9939b0",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "openai",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing GPT-Live-1.2 with full-duplex video",
+    "points": 132,
+    "path": "news/2026/12/18/59a3bc9939b0-introducing-gpt-live-1-2-with-full-duplex-video.md"
   },
   {
     "id": "2a26ba02543d",
@@ -22,9 +97,9 @@
     "tags": [
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "points": 136,
+    "points": 219,
     "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
   },
   {
@@ -40,6 +115,21 @@
     "importance": 2,
     "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "path": "news/2026/12/18/bfb1dfb3f52a-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp.md"
+  },
+  {
+    "id": "69748ed58227",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "huggingface",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "tags": [
+      "model",
+      "tool",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "path": "news/2026/12/18/69748ed58227-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-.md"
   },
   {
     "id": "2a314de7e867",
@@ -70,7 +160,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-    "points": 68,
+    "points": 77,
     "path": "news/2026/12/17/e73f5084281b-show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-y.md"
   },
   {
@@ -82,7 +172,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI companies said the quiet part out loud",
-    "points": 135,
+    "points": 140,
     "path": "news/2026/12/17/3fd5342efb14-ai-companies-said-the-quiet-part-out-loud.md"
   },
   {
@@ -107,7 +197,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "points": 52,
+    "points": 58,
     "path": "news/2026/12/17/b652ad9178cd-show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr.md"
   },
   {
@@ -162,7 +252,7 @@
     ],
     "importance": 3,
     "summary": "Claude Conjectures",
-    "points": 607,
+    "points": 651,
     "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
   },
   {
@@ -200,7 +290,7 @@
     ],
     "importance": 3,
     "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "points": 439,
+    "points": 451,
     "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
   },
   {
@@ -225,7 +315,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5 Flash and Nano",
-    "points": 308,
+    "points": 309,
     "path": "news/2026/12/17/1868313c1684-mistral-5-flash-and-nano.md"
   },
   {
@@ -239,7 +329,7 @@
     ],
     "importance": 2,
     "summary": "New Mistral Model",
-    "points": 134,
+    "points": 135,
     "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
   },
   {
@@ -251,7 +341,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 950,
+    "points": 996,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -265,7 +355,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-    "points": 58,
+    "points": 61,
     "path": "news/2026/12/17/e299d0d08e0a-show-hn-99-compatible-mit-licensed-cleanroom-implementation-.md"
   },
   {
@@ -290,7 +380,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 144,
+    "points": 161,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -304,7 +394,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1426,
+    "points": 1570,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
@@ -330,7 +420,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 323,
+    "points": 326,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -381,7 +471,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 491,
+    "points": 498,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -405,7 +495,7 @@
     "tags": [],
     "importance": 2,
     "summary": "You have to be disagreeable to use AI well",
-    "points": 55,
+    "points": 56,
     "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
@@ -419,7 +509,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 359,
+    "points": 360,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -446,7 +536,7 @@
     ],
     "importance": 2,
     "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "points": 175,
+    "points": 176,
     "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
   },
   {
@@ -458,7 +548,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 137,
+    "points": 138,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
@@ -485,7 +575,7 @@
     ],
     "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 235,
+    "points": 238,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -497,7 +587,7 @@
     "tags": [],
     "importance": 3,
     "summary": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "points": 219,
+    "points": 221,
     "path": "news/2026/12/16/8a353e5e68e8-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-sho.md"
   },
   {
@@ -511,7 +601,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 621,
+    "points": 624,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -525,7 +615,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 550,
+    "points": 553,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -564,7 +654,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 621,
+    "points": 624,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -578,7 +668,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 599,
+    "points": 601,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -618,7 +708,7 @@
     ],
     "importance": 3,
     "summary": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 576,
+    "points": 577,
     "path": "news/2026/12/16/b81c1160125b-10-years-after-stop-training-radiologists-ai-fails-81-93-of-.md"
   },
   {
@@ -647,7 +737,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 518,
+    "points": 520,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -661,7 +751,7 @@
     ],
     "importance": 3,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 201,
+    "points": 202,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -676,7 +766,7 @@
     ],
     "importance": 2,
     "summary": "Can AI models think creatively? Scientists fed them fake universes to find out",
-    "points": 97,
+    "points": 98,
     "path": "news/2026/12/16/5252525a077a-can-ai-models-think-creatively-scientists-fed-them-fake-univ.md"
   },
   {
@@ -763,7 +853,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 405,
+    "points": 406,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -799,7 +889,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Lyria 4: Evolving music generation into co-production",
-    "points": 129,
+    "points": 131,
     "path": "news/2026/12/15/4301242bde4f-lyria-4-evolving-music-generation-into-co-production.md"
   },
   {
@@ -849,7 +939,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 109
+    "points": 112
   },
   {
     "id": "a1bd67d34520",
@@ -2899,6 +2989,20 @@
     "importance": 2,
     "summary": "Nano Banana 3 brings precise creative control to your images",
     "path": "news/2026/12/08/d8b919d25b69-nano-banana-3-brings-precise-creative-control-to-your-images.md"
+  },
+  {
+    "id": "225b3409f5f4",
+    "title": "Introducing Gemini Helium",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-08T14:20:38.000Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing Gemini Helium",
+    "path": "news/2026/12/08/225b3409f5f4-introducing-gemini-helium.md"
   },
   {
     "id": "d41cf6f493c7",

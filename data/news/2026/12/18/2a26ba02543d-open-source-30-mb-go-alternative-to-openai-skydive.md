@@ -5,8 +5,8 @@ url: https://github.com/web-casa/divemakeup
 source: hackernews
 published_at: 2026-12-18T05:30:04Z
 fetched_at: 2026-12-18T11:41:49.893Z
-importance: 2
-points: 136
+importance: 3
+points: 219
 tags: [opensource]
 ---
 
