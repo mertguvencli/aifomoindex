@@ -5,8 +5,8 @@ url: https://github.com/anthropics/rattle
 source: hackernews
 published_at: 2026-12-18T16:15:01Z
 fetched_at: 2026-12-18T16:59:36.520Z
-importance: 2
-points: 106
+importance: 3
+points: 435
 tags: []
 ---
 

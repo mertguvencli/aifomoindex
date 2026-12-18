@@ -11,6 +11,47 @@
     "path": "news/2026/12/18/9b4bed3ead29-a-look-back-at-the-spark-program.md"
   },
   {
+    "id": "5865c988e0ab",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T20:30:37Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "points": 105,
+    "path": "news/2026/12/18/5865c988e0ab-i-resigned-from-google-today-i-ran-the-ai-interpretability-t.md"
+  },
+  {
+    "id": "f6de8fae7727",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T19:57:18Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "points": 62,
+    "path": "news/2026/12/18/f6de8fae7727-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-.md"
+  },
+  {
+    "id": "e9a91c137ec8",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T18:16:57Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "points": 75,
+    "path": "news/2026/12/18/e9a91c137ec8-major-us-retailers-pull-ai-chatbot-toys-after-troubling-cons.md"
+  },
+  {
     "id": "bbc9f70e777a",
     "title": "Gemini Helium",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -19,10 +60,24 @@
     "tags": [
       "model"
     ],
+    "importance": 3,
+    "summary": "Gemini Helium",
+    "points": 471,
+    "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
+  },
+  {
+    "id": "8d09cdaec427",
+    "title": "Gemini Helium",
+    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T16:24:46Z",
+    "tags": [
+      "model"
+    ],
     "importance": 2,
     "summary": "Gemini Helium",
-    "points": 97,
-    "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
+    "points": 82,
+    "path": "news/2026/12/18/8d09cdaec427-gemini-helium.md"
   },
   {
     "id": "496e24f30549",
@@ -31,10 +86,24 @@
     "source": "hackernews",
     "publishedAt": "2026-12-18T16:15:01Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic's Rattle Language",
-    "points": 106,
+    "points": 435,
     "path": "news/2026/12/18/496e24f30549-anthropic-s-rattle-language.md"
+  },
+  {
+    "id": "4f3661a59557",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "googleai",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "tags": [
+      "tool",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "path": "news/2026/12/18/4f3661a59557-google-s-2026-year-in-review-research-breakthroughs-for-the-.md"
   },
   {
     "id": "ace30183eba7",
@@ -43,10 +112,24 @@
     "source": "hackernews",
     "publishedAt": "2026-12-18T14:10:45Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Contabo got pwned. How bad is it? They'd like to know too",
-    "points": 177,
+    "points": 292,
     "path": "news/2026/12/18/ace30183eba7-contabo-got-pwned-how-bad-is-it-they-d-like-to-know-too.md"
+  },
+  {
+    "id": "88f5bfc0a828",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "openai",
+    "publishedAt": "2026-12-18T11:30:00.000Z",
+    "tags": [
+      "tool",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "path": "news/2026/12/18/88f5bfc0a828-staying-in-the-loop-measuring-human-oversight-of-agent-media.md"
   },
   {
     "id": "d65e200242c7",
@@ -57,7 +140,7 @@
     "tags": [],
     "importance": 2,
     "summary": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "points": 55,
+    "points": 67,
     "path": "news/2026/12/18/d65e200242c7-when-the-u-s-military-implemented-ai-civilian-deaths-rose.md"
   },
   {
@@ -71,7 +154,7 @@
     ],
     "importance": 3,
     "summary": "Lies, Damned Lies, and AI Benchmarks",
-    "points": 322,
+    "points": 420,
     "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
   },
   {
@@ -83,10 +166,23 @@
     "tags": [
       "product"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Introducing GPT-Live-1.2 with full-duplex video",
-    "points": 132,
+    "points": 330,
     "path": "news/2026/12/18/59a3bc9939b0-introducing-gpt-live-1-2-with-full-duplex-video.md"
+  },
+  {
+    "id": "88243b2551bd",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "openai",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "How we built Intelligent UI in ChatGPT",
+    "path": "news/2026/12/18/88243b2551bd-how-we-built-intelligent-ui-in-chatgpt.md"
   },
   {
     "id": "2a26ba02543d",
@@ -99,7 +195,7 @@
     ],
     "importance": 3,
     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "points": 219,
+    "points": 263,
     "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
   },
   {
@@ -132,6 +228,28 @@
     "path": "news/2026/12/18/69748ed58227-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-.md"
   },
   {
+    "id": "d83a856607b5",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "openai",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Market beyond your means",
+    "path": "news/2026/12/18/d83a856607b5-market-beyond-your-means.md"
+  },
+  {
+    "id": "95a2e07d943e",
+    "title": "Prototype to Mass Production",
+    "url": "https://www.agilityrobotics.com/content/prototype-to-mass-production",
+    "source": "agility",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Prototype to Mass Production",
+    "path": "news/2026/12/18/95a2e07d943e-prototype-to-mass-production.md"
+  },
+  {
     "id": "2a314de7e867",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -160,7 +278,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-    "points": 77,
+    "points": 79,
     "path": "news/2026/12/17/e73f5084281b-show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-y.md"
   },
   {
@@ -197,7 +315,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "points": 58,
+    "points": 59,
     "path": "news/2026/12/17/b652ad9178cd-show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr.md"
   },
   {
@@ -252,7 +370,7 @@
     ],
     "importance": 3,
     "summary": "Claude Conjectures",
-    "points": 651,
+    "points": 663,
     "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
   },
   {
@@ -341,7 +459,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 996,
+    "points": 1012,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -355,7 +473,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-    "points": 61,
+    "points": 62,
     "path": "news/2026/12/17/e299d0d08e0a-show-hn-99-compatible-mit-licensed-cleanroom-implementation-.md"
   },
   {
@@ -380,7 +498,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 161,
+    "points": 166,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -394,7 +512,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1570,
+    "points": 1634,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
@@ -420,7 +538,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 326,
+    "points": 327,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -471,7 +589,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 498,
+    "points": 501,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -495,7 +613,7 @@
     "tags": [],
     "importance": 2,
     "summary": "You have to be disagreeable to use AI well",
-    "points": 56,
+    "points": 57,
     "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
@@ -509,7 +627,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 360,
+    "points": 362,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -536,7 +654,7 @@
     ],
     "importance": 2,
     "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "points": 176,
+    "points": 177,
     "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
   },
   {
@@ -601,7 +719,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 624,
+    "points": 627,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -615,7 +733,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 553,
+    "points": 555,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -668,7 +786,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 601,
+    "points": 602,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -737,7 +855,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 520,
+    "points": 523,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -751,7 +869,7 @@
     ],
     "importance": 3,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 202,
+    "points": 203,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -766,7 +884,7 @@
     ],
     "importance": 2,
     "summary": "Can AI models think creatively? Scientists fed them fake universes to find out",
-    "points": 98,
+    "points": 99,
     "path": "news/2026/12/16/5252525a077a-can-ai-models-think-creatively-scientists-fed-them-fake-univ.md"
   },
   {
@@ -853,7 +971,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 406,
+    "points": 409,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {

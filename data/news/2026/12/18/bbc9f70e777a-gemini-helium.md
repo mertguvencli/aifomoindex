@@ -5,8 +5,8 @@ url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/int
 source: hackernews
 published_at: 2026-12-18T16:33:12Z
 fetched_at: 2026-12-18T16:59:36.520Z
-importance: 2
-points: 97
+importance: 3
+points: 471
 tags: [model]
 ---
 

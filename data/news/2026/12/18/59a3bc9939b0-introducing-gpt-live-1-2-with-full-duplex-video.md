@@ -5,8 +5,8 @@ url: https://openai.com/index/introducing-gpt-live-1-2
 source: openai
 published_at: 2026-12-18T08:00:00.000Z
 fetched_at: 2026-12-18T16:59:36.520Z
-importance: 2
-points: 132
+importance: 3
+points: 330
 tags: [product]
 ---
 
