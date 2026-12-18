@@ -1,5 +1,33 @@
 [
   {
+    "id": "2a314de7e867",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "huggingface",
+    "publishedAt": "2026-12-17T22:51:03.000Z",
+    "tags": [
+      "model",
+      "tool",
+      "infra",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "path": "news/2026/12/17/2a314de7e867-fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-i.md"
+  },
+  {
+    "id": "3fd5342efb14",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T21:33:07Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI companies said the quiet part out loud",
+    "points": 128,
+    "path": "news/2026/12/17/3fd5342efb14-ai-companies-said-the-quiet-part-out-loud.md"
+  },
+  {
     "id": "c2b78674804b",
     "title": "Start a Spin: a new way to create on Suno",
     "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
@@ -34,7 +62,7 @@
     ],
     "importance": 2,
     "summary": "Mistral 5 Flash",
-    "points": 80,
+    "points": 81,
     "path": "news/2026/12/17/7f542a1bad19-mistral-5-flash.md"
   },
   {
@@ -62,7 +90,7 @@
     ],
     "importance": 3,
     "summary": "Claude Conjectures",
-    "points": 364,
+    "points": 508,
     "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
   },
   {
@@ -100,7 +128,7 @@
     ],
     "importance": 3,
     "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "points": 364,
+    "points": 410,
     "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
   },
   {
@@ -125,7 +153,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5 Flash and Nano",
-    "points": 304,
+    "points": 307,
     "path": "news/2026/12/17/1868313c1684-mistral-5-flash-and-nano.md"
   },
   {
@@ -139,7 +167,7 @@
     ],
     "importance": 2,
     "summary": "New Mistral Model",
-    "points": 124,
+    "points": 129,
     "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
   },
   {
@@ -151,7 +179,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 702,
+    "points": 830,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -176,7 +204,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 84,
+    "points": 113,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -190,7 +218,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 537,
+    "points": 1027,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
@@ -216,7 +244,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 300,
+    "points": 315,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -267,7 +295,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 471,
+    "points": 482,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -279,7 +307,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Muse Ember 1.1",
-    "points": 225,
+    "points": 226,
     "path": "news/2026/12/16/bd48a4f3622a-muse-ember-1-1.md"
   },
   {
@@ -291,7 +319,7 @@
     "tags": [],
     "importance": 2,
     "summary": "You have to be disagreeable to use AI well",
-    "points": 51,
+    "points": 54,
     "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
@@ -305,7 +333,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 357,
+    "points": 358,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -371,7 +399,7 @@
     ],
     "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 233,
+    "points": 234,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -383,7 +411,7 @@
     "tags": [],
     "importance": 3,
     "summary": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "points": 218,
+    "points": 219,
     "path": "news/2026/12/16/8a353e5e68e8-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-sho.md"
   },
   {
@@ -397,7 +425,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 605,
+    "points": 614,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -411,7 +439,7 @@
     ],
     "importance": 3,
     "summary": "Allstate has been attacked almost continuously by AI tools",
-    "points": 548,
+    "points": 550,
     "path": "news/2026/12/16/2d4264c2aceb-allstate-has-been-attacked-almost-continuously-by-ai-tools.md"
   },
   {
@@ -438,7 +466,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 735,
+    "points": 738,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -450,7 +478,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 617,
+    "points": 618,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -464,7 +492,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 588,
+    "points": 595,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -533,7 +561,7 @@
     ],
     "importance": 3,
     "summary": "AI attack tools are making margin calls on tech debt",
-    "points": 517,
+    "points": 518,
     "path": "news/2026/12/16/54c34293906c-ai-attack-tools-are-making-margin-calls-on-tech-debt.md"
   },
   {
@@ -637,7 +665,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Decision 2",
-    "points": 613,
+    "points": 614,
     "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
   },
   {
@@ -649,7 +677,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 402,
+    "points": 403,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -661,7 +689,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1122,
+    "points": 1124,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -673,7 +701,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Meta is ripping books apart to scan them in bid to catch up with competitors",
-    "points": 65,
+    "points": 66,
     "path": "news/2026/12/15/b96ae86f7e96-meta-is-ripping-books-apart-to-scan-them-in-bid-to-catch-up-.md"
   },
   {
@@ -735,7 +763,7 @@
     "importance": 2,
     "summary": "Dynamic Weird Machine Programming",
     "path": "news/2026/12/15/e86aae62215a-dynamic-weird-machine-programming.md",
-    "points": 108
+    "points": 109
   },
   {
     "id": "a1bd67d34520",
@@ -787,7 +815,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "points": 249,
+    "points": 250,
     "path": "news/2026/12/15/ebdaebc3f1af-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-7.md"
   },
   {
@@ -881,7 +909,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 526,
+    "points": 527,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
