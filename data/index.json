@@ -1,5 +1,47 @@
 [
   {
+    "id": "259b49d0f833",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T08:44:07Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Lies, Damned Lies, and AI Benchmarks",
+    "points": 83,
+    "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
+  },
+  {
+    "id": "2a26ba02543d",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T05:30:04Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "points": 136,
+    "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
+  },
+  {
+    "id": "bfb1dfb3f52a",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "huggingface",
+    "publishedAt": "2026-12-18T05:00:13.000Z",
+    "tags": [
+      "infra",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "path": "news/2026/12/18/bfb1dfb3f52a-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp.md"
+  },
+  {
     "id": "2a314de7e867",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
     "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -16,6 +58,22 @@
     "path": "news/2026/12/17/2a314de7e867-fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-i.md"
   },
   {
+    "id": "e73f5084281b",
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "url": "https://lukstei.com/dsh-plugins/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T22:30:17Z",
+    "tags": [
+      "model",
+      "tool",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "points": 68,
+    "path": "news/2026/12/17/e73f5084281b-show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-y.md"
+  },
+  {
     "id": "3fd5342efb14",
     "title": "AI companies said the quiet part out loud",
     "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
@@ -24,7 +82,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI companies said the quiet part out loud",
-    "points": 128,
+    "points": 135,
     "path": "news/2026/12/17/3fd5342efb14-ai-companies-said-the-quiet-part-out-loud.md"
   },
   {
@@ -37,6 +95,20 @@
     "importance": 2,
     "summary": "Start a Spin: a new way to create on Suno",
     "path": "news/2026/12/17/c2b78674804b-start-a-spin-a-new-way-to-create-on-suno.md"
+  },
+  {
+    "id": "b652ad9178cd",
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "url": "https://whiteboard.build/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T19:35:30Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "points": 52,
+    "path": "news/2026/12/17/b652ad9178cd-show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr.md"
   },
   {
     "id": "26040c66e29c",
@@ -62,7 +134,7 @@
     ],
     "importance": 2,
     "summary": "Mistral 5 Flash",
-    "points": 81,
+    "points": 83,
     "path": "news/2026/12/17/7f542a1bad19-mistral-5-flash.md"
   },
   {
@@ -90,7 +162,7 @@
     ],
     "importance": 3,
     "summary": "Claude Conjectures",
-    "points": 508,
+    "points": 607,
     "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
   },
   {
@@ -128,7 +200,7 @@
     ],
     "importance": 3,
     "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "points": 410,
+    "points": 439,
     "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
   },
   {
@@ -153,7 +225,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5 Flash and Nano",
-    "points": 307,
+    "points": 308,
     "path": "news/2026/12/17/1868313c1684-mistral-5-flash-and-nano.md"
   },
   {
@@ -167,7 +239,7 @@
     ],
     "importance": 2,
     "summary": "New Mistral Model",
-    "points": 129,
+    "points": 134,
     "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
   },
   {
@@ -179,8 +251,22 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 830,
+    "points": 950,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
+  },
+  {
+    "id": "e299d0d08e0a",
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "url": "https://openii.gs/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-17T14:31:16Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "points": 58,
+    "path": "news/2026/12/17/e299d0d08e0a-show-hn-99-compatible-mit-licensed-cleanroom-implementation-.md"
   },
   {
     "id": "9c77a1b5e0b6",
@@ -204,7 +290,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 113,
+    "points": 144,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -218,7 +304,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1027,
+    "points": 1426,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
@@ -244,7 +330,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 315,
+    "points": 323,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -295,7 +381,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 482,
+    "points": 491,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -319,7 +405,7 @@
     "tags": [],
     "importance": 2,
     "summary": "You have to be disagreeable to use AI well",
-    "points": 54,
+    "points": 55,
     "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
@@ -333,7 +419,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Live 1 and Gemini Live Duplex 1",
-    "points": 358,
+    "points": 359,
     "path": "news/2026/12/16/aca19848d698-gemini-live-1-and-gemini-live-duplex-1.md"
   },
   {
@@ -360,7 +446,7 @@
     ],
     "importance": 2,
     "summary": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "points": 173,
+    "points": 175,
     "path": "news/2026/12/16/75ff4be922ef-further-theorems-beyond-the-41-dropped-by-alp-ge-anon-claude.md"
   },
   {
@@ -372,7 +458,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 136,
+    "points": 137,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
@@ -399,7 +485,7 @@
     ],
     "importance": 3,
     "summary": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-    "points": 234,
+    "points": 235,
     "path": "news/2026/12/16/0f1f3859357e-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-c.md"
   },
   {
@@ -425,7 +511,7 @@
     ],
     "importance": 3,
     "summary": "AI undermines decades of research on effective problem solving",
-    "points": 614,
+    "points": 621,
     "path": "news/2026/12/16/649847bd81a9-ai-undermines-decades-of-research-on-effective-problem-solvi.md"
   },
   {
@@ -466,7 +552,7 @@
     ],
     "importance": 3,
     "summary": "Advancing frontier cyber defense with Gemini Titanium",
-    "points": 738,
+    "points": 741,
     "path": "news/2026/12/16/624afa75f327-advancing-frontier-cyber-defense-with-gemini-titanium.md"
   },
   {
@@ -478,7 +564,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "points": 618,
+    "points": 621,
     "path": "news/2026/12/16/41589370651c-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settl.md"
   },
   {
@@ -492,7 +578,7 @@
     ],
     "importance": 3,
     "summary": "Opensky – Open-source alternative to OpenAI Skydive",
-    "points": 595,
+    "points": 599,
     "path": "news/2026/12/16/d753bf71acad-opensky-open-source-alternative-to-openai-skydive.md"
   },
   {
@@ -575,7 +661,7 @@
     ],
     "importance": 3,
     "summary": "Way faster lossless compression with LLMs",
-    "points": 200,
+    "points": 201,
     "path": "news/2026/12/16/b15104217f6b-way-faster-lossless-compression-with-llms.md"
   },
   {
@@ -665,7 +751,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Decision 2",
-    "points": 614,
+    "points": 616,
     "path": "news/2026/12/15/c876e3b0ceac-gemini-decision-2.md"
   },
   {
@@ -677,7 +763,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI was cheap until we couldn't work without it",
-    "points": 403,
+    "points": 405,
     "path": "news/2026/12/15/6ecec3291e53-ai-was-cheap-until-we-couldn-t-work-without-it.md"
   },
   {
@@ -689,7 +775,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenPilot 1.0",
-    "points": 1124,
+    "points": 1127,
     "path": "news/2026/12/15/f3f6dc27be45-openpilot-1-0.md"
   },
   {
@@ -909,7 +995,7 @@
     ],
     "importance": 3,
     "summary": "Go Contributions in the LLM Era",
-    "points": 527,
+    "points": 529,
     "path": "news/2026/12/15/6dee9d87e9d0-go-contributions-in-the-llm-era.md"
   },
   {
