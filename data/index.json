@@ -1,5 +1,43 @@
 [
   {
+    "id": "5e63ddd64ea6",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "hackernews",
+    "publishedAt": "2026-12-19T14:06:24Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "points": 330,
+    "path": "news/2026/12/19/5e63ddd64ea6-anthropic-is-becoming-one-of-the-greatest-threats-to-scienti.md"
+  },
+  {
+    "id": "7791f3a5fd7b",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "source": "hackernews",
+    "publishedAt": "2026-12-19T13:39:22Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "points": 108,
+    "path": "news/2026/12/19/7791f3a5fd7b-former-employees-say-openai-and-anthropic-prioritized-winnin.md"
+  },
+  {
+    "id": "a6f54066f244",
+    "title": "The internet didn't get worse, you just got old",
+    "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-19T06:11:26Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The internet didn't get worse, you just got old",
+    "points": 56,
+    "path": "news/2026/12/19/a6f54066f244-the-internet-didn-t-get-worse-you-just-got-old.md"
+  },
+  {
     "id": "56acda677a15",
     "title": "Muse Video 2",
     "url": "https://dev.meta.ai/models/muse-video",
@@ -8,7 +46,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Muse Video 2",
-    "points": 108,
+    "points": 112,
     "path": "news/2026/12/19/56acda677a15-muse-video-2.md"
   },
   {
@@ -20,7 +58,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Three bugs in Anthropic's verified Rattle parser",
-    "points": 479,
+    "points": 529,
     "path": "news/2026/12/18/316b1e8d862c-three-bugs-in-anthropic-s-verified-rattle-parser.md"
   },
   {
@@ -32,7 +70,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Muse Glimmer 1.5",
-    "points": 565,
+    "points": 667,
     "path": "news/2026/12/18/3989a8361812-muse-glimmer-1-5.md"
   },
   {
@@ -57,7 +95,7 @@
     ],
     "importance": 2,
     "summary": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "points": 150,
+    "points": 154,
     "path": "news/2026/12/18/5865c988e0ab-i-resigned-from-google-today-i-ran-the-ai-interpretability-t.md"
   },
   {
@@ -72,7 +110,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-    "points": 315,
+    "points": 373,
     "path": "news/2026/12/18/f6de8fae7727-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-.md"
   },
   {
@@ -84,7 +122,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-    "points": 115,
+    "points": 117,
     "path": "news/2026/12/18/e9a91c137ec8-major-us-retailers-pull-ai-chatbot-toys-after-troubling-cons.md"
   },
   {
@@ -98,7 +136,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Helium",
-    "points": 715,
+    "points": 769,
     "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
   },
   {
@@ -112,7 +150,7 @@
     ],
     "importance": 2,
     "summary": "Gemini Helium",
-    "points": 89,
+    "points": 91,
     "path": "news/2026/12/18/8d09cdaec427-gemini-helium.md"
   },
   {
@@ -124,7 +162,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's Rattle Language",
-    "points": 681,
+    "points": 745,
     "path": "news/2026/12/18/496e24f30549-anthropic-s-rattle-language.md"
   },
   {
@@ -150,7 +188,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Contabo got pwned. How bad is it? They'd like to know too",
-    "points": 316,
+    "points": 324,
     "path": "news/2026/12/18/ace30183eba7-contabo-got-pwned-how-bad-is-it-they-d-like-to-know-too.md"
   },
   {
@@ -176,7 +214,7 @@
     "tags": [],
     "importance": 2,
     "summary": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "points": 71,
+    "points": 72,
     "path": "news/2026/12/18/d65e200242c7-when-the-u-s-military-implemented-ai-civilian-deaths-rose.md"
   },
   {
@@ -190,7 +228,7 @@
     ],
     "importance": 3,
     "summary": "Lies, Damned Lies, and AI Benchmarks",
-    "points": 527,
+    "points": 536,
     "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
   },
   {
@@ -204,7 +242,7 @@
     ],
     "importance": 3,
     "summary": "Introducing GPT-Live-1.2 with full-duplex video",
-    "points": 442,
+    "points": 462,
     "path": "news/2026/12/18/59a3bc9939b0-introducing-gpt-live-1-2-with-full-duplex-video.md"
   },
   {
@@ -231,7 +269,7 @@
     ],
     "importance": 3,
     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "points": 289,
+    "points": 292,
     "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
   },
   {
@@ -335,7 +373,7 @@
     ],
     "importance": 3,
     "summary": "Expanding our safeguards on AI research",
-    "points": 540,
+    "points": 627,
     "path": "news/2026/12/18/c682aa497b42-expanding-our-safeguards-on-ai-research.md"
   },
   {
@@ -379,7 +417,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI companies said the quiet part out loud",
-    "points": 141,
+    "points": 142,
     "path": "news/2026/12/17/3fd5342efb14-ai-companies-said-the-quiet-part-out-loud.md"
   },
   {
@@ -459,7 +497,7 @@
     ],
     "importance": 3,
     "summary": "Claude Conjectures",
-    "points": 670,
+    "points": 671,
     "path": "news/2026/12/17/dba874626752-claude-conjectures.md"
   },
   {
@@ -497,7 +535,7 @@
     ],
     "importance": 3,
     "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "points": 458,
+    "points": 459,
     "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
   },
   {
@@ -536,7 +574,7 @@
     ],
     "importance": 2,
     "summary": "New Mistral Model",
-    "points": 135,
+    "points": 136,
     "path": "news/2026/12/17/8eeafae52fcb-new-mistral-model.md"
   },
   {
@@ -548,7 +586,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 1029,
+    "points": 1031,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -587,7 +625,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 172,
+    "points": 174,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -601,7 +639,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1655,
+    "points": 1666,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
@@ -627,7 +665,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "points": 330,
+    "points": 331,
     "path": "news/2026/12/17/2012b529e3c7-condemn-alp-ge-and-anthropic-s-anti-scientific-behavior.md"
   },
   {
@@ -678,7 +716,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "points": 504,
+    "points": 505,
     "path": "news/2026/12/16/0779379bd84f-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.md"
   },
   {
@@ -702,7 +740,7 @@
     "tags": [],
     "importance": 2,
     "summary": "You have to be disagreeable to use AI well",
-    "points": 57,
+    "points": 58,
     "path": "news/2026/12/16/73cc76772476-you-have-to-be-disagreeable-to-use-ai-well.md"
   },
   {
@@ -755,7 +793,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why I believe Anthropic is not trustworthy",
-    "points": 138,
+    "points": 139,
     "path": "news/2026/12/16/213b014f1072-why-i-believe-anthropic-is-not-trustworthy.md"
   },
   {
