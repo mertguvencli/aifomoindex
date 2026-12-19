@@ -5,8 +5,8 @@ url: https://github.com/V3sr/chonk.cpp
 source: hackernews
 published_at: 2026-12-18T19:57:18Z
 fetched_at: 2026-12-18T21:22:12.070Z
-importance: 2
-points: 62
+importance: 3
+points: 220
 tags: [model, opensource]
 ---
 
