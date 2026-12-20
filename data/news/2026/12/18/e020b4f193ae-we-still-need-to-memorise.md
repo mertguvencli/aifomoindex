@@ -5,8 +5,8 @@ url: https://www.dcaulfield.com/memorisation-chatgpt
 source: hackernews
 published_at: 2026-12-18T00:31:00Z
 fetched_at: 2026-12-20T16:25:35.761Z
-importance: 2
-points: 167
+importance: 3
+points: 259
 tags: []
 ---
 
