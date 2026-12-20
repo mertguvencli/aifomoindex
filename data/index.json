@@ -1,5 +1,31 @@
 [
   {
+    "id": "645af50809bc",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T02:44:21Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "points": 436,
+    "path": "news/2026/12/20/645af50809bc-cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok.md"
+  },
+  {
+    "id": "5bf29e1e277f",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://www.daniellitt.com/research-preview/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T02:16:33Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Claudnt: A chatbot that refuses every request",
+    "points": 315,
+    "path": "news/2026/12/20/5bf29e1e277f-claudnt-a-chatbot-that-refuses-every-request.md"
+  },
+  {
     "id": "f72147a67eb0",
     "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
     "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
@@ -8,8 +34,20 @@
     "tags": [],
     "importance": 2,
     "summary": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-    "points": 65,
+    "points": 83,
     "path": "news/2026/12/20/f72147a67eb0-openai-s-proof-of-the-rank-conjecture-of-birch-and-swinnerto.md"
+  },
+  {
+    "id": "7c2d53edf05e",
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T00:59:15Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "points": 273,
+    "path": "news/2026/12/20/7c2d53edf05e-the-rank-conjecture-of-birch-and-swinnerton-dyer-for-ellipti.md"
   },
   {
     "id": "c26f7d3e6897",
@@ -23,7 +61,7 @@
     ],
     "importance": 3,
     "summary": "Don't pay Claude API rates",
-    "points": 456,
+    "points": 797,
     "path": "news/2026/12/19/c26f7d3e6897-don-t-pay-claude-api-rates.md"
   },
   {
@@ -38,7 +76,7 @@
     ],
     "importance": 3,
     "summary": "Cancel Claude and Keep AI Research Open",
-    "points": 230,
+    "points": 262,
     "path": "news/2026/12/19/092b8cb8aa82-cancel-claude-and-keep-ai-research-open.md"
   },
   {
@@ -50,7 +88,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-    "points": 58,
+    "points": 66,
     "path": "news/2026/12/19/09348bfe4214-young-people-fear-ai-taking-their-jobs-mounting-evidence-sug.md"
   },
   {
@@ -64,7 +102,7 @@
     ],
     "importance": 2,
     "summary": "License plate cameras appear to violate Pennsylvania law against surveillance",
-    "points": 134,
+    "points": 148,
     "path": "news/2026/12/19/881ed594b9fe-license-plate-cameras-appear-to-violate-pennsylvania-law-aga.md"
   },
   {
@@ -76,7 +114,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "points": 68,
+    "points": 83,
     "path": "news/2026/12/19/4b2225bc7fd8-manifold-open-sources-chicane-to-help-defend-against-ai-powe.md"
   },
   {
@@ -92,8 +130,20 @@
     ],
     "importance": 2,
     "summary": "Google releases an open-source tool that reduces coding agent token usage",
-    "points": 99,
+    "points": 105,
     "path": "news/2026/12/19/54c0130a1171-google-releases-an-open-source-tool-that-reduces-coding-agen.md"
+  },
+  {
+    "id": "ac0dd2c4ff3a",
+    "title": "Why Anthropic is in panic now",
+    "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+    "source": "hackernews",
+    "publishedAt": "2026-12-19T16:39:31Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Why Anthropic is in panic now",
+    "points": 53,
+    "path": "news/2026/12/19/ac0dd2c4ff3a-why-anthropic-is-in-panic-now.md"
   },
   {
     "id": "da8a37e0b497",
@@ -106,7 +156,7 @@
     ],
     "importance": 3,
     "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "points": 1710,
+    "points": 1936,
     "path": "news/2026/12/19/da8a37e0b497-mit-no-claude-license-mitnc-1-0.md"
   },
   {
@@ -120,7 +170,7 @@
     ],
     "importance": 2,
     "summary": "Linux in the Land of LLMs [video]",
-    "points": 69,
+    "points": 81,
     "path": "news/2026/12/19/98776074b0ea-linux-in-the-land-of-llms-video.md"
   },
   {
@@ -132,7 +182,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "points": 2075,
+    "points": 2488,
     "path": "news/2026/12/19/5e63ddd64ea6-anthropic-is-becoming-one-of-the-greatest-threats-to-scienti.md"
   },
   {
@@ -146,7 +196,7 @@
     ],
     "importance": 3,
     "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "points": 323,
+    "points": 337,
     "path": "news/2026/12/19/7791f3a5fd7b-former-employees-say-openai-and-anthropic-prioritized-winnin.md"
   },
   {
@@ -160,7 +210,7 @@
     ],
     "importance": 2,
     "summary": "Claude Conjectures copies unpublished results, and presents them as its own",
-    "points": 81,
+    "points": 91,
     "path": "news/2026/12/19/beadcf1718c4-claude-conjectures-copies-unpublished-results-and-presents-t.md"
   },
   {
@@ -172,7 +222,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The internet didn't get worse, you just got old",
-    "points": 62,
+    "points": 63,
     "path": "news/2026/12/19/a6f54066f244-the-internet-didn-t-get-worse-you-just-got-old.md"
   },
   {
@@ -196,7 +246,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Three bugs in Anthropic's verified Rattle parser",
-    "points": 564,
+    "points": 572,
     "path": "news/2026/12/18/316b1e8d862c-three-bugs-in-anthropic-s-verified-rattle-parser.md"
   },
   {
@@ -208,7 +258,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Muse Glimmer 1.5",
-    "points": 743,
+    "points": 750,
     "path": "news/2026/12/18/3989a8361812-muse-glimmer-1-5.md"
   },
   {
@@ -233,7 +283,7 @@
     ],
     "importance": 2,
     "summary": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-    "points": 156,
+    "points": 160,
     "path": "news/2026/12/18/5865c988e0ab-i-resigned-from-google-today-i-ran-the-ai-interpretability-t.md"
   },
   {
@@ -248,7 +298,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-    "points": 412,
+    "points": 414,
     "path": "news/2026/12/18/f6de8fae7727-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-.md"
   },
   {
@@ -274,7 +324,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Helium",
-    "points": 811,
+    "points": 818,
     "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
   },
   {
@@ -300,7 +350,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's Rattle Language",
-    "points": 798,
+    "points": 804,
     "path": "news/2026/12/18/496e24f30549-anthropic-s-rattle-language.md"
   },
   {
@@ -336,9 +386,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-18T13:52:39Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Notes from atop the A.I. summit",
-    "points": 156,
+    "points": 286,
     "path": "news/2026/12/18/53dd2707958c-notes-from-atop-the-a-i-summit.md"
   },
   {
@@ -364,7 +414,7 @@
     "tags": [],
     "importance": 2,
     "summary": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "points": 73,
+    "points": 75,
     "path": "news/2026/12/18/d65e200242c7-when-the-u-s-military-implemented-ai-civilian-deaths-rose.md"
   },
   {
@@ -378,7 +428,7 @@
     ],
     "importance": 3,
     "summary": "Lies, Damned Lies, and AI Benchmarks",
-    "points": 544,
+    "points": 545,
     "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
   },
   {
@@ -392,7 +442,7 @@
     ],
     "importance": 3,
     "summary": "Introducing GPT-Live-1.2 with full-duplex video",
-    "points": 473,
+    "points": 477,
     "path": "news/2026/12/18/59a3bc9939b0-introducing-gpt-live-1-2-with-full-duplex-video.md"
   },
   {
@@ -419,7 +469,7 @@
     ],
     "importance": 3,
     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "points": 294,
+    "points": 298,
     "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
   },
   {
@@ -523,7 +573,7 @@
     ],
     "importance": 3,
     "summary": "Expanding our safeguards on AI research",
-    "points": 761,
+    "points": 783,
     "path": "news/2026/12/18/c682aa497b42-expanding-our-safeguards-on-ai-research.md"
   },
   {
@@ -592,7 +642,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "points": 65,
+    "points": 67,
     "path": "news/2026/12/17/b652ad9178cd-show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr.md"
   },
   {
@@ -736,7 +786,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "points": 1034,
+    "points": 1035,
     "path": "news/2026/12/17/a510a3146ad2-opencode-ditches-electron-for-native-rust-up-to-100x-faster-.md"
   },
   {
@@ -775,7 +825,7 @@
     "tags": [],
     "importance": 2,
     "summary": "If AI takes all the jobs, what will people do all day?",
-    "points": 181,
+    "points": 182,
     "path": "news/2026/12/17/a507719e966e-if-ai-takes-all-the-jobs-what-will-people-do-all-day.md"
   },
   {
@@ -789,7 +839,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1680,
+    "points": 1686,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
