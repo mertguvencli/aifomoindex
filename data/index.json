@@ -1,5 +1,17 @@
 [
   {
+    "id": "964a64476890",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T12:37:23Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Block Anthropic traffic from your websites",
+    "points": 803,
+    "path": "news/2026/12/20/964a64476890-block-anthropic-traffic-from-your-websites.md"
+  },
+  {
     "id": "645af50809bc",
     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
     "url": "https://compute.cheap/models/deepseek-v4-1-flash",
@@ -10,7 +22,7 @@
     ],
     "importance": 3,
     "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "points": 436,
+    "points": 465,
     "path": "news/2026/12/20/645af50809bc-cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok.md"
   },
   {
@@ -22,7 +34,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Claudnt: A chatbot that refuses every request",
-    "points": 315,
+    "points": 364,
     "path": "news/2026/12/20/5bf29e1e277f-claudnt-a-chatbot-that-refuses-every-request.md"
   },
   {
@@ -46,7 +58,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "points": 273,
+    "points": 335,
     "path": "news/2026/12/20/7c2d53edf05e-the-rank-conjecture-of-birch-and-swinnerton-dyer-for-ellipti.md"
   },
   {
@@ -61,7 +73,7 @@
     ],
     "importance": 3,
     "summary": "Don't pay Claude API rates",
-    "points": 797,
+    "points": 904,
     "path": "news/2026/12/19/c26f7d3e6897-don-t-pay-claude-api-rates.md"
   },
   {
@@ -76,7 +88,7 @@
     ],
     "importance": 3,
     "summary": "Cancel Claude and Keep AI Research Open",
-    "points": 262,
+    "points": 269,
     "path": "news/2026/12/19/092b8cb8aa82-cancel-claude-and-keep-ai-research-open.md"
   },
   {
@@ -88,7 +100,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-    "points": 66,
+    "points": 70,
     "path": "news/2026/12/19/09348bfe4214-young-people-fear-ai-taking-their-jobs-mounting-evidence-sug.md"
   },
   {
@@ -102,7 +114,7 @@
     ],
     "importance": 2,
     "summary": "License plate cameras appear to violate Pennsylvania law against surveillance",
-    "points": 148,
+    "points": 155,
     "path": "news/2026/12/19/881ed594b9fe-license-plate-cameras-appear-to-violate-pennsylvania-law-aga.md"
   },
   {
@@ -114,7 +126,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "points": 83,
+    "points": 87,
     "path": "news/2026/12/19/4b2225bc7fd8-manifold-open-sources-chicane-to-help-defend-against-ai-powe.md"
   },
   {
@@ -130,7 +142,7 @@
     ],
     "importance": 2,
     "summary": "Google releases an open-source tool that reduces coding agent token usage",
-    "points": 105,
+    "points": 109,
     "path": "news/2026/12/19/54c0130a1171-google-releases-an-open-source-tool-that-reduces-coding-agen.md"
   },
   {
@@ -156,7 +168,7 @@
     ],
     "importance": 3,
     "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "points": 1936,
+    "points": 2034,
     "path": "news/2026/12/19/da8a37e0b497-mit-no-claude-license-mitnc-1-0.md"
   },
   {
@@ -170,7 +182,7 @@
     ],
     "importance": 2,
     "summary": "Linux in the Land of LLMs [video]",
-    "points": 81,
+    "points": 87,
     "path": "news/2026/12/19/98776074b0ea-linux-in-the-land-of-llms-video.md"
   },
   {
@@ -182,7 +194,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "points": 2488,
+    "points": 2720,
     "path": "news/2026/12/19/5e63ddd64ea6-anthropic-is-becoming-one-of-the-greatest-threats-to-scienti.md"
   },
   {
@@ -196,7 +208,7 @@
     ],
     "importance": 3,
     "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "points": 337,
+    "points": 343,
     "path": "news/2026/12/19/7791f3a5fd7b-former-employees-say-openai-and-anthropic-prioritized-winnin.md"
   },
   {
@@ -210,7 +222,7 @@
     ],
     "importance": 2,
     "summary": "Claude Conjectures copies unpublished results, and presents them as its own",
-    "points": 91,
+    "points": 93,
     "path": "news/2026/12/19/beadcf1718c4-claude-conjectures-copies-unpublished-results-and-presents-t.md"
   },
   {
@@ -222,7 +234,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The internet didn't get worse, you just got old",
-    "points": 63,
+    "points": 64,
     "path": "news/2026/12/19/a6f54066f244-the-internet-didn-t-get-worse-you-just-got-old.md"
   },
   {
@@ -234,7 +246,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Muse Video 2",
-    "points": 115,
+    "points": 116,
     "path": "news/2026/12/19/56acda677a15-muse-video-2.md"
   },
   {
@@ -246,7 +258,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Three bugs in Anthropic's verified Rattle parser",
-    "points": 572,
+    "points": 576,
     "path": "news/2026/12/18/316b1e8d862c-three-bugs-in-anthropic-s-verified-rattle-parser.md"
   },
   {
@@ -258,7 +270,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Muse Glimmer 1.5",
-    "points": 750,
+    "points": 758,
     "path": "news/2026/12/18/3989a8361812-muse-glimmer-1-5.md"
   },
   {
@@ -298,7 +310,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-    "points": 414,
+    "points": 417,
     "path": "news/2026/12/18/f6de8fae7727-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-.md"
   },
   {
@@ -324,7 +336,7 @@
     ],
     "importance": 3,
     "summary": "Gemini Helium",
-    "points": 818,
+    "points": 822,
     "path": "news/2026/12/18/bbc9f70e777a-gemini-helium.md"
   },
   {
@@ -350,7 +362,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's Rattle Language",
-    "points": 804,
+    "points": 807,
     "path": "news/2026/12/18/496e24f30549-anthropic-s-rattle-language.md"
   },
   {
@@ -376,7 +388,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Contabo got pwned. How bad is it? They'd like to know too",
-    "points": 327,
+    "points": 328,
     "path": "news/2026/12/18/ace30183eba7-contabo-got-pwned-how-bad-is-it-they-d-like-to-know-too.md"
   },
   {
@@ -388,7 +400,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Notes from atop the A.I. summit",
-    "points": 286,
+    "points": 307,
     "path": "news/2026/12/18/53dd2707958c-notes-from-atop-the-a-i-summit.md"
   },
   {
@@ -428,7 +440,7 @@
     ],
     "importance": 3,
     "summary": "Lies, Damned Lies, and AI Benchmarks",
-    "points": 545,
+    "points": 550,
     "path": "news/2026/12/18/259b49d0f833-lies-damned-lies-and-ai-benchmarks.md"
   },
   {
@@ -469,7 +481,7 @@
     ],
     "importance": 3,
     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "points": 298,
+    "points": 299,
     "path": "news/2026/12/18/2a26ba02543d-open-source-30-mb-go-alternative-to-openai-skydive.md"
   },
   {
@@ -485,6 +497,18 @@
     "importance": 2,
     "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "path": "news/2026/12/18/bfb1dfb3f52a-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp.md"
+  },
+  {
+    "id": "e020b4f193ae",
+    "title": "We Still Need to Memorise",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "source": "hackernews",
+    "publishedAt": "2026-12-18T00:31:00Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "We Still Need to Memorise",
+    "points": 167,
+    "path": "news/2026/12/18/e020b4f193ae-we-still-need-to-memorise.md"
   },
   {
     "id": "69748ed58227",
@@ -573,7 +597,7 @@
     ],
     "importance": 3,
     "summary": "Expanding our safeguards on AI research",
-    "points": 783,
+    "points": 795,
     "path": "news/2026/12/18/c682aa497b42-expanding-our-safeguards-on-ai-research.md"
   },
   {
@@ -735,7 +759,7 @@
     ],
     "importance": 3,
     "summary": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "points": 460,
+    "points": 462,
     "path": "news/2026/12/17/095028da83b4-google-suspended-our-whole-gcp-project-on-a-suspected-gemini.md"
   },
   {
@@ -839,7 +863,7 @@
     ],
     "importance": 3,
     "summary": "Mistral 5. Nano and Flash",
-    "points": 1686,
+    "points": 1689,
     "path": "news/2026/12/17/12be5a024826-mistral-5-nano-and-flash.md"
   },
   {
