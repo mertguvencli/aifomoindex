@@ -5,8 +5,8 @@ url: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
 source: hackernews
 published_at: 2026-12-18T14:51:24Z
 fetched_at: 2026-12-20T20:50:20.954Z
-importance: 2
-points: 199
+importance: 3
+points: 363
 tags: [model]
 ---
 
