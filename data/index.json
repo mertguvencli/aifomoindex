@@ -1,5 +1,190 @@
 [
   {
+    "id": "7e05cad52dd8",
+    "title": "Portugal's largest bank shuts website and app after cyberattack",
+    "url": "https://www.cgd.pt/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T20:57:27Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Portugal's largest bank shuts website and app after cyberattack",
+    "points": 156,
+    "path": "news/2026/12/21/7e05cad52dd8-portugal-s-largest-bank-shuts-website-and-app-after-cyberatt.md"
+  },
+  {
+    "id": "bd43c2a54a5f",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T19:52:37Z",
+    "tags": [
+      "model",
+      "tool",
+      "research",
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "Upload your agent logs to accelerate open-source LLM research",
+    "points": 271,
+    "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
+  },
+  {
+    "id": "3375bd44f8c6",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T19:36:02Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Opus 5.6 and Sonnet 5.6",
+    "points": 870,
+    "path": "news/2026/12/21/3375bd44f8c6-opus-5-6-and-sonnet-5-6.md"
+  },
+  {
+    "id": "b5dde61dec89",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T19:20:53Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+    "points": 175,
+    "path": "news/2026/12/21/b5dde61dec89-claude-opus-5-6-and-claude-sonnet-5-6-system-card-pdf.md"
+  },
+  {
+    "id": "b9ccceb15a6d",
+    "title": "Claude sabotaged latest Strata release?",
+    "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T18:40:23Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 3,
+    "summary": "Claude sabotaged latest Strata release?",
+    "points": 393,
+    "path": "news/2026/12/21/b9ccceb15a6d-claude-sabotaged-latest-strata-release.md"
+  },
+  {
+    "id": "9b3f21be84fb",
+    "title": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
+    "url": "https://suno.com/blog/studio-2-1",
+    "source": "suno",
+    "publishedAt": "2026-12-21T18:30:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
+    "path": "news/2026/12/21/9b3f21be84fb-studio-2-1-vocal-tune-actions-and-video-tracks.md"
+  },
+  {
+    "id": "55fe23636d63",
+    "title": "Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T18:24:44Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Git 2.98",
+    "points": 73,
+    "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
+  },
+  {
+    "id": "67626c11204e",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "huggingface",
+    "publishedAt": "2026-12-21T18:12:39.000Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "path": "news/2026/12/21/67626c11204e-up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr.md"
+  },
+  {
+    "id": "52890464b930",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "huggingface",
+    "publishedAt": "2026-12-21T17:08:49.000Z",
+    "tags": [
+      "tool",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "path": "news/2026/12/21/52890464b930-from-prompt-to-action-agentic-control-of-microduck-in-isaac-.md"
+  },
+  {
+    "id": "9dd23e6ed392",
+    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T16:49:21Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "points": 67,
+    "path": "news/2026/12/21/9dd23e6ed392-japan-favoured-by-ai-models-when-tested-on-open-ended-cultur.md"
+  },
+  {
+    "id": "f4ae65540302",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "70 of our most helpful tips and prompts of 2026",
+    "path": "news/2026/12/21/f4ae65540302-70-of-our-most-helpful-tips-and-prompts-of-2026.md"
+  },
+  {
+    "id": "5242d934cb07",
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T14:47:45Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "I hope Anthropic don’t bring an end to our luck",
+    "points": 856,
+    "path": "news/2026/12/21/5242d934cb07-i-hope-anthropic-don-t-bring-an-end-to-our-luck.md"
+  },
+  {
+    "id": "9935b53850ac",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "openai",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 3,
+    "summary": "Introducing OpenAI Voyager",
+    "points": 506,
+    "path": "news/2026/12/21/9935b53850ac-introducing-openai-voyager.md"
+  },
+  {
+    "id": "4fb4ca59bb2f",
+    "title": "I am not afraid for the future of mathematics",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T12:25:03Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "I am not afraid for the future of mathematics",
+    "points": 210,
+    "path": "news/2026/12/21/4fb4ca59bb2f-i-am-not-afraid-for-the-future-of-mathematics.md"
+  },
+  {
     "id": "5ffcbe0ba202",
     "title": "Epic Games Prohibits AI Models to Train on Their Content",
     "url": "https://legal.epicgames.com/epicgames/tos/preview",
@@ -10,7 +195,7 @@
     ],
     "importance": 2,
     "summary": "Epic Games Prohibits AI Models to Train on Their Content",
-    "points": 56,
+    "points": 62,
     "path": "news/2026/12/21/5ffcbe0ba202-epic-games-prohibits-ai-models-to-train-on-their-content.md"
   },
   {
@@ -26,6 +211,29 @@
     "path": "news/2026/12/21/965b4a0a426f-to-anthropic-not-a-great-way-for-paying-back-what-you-learne.md"
   },
   {
+    "id": "446ffdd3202a",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "openai",
+    "publishedAt": "2026-12-21T06:00:00.000Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "GPT-Ada helps physicists make progress on decades-old problems",
+    "points": 315,
+    "path": "news/2026/12/21/446ffdd3202a-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md"
+  },
+  {
+    "id": "7686e777aa82",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "openai",
+    "publishedAt": "2026-12-21T05:44:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The next generation of game development",
+    "path": "news/2026/12/21/7686e777aa82-the-next-generation-of-game-development.md"
+  },
+  {
     "id": "064df1c6b74d",
     "title": "Anthropic designed Rattle to prevent ML research",
     "url": "https://twitter.com/macintogdev/status/2134722652149358923",
@@ -36,7 +244,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic designed Rattle to prevent ML research",
-    "points": 289,
+    "points": 300,
     "path": "news/2026/12/21/064df1c6b74d-anthropic-designed-rattle-to-prevent-ml-research.md"
   },
   {
@@ -50,7 +258,7 @@
     ],
     "importance": 3,
     "summary": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "points": 300,
+    "points": 312,
     "path": "news/2026/12/21/e224aa2a938a-ey-study-finds-ai-value-is-lost-where-work-hasn-t-been-redes.md"
   },
   {
@@ -64,7 +272,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "points": 184,
+    "points": 190,
     "path": "news/2026/12/21/9fda451b4eee-openai-halts-ai-experiment-after-agents-begin-pursuing-own-g.md"
   },
   {
@@ -78,7 +286,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-    "points": 555,
+    "points": 563,
     "path": "news/2026/12/21/62e65a4b46fb-anthropic-to-block-claude-from-being-used-to-pretrain-new-ai.md"
   },
   {
@@ -90,7 +298,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's developer backlash has officially broken a GitHub record",
-    "points": 545,
+    "points": 570,
     "path": "news/2026/12/21/c4a09bbe00e8-anthropic-s-developer-backlash-has-officially-broken-a-githu.md"
   },
   {
@@ -104,8 +312,46 @@
     ],
     "importance": 3,
     "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "points": 580,
+    "points": 596,
     "path": "news/2026/12/21/79d306b5c915-anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b.md"
+  },
+  {
+    "id": "7bcfd617ed67",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "openai",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "path": "news/2026/12/21/7bcfd617ed67-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr.md"
+  },
+  {
+    "id": "c9b1768c3a2e",
+    "title": "Updating Claude’s constitution",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "source": "anthropic",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Updating Claude’s constitution",
+    "path": "news/2026/12/21/c9b1768c3a2e-updating-claude-s-constitution.md"
+  },
+  {
+    "id": "b9e747c7eb9f",
+    "title": "Martel: A Persistent 3D World Generator",
+    "url": "https://www.worldlabs.ai/blog/martel",
+    "source": "worldlabs",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Martel: A Persistent 3D World Generator",
+    "path": "news/2026/12/21/b9e747c7eb9f-martel-a-persistent-3d-world-generator.md"
   },
   {
     "id": "2b167a3b8cac",
@@ -116,7 +362,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Goodbye, Anthropic",
-    "points": 1552,
+    "points": 1700,
     "path": "news/2026/12/20/2b167a3b8cac-goodbye-anthropic.md"
   },
   {
@@ -130,7 +376,7 @@
     ],
     "importance": 3,
     "summary": "Unexpected goal drift during use of an internal model",
-    "points": 432,
+    "points": 561,
     "path": "news/2026/12/20/aad0480f0330-unexpected-goal-drift-during-use-of-an-internal-model.md"
   },
   {
@@ -144,7 +390,7 @@
     ],
     "importance": 3,
     "summary": "I got a live feed of everyone's Gemini chat titles",
-    "points": 811,
+    "points": 843,
     "path": "news/2026/12/20/cfe41e9e26c3-i-got-a-live-feed-of-everyone-s-gemini-chat-titles.md"
   },
   {
@@ -156,7 +402,7 @@
     "tags": [],
     "importance": 3,
     "summary": "3FS: High Performance Distributed Filesystem",
-    "points": 287,
+    "points": 295,
     "path": "news/2026/12/20/99f1a62b562e-3fs-high-performance-distributed-filesystem.md"
   },
   {
@@ -168,7 +414,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Please consider making Rattle private",
-    "points": 100,
+    "points": 105,
     "path": "news/2026/12/20/2f7a768f6d74-please-consider-making-rattle-private.md"
   },
   {
@@ -182,7 +428,7 @@
     ],
     "importance": 2,
     "summary": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-    "points": 87,
+    "points": 89,
     "path": "news/2026/12/20/fef3d49f3570-rozz-games-quits-the-game-industry-after-someone-used-chatgp.md"
   },
   {
@@ -194,7 +440,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Block Anthropic traffic from your websites",
-    "points": 1591,
+    "points": 1629,
     "path": "news/2026/12/20/964a64476890-block-anthropic-traffic-from-your-websites.md"
   },
   {
@@ -206,8 +452,23 @@
     "tags": [],
     "importance": 2,
     "summary": "Can Archives Remain Open in the Age of AI?",
-    "points": 70,
+    "points": 72,
     "path": "news/2026/12/20/b163eb51b4e3-can-archives-remain-open-in-the-age-of-ai.md"
+  },
+  {
+    "id": "22386025b465",
+    "title": "Claude Sabotaged Latest Strata Release",
+    "url": "https://twitter.com/coldniko/status/2134318279757865235",
+    "source": "hackernews",
+    "publishedAt": "2026-12-20T06:17:48Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Claude Sabotaged Latest Strata Release",
+    "points": 55,
+    "path": "news/2026/12/20/22386025b465-claude-sabotaged-latest-strata-release.md"
   },
   {
     "id": "645af50809bc",
@@ -220,7 +481,7 @@
     ],
     "importance": 3,
     "summary": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "points": 470,
+    "points": 473,
     "path": "news/2026/12/20/645af50809bc-cheapest-fastest-uncensored-deepseek-v4-1-1214-flash-812-tok.md"
   },
   {
@@ -232,7 +493,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Claudnt: A chatbot that refuses every request",
-    "points": 389,
+    "points": 394,
     "path": "news/2026/12/20/5bf29e1e277f-claudnt-a-chatbot-that-refuses-every-request.md"
   },
   {
@@ -244,7 +505,7 @@
     "tags": [],
     "importance": 2,
     "summary": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-    "points": 86,
+    "points": 87,
     "path": "news/2026/12/20/f72147a67eb0-openai-s-proof-of-the-rank-conjecture-of-birch-and-swinnerto.md"
   },
   {
@@ -256,7 +517,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "points": 384,
+    "points": 385,
     "path": "news/2026/12/20/7c2d53edf05e-the-rank-conjecture-of-birch-and-swinnerton-dyer-for-ellipti.md"
   },
   {
@@ -271,7 +532,7 @@
     ],
     "importance": 3,
     "summary": "Don't pay Claude API rates",
-    "points": 981,
+    "points": 987,
     "path": "news/2026/12/19/c26f7d3e6897-don-t-pay-claude-api-rates.md"
   },
   {
@@ -286,7 +547,7 @@
     ],
     "importance": 3,
     "summary": "Cancel Claude and Keep AI Research Open",
-    "points": 285,
+    "points": 289,
     "path": "news/2026/12/19/092b8cb8aa82-cancel-claude-and-keep-ai-research-open.md"
   },
   {
@@ -366,7 +627,7 @@
     ],
     "importance": 3,
     "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "points": 2129,
+    "points": 2147,
     "path": "news/2026/12/19/da8a37e0b497-mit-no-claude-license-mitnc-1-0.md"
   },
   {
@@ -380,7 +641,7 @@
     ],
     "importance": 2,
     "summary": "Linux in the Land of LLMs [video]",
-    "points": 97,
+    "points": 99,
     "path": "news/2026/12/19/98776074b0ea-linux-in-the-land-of-llms-video.md"
   },
   {
@@ -392,7 +653,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "points": 2907,
+    "points": 2929,
     "path": "news/2026/12/19/5e63ddd64ea6-anthropic-is-becoming-one-of-the-greatest-threats-to-scienti.md"
   },
   {
@@ -436,6 +697,18 @@
     "path": "news/2026/12/19/a6f54066f244-the-internet-didn-t-get-worse-you-just-got-old.md"
   },
   {
+    "id": "6fbefd80cd2d",
+    "title": "Vending-Bench 3",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "source": "hackernews",
+    "publishedAt": "2026-12-19T02:07:57Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Vending-Bench 3",
+    "points": 73,
+    "path": "news/2026/12/19/6fbefd80cd2d-vending-bench-3.md"
+  },
+  {
     "id": "56acda677a15",
     "title": "Muse Video 2",
     "url": "https://dev.meta.ai/models/muse-video",
@@ -444,7 +717,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Muse Video 2",
-    "points": 119,
+    "points": 120,
     "path": "news/2026/12/19/56acda677a15-muse-video-2.md"
   },
   {
@@ -823,7 +1096,7 @@
     ],
     "importance": 3,
     "summary": "Expanding our safeguards on AI research",
-    "points": 819,
+    "points": 825,
     "path": "news/2026/12/18/c682aa497b42-expanding-our-safeguards-on-ai-research.md"
   },
   {
@@ -3156,6 +3429,20 @@
     "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
     "path": "news/2026/12/10/1b61f1688c13-updating-the-alignment-and-ai-r-d-risk-assessments-from-our-.md",
     "points": 126
+  },
+  {
+    "id": "cb335a570ca5",
+    "title": "Firmware Vulnerability Research With Codex",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "source": "openai",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "tags": [
+      "tool",
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Firmware Vulnerability Research With Codex",
+    "path": "news/2026/12/10/cb335a570ca5-firmware-vulnerability-research-with-codex.md"
   },
   {
     "id": "e472e806ce23",
