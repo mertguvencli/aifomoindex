@@ -5,8 +5,8 @@ url: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
 source: hackernews
 published_at: 2026-12-21T01:30:52Z
 fetched_at: 2026-12-21T02:53:16.346Z
-importance: 2
-points: 80
+importance: 3
+points: 555
 tags: [model]
 ---
 

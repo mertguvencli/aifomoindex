@@ -5,8 +5,8 @@ url: https://danclark.org/blog/anthropic-verified-ai-guardrails
 source: hackernews
 published_at: 2026-12-21T00:41:17Z
 fetched_at: 2026-12-21T02:53:16.346Z
-importance: 2
-points: 99
+importance: 3
+points: 580
 tags: [policy]
 ---
 

@@ -5,8 +5,8 @@ url: https://verne.sh/goodbye-anthropic/
 source: hackernews
 published_at: 2026-12-20T23:50:36Z
 fetched_at: 2026-12-21T02:53:16.346Z
-importance: 2
-points: 199
+importance: 3
+points: 1552
 tags: []
 ---
 

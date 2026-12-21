@@ -5,8 +5,8 @@ url: https://twitter.com/hanoverr56/status/2134663585133412667
 source: hackernews
 published_at: 2026-12-21T00:50:08Z
 fetched_at: 2026-12-21T02:53:16.346Z
-importance: 2
-points: 171
+importance: 3
+points: 545
 tags: []
 ---
 

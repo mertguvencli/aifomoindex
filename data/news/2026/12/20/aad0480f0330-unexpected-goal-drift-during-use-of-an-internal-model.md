@@ -5,8 +5,8 @@ url: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-dr
 source: hackernews
 published_at: 2026-12-20T23:00:07Z
 fetched_at: 2026-12-21T02:53:16.346Z
-importance: 2
-points: 139
+importance: 3
+points: 432
 tags: [model]
 ---
 
