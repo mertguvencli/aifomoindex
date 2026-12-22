@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-21T03:09:08Z
 fetched_at: 2026-12-21T13:40:46.357Z
 importance: 3
-points: 303
+points: 306
 tags: [research]
 ---
 

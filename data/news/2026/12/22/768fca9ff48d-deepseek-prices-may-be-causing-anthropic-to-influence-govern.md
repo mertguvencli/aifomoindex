@@ -5,8 +5,8 @@ url: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
 source: hackernews
 published_at: 2026-12-22T02:18:16Z
 fetched_at: 2026-12-22T04:37:27.977Z
-importance: 2
-points: 199
+importance: 3
+points: 822
 tags: [model, policy]
 ---
 
