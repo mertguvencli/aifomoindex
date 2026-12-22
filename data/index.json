@@ -1,5 +1,114 @@
 [
   {
+    "id": "2438ab9f7e4d",
+    "title": "Sitting Congress members have ties to Anthropic",
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T03:33:41Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Sitting Congress members have ties to Anthropic",
+    "points": 59,
+    "path": "news/2026/12/22/2438ab9f7e4d-sitting-congress-members-have-ties-to-anthropic.md"
+  },
+  {
+    "id": "768fca9ff48d",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T02:18:16Z",
+    "tags": [
+      "model",
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "points": 199,
+    "path": "news/2026/12/22/768fca9ff48d-deepseek-prices-may-be-causing-anthropic-to-influence-govern.md"
+  },
+  {
+    "id": "a90d0a8a8fc9",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T02:10:43Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Kimi K3.2 Flash",
+    "points": 272,
+    "path": "news/2026/12/22/a90d0a8a8fc9-kimi-k3-2-flash.md"
+  },
+  {
+    "id": "ab4633fc1c42",
+    "title": "Cwaude's Constitution",
+    "url": "https://anthwopic.com/constitution-2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T01:20:32Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Cwaude's Constitution",
+    "points": 82,
+    "path": "news/2026/12/22/ab4633fc1c42-cwaude-s-constitution.md"
+  },
+  {
+    "id": "96f349ad0804",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T00:09:39Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "points": 204,
+    "path": "news/2026/12/22/96f349ad0804-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-.md"
+  },
+  {
+    "id": "2d83cc92713d",
+    "title": "\"I can't give you that tokenizer\"",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T23:34:20Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "\"I can't give you that tokenizer\"",
+    "points": 1236,
+    "path": "news/2026/12/21/2d83cc92713d-i-can-t-give-you-that-tokenizer.md"
+  },
+  {
+    "id": "cb48398d1c16",
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T22:56:11Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "points": 59,
+    "path": "news/2026/12/21/cb48398d1c16-iacr-board-statement-on-ai-and-the-future-of-open-cryptograp.md"
+  },
+  {
+    "id": "070995fc09b2",
+    "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T21:46:34Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "points": 59,
+    "path": "news/2026/12/21/070995fc09b2-cursor-antigravity-and-positron-vulnerable-to-zero-click-rce.md"
+  },
+  {
     "id": "7e05cad52dd8",
     "title": "Portugal's largest bank shuts website and app after cyberattack",
     "url": "https://www.cgd.pt/",
@@ -8,9 +117,9 @@
     "tags": [
       "product"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Portugal's largest bank shuts website and app after cyberattack",
-    "points": 156,
+    "points": 206,
     "path": "news/2026/12/21/7e05cad52dd8-portugal-s-largest-bank-shuts-website-and-app-after-cyberatt.md"
   },
   {
@@ -27,7 +136,7 @@
     ],
     "importance": 3,
     "summary": "Upload your agent logs to accelerate open-source LLM research",
-    "points": 271,
+    "points": 558,
     "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
   },
   {
@@ -39,7 +148,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.6 and Sonnet 5.6",
-    "points": 870,
+    "points": 1072,
     "path": "news/2026/12/21/3375bd44f8c6-opus-5-6-and-sonnet-5-6.md"
   },
   {
@@ -53,7 +162,7 @@
     ],
     "importance": 2,
     "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-    "points": 175,
+    "points": 176,
     "path": "news/2026/12/21/b5dde61dec89-claude-opus-5-6-and-claude-sonnet-5-6-system-card-pdf.md"
   },
   {
@@ -68,7 +177,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaged latest Strata release?",
-    "points": 393,
+    "points": 401,
     "path": "news/2026/12/21/b9ccceb15a6d-claude-sabotaged-latest-strata-release.md"
   },
   {
@@ -91,7 +200,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Git 2.98",
-    "points": 73,
+    "points": 154,
     "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
   },
   {
@@ -132,8 +241,20 @@
     ],
     "importance": 2,
     "summary": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "points": 67,
+    "points": 80,
     "path": "news/2026/12/21/9dd23e6ed392-japan-favoured-by-ai-models-when-tested-on-open-ended-cultur.md"
+  },
+  {
+    "id": "1aeb6970c6af",
+    "title": "Cancel your Pro, Max, or Ultra subscription",
+    "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+    "source": "hackernews",
+    "publishedAt": "2026-12-21T16:28:38Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Cancel your Pro, Max, or Ultra subscription",
+    "points": 58,
+    "path": "news/2026/12/21/1aeb6970c6af-cancel-your-pro-max-or-ultra-subscription.md"
   },
   {
     "id": "f4ae65540302",
@@ -155,7 +276,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I hope Anthropic don’t bring an end to our luck",
-    "points": 856,
+    "points": 875,
     "path": "news/2026/12/21/5242d934cb07-i-hope-anthropic-don-t-bring-an-end-to-our-luck.md"
   },
   {
@@ -169,7 +290,7 @@
     ],
     "importance": 3,
     "summary": "Introducing OpenAI Voyager",
-    "points": 506,
+    "points": 578,
     "path": "news/2026/12/21/9935b53850ac-introducing-openai-voyager.md"
   },
   {
@@ -181,7 +302,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I am not afraid for the future of mathematics",
-    "points": 210,
+    "points": 226,
     "path": "news/2026/12/21/4fb4ca59bb2f-i-am-not-afraid-for-the-future-of-mathematics.md"
   },
   {
@@ -195,7 +316,7 @@
     ],
     "importance": 2,
     "summary": "Epic Games Prohibits AI Models to Train on Their Content",
-    "points": 62,
+    "points": 63,
     "path": "news/2026/12/21/5ffcbe0ba202-epic-games-prohibits-ai-models-to-train-on-their-content.md"
   },
   {
@@ -219,7 +340,7 @@
     "tags": [],
     "importance": 3,
     "summary": "GPT-Ada helps physicists make progress on decades-old problems",
-    "points": 315,
+    "points": 352,
     "path": "news/2026/12/21/446ffdd3202a-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md"
   },
   {
@@ -231,7 +352,8 @@
     "tags": [],
     "importance": 2,
     "summary": "The next generation of game development",
-    "path": "news/2026/12/21/7686e777aa82-the-next-generation-of-game-development.md"
+    "path": "news/2026/12/21/7686e777aa82-the-next-generation-of-game-development.md",
+    "points": 54
   },
   {
     "id": "064df1c6b74d",
@@ -244,7 +366,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic designed Rattle to prevent ML research",
-    "points": 300,
+    "points": 303,
     "path": "news/2026/12/21/064df1c6b74d-anthropic-designed-rattle-to-prevent-ml-research.md"
   },
   {
@@ -258,7 +380,7 @@
     ],
     "importance": 3,
     "summary": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "points": 312,
+    "points": 320,
     "path": "news/2026/12/21/e224aa2a938a-ey-study-finds-ai-value-is-lost-where-work-hasn-t-been-redes.md"
   },
   {
@@ -286,7 +408,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-    "points": 563,
+    "points": 564,
     "path": "news/2026/12/21/62e65a4b46fb-anthropic-to-block-claude-from-being-used-to-pretrain-new-ai.md"
   },
   {
@@ -298,7 +420,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's developer backlash has officially broken a GitHub record",
-    "points": 570,
+    "points": 576,
     "path": "news/2026/12/21/c4a09bbe00e8-anthropic-s-developer-backlash-has-officially-broken-a-githu.md"
   },
   {
@@ -312,7 +434,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "points": 596,
+    "points": 599,
     "path": "news/2026/12/21/79d306b5c915-anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b.md"
   },
   {
@@ -354,6 +476,30 @@
     "path": "news/2026/12/21/b9e747c7eb9f-martel-a-persistent-3d-world-generator.md"
   },
   {
+    "id": "8d12fe1fc953",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "openai",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "path": "news/2026/12/21/8d12fe1fc953-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3.md"
+  },
+  {
+    "id": "36abcb2e27cf",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "source": "anthropic",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Piloting a speed limit on AI self-improvement",
+    "path": "news/2026/12/21/36abcb2e27cf-piloting-a-speed-limit-on-ai-self-improvement.md"
+  },
+  {
     "id": "2b167a3b8cac",
     "title": "Goodbye, Anthropic",
     "url": "https://verne.sh/goodbye-anthropic/",
@@ -362,7 +508,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Goodbye, Anthropic",
-    "points": 1700,
+    "points": 1721,
     "path": "news/2026/12/20/2b167a3b8cac-goodbye-anthropic.md"
   },
   {
@@ -376,7 +522,7 @@
     ],
     "importance": 3,
     "summary": "Unexpected goal drift during use of an internal model",
-    "points": 561,
+    "points": 567,
     "path": "news/2026/12/20/aad0480f0330-unexpected-goal-drift-during-use-of-an-internal-model.md"
   },
   {
@@ -390,7 +536,7 @@
     ],
     "importance": 3,
     "summary": "I got a live feed of everyone's Gemini chat titles",
-    "points": 843,
+    "points": 847,
     "path": "news/2026/12/20/cfe41e9e26c3-i-got-a-live-feed-of-everyone-s-gemini-chat-titles.md"
   },
   {
@@ -440,7 +586,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Block Anthropic traffic from your websites",
-    "points": 1629,
+    "points": 1635,
     "path": "news/2026/12/20/964a64476890-block-anthropic-traffic-from-your-websites.md"
   },
   {
@@ -493,7 +639,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Claudnt: A chatbot that refuses every request",
-    "points": 394,
+    "points": 396,
     "path": "news/2026/12/20/5bf29e1e277f-claudnt-a-chatbot-that-refuses-every-request.md"
   },
   {
@@ -532,7 +678,7 @@
     ],
     "importance": 3,
     "summary": "Don't pay Claude API rates",
-    "points": 987,
+    "points": 989,
     "path": "news/2026/12/19/c26f7d3e6897-don-t-pay-claude-api-rates.md"
   },
   {
@@ -627,7 +773,7 @@
     ],
     "importance": 3,
     "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "points": 2147,
+    "points": 2150,
     "path": "news/2026/12/19/da8a37e0b497-mit-no-claude-license-mitnc-1-0.md"
   },
   {
@@ -653,7 +799,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "points": 2929,
+    "points": 2932,
     "path": "news/2026/12/19/5e63ddd64ea6-anthropic-is-becoming-one-of-the-greatest-threats-to-scienti.md"
   },
   {

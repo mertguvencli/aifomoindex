@@ -5,8 +5,8 @@ url: https://www.cgd.pt/
 source: hackernews
 published_at: 2026-12-21T20:57:27Z
 fetched_at: 2026-12-21T23:52:20.249Z
-importance: 2
-points: 156
+importance: 3
+points: 206
 tags: [product]
 ---
 
