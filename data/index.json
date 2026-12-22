@@ -1,5 +1,244 @@
 [
   {
+    "id": "58adffbf5c40",
+    "title": "AI is worse for the climate than previously known",
+    "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T21:02:33Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI is worse for the climate than previously known",
+    "points": 138,
+    "path": "news/2026/12/22/58adffbf5c40-ai-is-worse-for-the-climate-than-previously-known.md"
+  },
+  {
+    "id": "7de1d1a9e2b7",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T20:33:31Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 3,
+    "summary": "OpenRouter Introduces \"Verified ZDR\"",
+    "points": 211,
+    "path": "news/2026/12/22/7de1d1a9e2b7-openrouter-introduces-verified-zdr.md"
+  },
+  {
+    "id": "01ea37c24629",
+    "title": "Anthropic's Crypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T19:56:29Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic's Crypto-Notes",
+    "points": 96,
+    "path": "news/2026/12/22/01ea37c24629-anthropic-s-crypto-notes.md"
+  },
+  {
+    "id": "c05100c725de",
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T19:47:35Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Google got Gemini back to the frontier",
+    "points": 120,
+    "path": "news/2026/12/22/c05100c725de-google-got-gemini-back-to-the-frontier.md"
+  },
+  {
+    "id": "713e9f9bd8fe",
+    "title": "I do not consent to be governed by AI corporations",
+    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T19:28:08Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "I do not consent to be governed by AI corporations",
+    "points": 124,
+    "path": "news/2026/12/22/713e9f9bd8fe-i-do-not-consent-to-be-governed-by-ai-corporations.md"
+  },
+  {
+    "id": "485b3725f878",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "openai",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "path": "news/2026/12/22/485b3725f878-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt.md"
+  },
+  {
+    "id": "768d0d30d7be",
+    "title": "Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+    "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+    "source": "suno",
+    "publishedAt": "2026-12-22T18:45:00.000Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+    "path": "news/2026/12/22/768d0d30d7be-gabry-ponte-on-technology-the-power-of-the-remix-and-collabo.md"
+  },
+  {
+    "id": "db9841254615",
+    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T17:56:45Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+    "points": 230,
+    "path": "news/2026/12/22/db9841254615-rattle-anthropic-s-new-language-70-from-open-source-under-6-.md"
+  },
+  {
+    "id": "679a6df9f788",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T17:21:32Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Claude Opus 5.6 requires data retention by default",
+    "points": 591,
+    "path": "news/2026/12/22/679a6df9f788-claude-opus-5-6-requires-data-retention-by-default.md"
+  },
+  {
+    "id": "bc4652b0fcc5",
+    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T15:33:22Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "US hospitals are pushing AI. Nurses say it makes everything worse",
+    "points": 78,
+    "path": "news/2026/12/22/bc4652b0fcc5-us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-w.md"
+  },
+  {
+    "id": "8a361cbe4677",
+    "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+    "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T15:18:47Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+    "points": 53,
+    "path": "news/2026/12/22/8a361cbe4677-andrej-karpathy-has-deleted-his-post-announcing-he-joined-an.md"
+  },
+  {
+    "id": "86ba25666e67",
+    "title": "Please Stop Talking to Me with AI",
+    "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T14:13:17Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Please Stop Talking to Me with AI",
+    "points": 71,
+    "path": "news/2026/12/22/86ba25666e67-please-stop-talking-to-me-with-ai.md"
+  },
+  {
+    "id": "cb01b1106553",
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "url": "https://apollo.rokas.dev/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T14:07:34Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "points": 62,
+    "path": "news/2026/12/22/cb01b1106553-show-hn-endless-focus-music-mixed-with-voices-from-apollo-11.md"
+  },
+  {
+    "id": "405742c61e44",
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "tags": [
+      "tool",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Bringing real-time security oversight to AI agents",
+    "path": "news/2026/12/22/405742c61e44-bringing-real-time-security-oversight-to-ai-agents.md"
+  },
+  {
+    "id": "2a519ed88fc7",
+    "title": "Mistral Discovery: Open Science Research Team",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "source": "mistral",
+    "publishedAt": "2026-12-22T12:00:42.000Z",
+    "tags": [
+      "model",
+      "research"
+    ],
+    "importance": 3,
+    "summary": "Mistral Discovery: Open Science Research Team",
+    "points": 1135,
+    "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
+  },
+  {
+    "id": "bcb138e27759",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "openai",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "tags": [
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "An update on OpenAI’s approach to safety cases",
+    "path": "news/2026/12/22/bcb138e27759-an-update-on-openai-s-approach-to-safety-cases.md"
+  },
+  {
+    "id": "6d2ef053f8c9",
+    "title": "A Language Model Built by Hand",
+    "url": "https://www.vals.ai/research/hand-built-language-model",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T11:50:33Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "A Language Model Built by Hand",
+    "points": 93,
+    "path": "news/2026/12/22/6d2ef053f8c9-a-language-model-built-by-hand.md"
+  },
+  {
+    "id": "2da866786568",
+    "title": "Does software architecture still matter when AI writes all the code?",
+    "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T10:00:52Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Does software architecture still matter when AI writes all the code?",
+    "points": 58,
+    "path": "news/2026/12/22/2da866786568-does-software-architecture-still-matter-when-ai-writes-all-t.md"
+  },
+  {
     "id": "de3e0e2f43dd",
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
@@ -10,7 +249,7 @@
     ],
     "importance": 3,
     "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "points": 913,
+    "points": 1665,
     "path": "news/2026/12/22/de3e0e2f43dd-claude-won-t-finish-an-xss-audit-on-my-own-website-without-d.md"
   },
   {
@@ -26,7 +265,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "points": 99,
+    "points": 136,
     "path": "news/2026/12/22/f89f85bb9b2d-show-hn-pi-claude-code-and-opencode-plugin-that-switches-whe.md"
   },
   {
@@ -40,7 +279,7 @@
     ],
     "importance": 3,
     "summary": "Sitting Congress members have ties to Anthropic",
-    "points": 259,
+    "points": 274,
     "path": "news/2026/12/22/2438ab9f7e4d-sitting-congress-members-have-ties-to-anthropic.md"
   },
   {
@@ -55,7 +294,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "points": 822,
+    "points": 1175,
     "path": "news/2026/12/22/768fca9ff48d-deepseek-prices-may-be-causing-anthropic-to-influence-govern.md"
   },
   {
@@ -69,7 +308,7 @@
     ],
     "importance": 3,
     "summary": "Kimi K3.2 Flash",
-    "points": 712,
+    "points": 883,
     "path": "news/2026/12/22/a90d0a8a8fc9-kimi-k3-2-flash.md"
   },
   {
@@ -83,7 +322,7 @@
     ],
     "importance": 2,
     "summary": "With models later than Claude 5.5, structured outputs might never match schema",
-    "points": 54,
+    "points": 66,
     "path": "news/2026/12/22/ee274b1e9e00-with-models-later-than-claude-5-5-structured-outputs-might-n.md"
   },
   {
@@ -95,7 +334,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Cwaude's Constitution",
-    "points": 93,
+    "points": 98,
     "path": "news/2026/12/22/ab4633fc1c42-cwaude-s-constitution.md"
   },
   {
@@ -109,8 +348,32 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "points": 543,
+    "points": 698,
     "path": "news/2026/12/22/96f349ad0804-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-.md"
+  },
+  {
+    "id": "f0d10c283149",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "openai",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Opening an OpenAI Office in Canada",
+    "path": "news/2026/12/22/f0d10c283149-opening-an-openai-office-in-canada.md"
+  },
+  {
+    "id": "875ca5745d9b",
+    "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "source": "figure",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "tags": [
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+    "path": "news/2026/12/22/875ca5745d9b-introducing-the-loop-real-world-reinforcement-learning-at-fl.md"
   },
   {
     "id": "2d83cc92713d",
@@ -121,7 +384,7 @@
     "tags": [],
     "importance": 3,
     "summary": "\"I can't give you that tokenizer\"",
-    "points": 2345,
+    "points": 2810,
     "path": "news/2026/12/21/2d83cc92713d-i-can-t-give-you-that-tokenizer.md"
   },
   {
@@ -135,7 +398,7 @@
     ],
     "importance": 2,
     "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "points": 99,
+    "points": 106,
     "path": "news/2026/12/21/cb48398d1c16-iacr-board-statement-on-ai-and-the-future-of-open-cryptograp.md"
   },
   {
@@ -149,7 +412,7 @@
     ],
     "importance": 2,
     "summary": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-    "points": 66,
+    "points": 68,
     "path": "news/2026/12/21/070995fc09b2-cursor-antigravity-and-positron-vulnerable-to-zero-click-rce.md"
   },
   {
@@ -163,7 +426,7 @@
     ],
     "importance": 3,
     "summary": "Portugal's largest bank shuts website and app after cyberattack",
-    "points": 221,
+    "points": 228,
     "path": "news/2026/12/21/7e05cad52dd8-portugal-s-largest-bank-shuts-website-and-app-after-cyberatt.md"
   },
   {
@@ -175,7 +438,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-    "points": 51,
+    "points": 53,
     "path": "news/2026/12/21/db8fbd8e4296-anthropic-just-exposed-the-whole-ai-shitshow-video.md"
   },
   {
@@ -192,7 +455,7 @@
     ],
     "importance": 3,
     "summary": "Upload your agent logs to accelerate open-source LLM research",
-    "points": 824,
+    "points": 927,
     "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
   },
   {
@@ -204,7 +467,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.6 and Sonnet 5.6",
-    "points": 1214,
+    "points": 1282,
     "path": "news/2026/12/21/3375bd44f8c6-opus-5-6-and-sonnet-5-6.md"
   },
   {
@@ -218,7 +481,7 @@
     ],
     "importance": 2,
     "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-    "points": 176,
+    "points": 177,
     "path": "news/2026/12/21/b5dde61dec89-claude-opus-5-6-and-claude-sonnet-5-6-system-card-pdf.md"
   },
   {
@@ -233,7 +496,7 @@
     ],
     "importance": 3,
     "summary": "Claude sabotaged latest Strata release?",
-    "points": 405,
+    "points": 409,
     "path": "news/2026/12/21/b9ccceb15a6d-claude-sabotaged-latest-strata-release.md"
   },
   {
@@ -256,7 +519,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Git 2.98",
-    "points": 252,
+    "points": 264,
     "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
   },
   {
@@ -297,7 +560,7 @@
     ],
     "importance": 2,
     "summary": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "points": 89,
+    "points": 95,
     "path": "news/2026/12/21/9dd23e6ed392-japan-favoured-by-ai-models-when-tested-on-open-ended-cultur.md"
   },
   {
@@ -309,7 +572,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Cancel your Pro, Max, or Ultra subscription",
-    "points": 64,
+    "points": 65,
     "path": "news/2026/12/21/1aeb6970c6af-cancel-your-pro-max-or-ultra-subscription.md"
   },
   {
@@ -332,7 +595,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I hope Anthropic don’t bring an end to our luck",
-    "points": 900,
+    "points": 913,
     "path": "news/2026/12/21/5242d934cb07-i-hope-anthropic-don-t-bring-an-end-to-our-luck.md"
   },
   {
@@ -346,7 +609,7 @@
     ],
     "importance": 3,
     "summary": "Introducing OpenAI Voyager",
-    "points": 628,
+    "points": 638,
     "path": "news/2026/12/21/9935b53850ac-introducing-openai-voyager.md"
   },
   {
@@ -358,7 +621,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I am not afraid for the future of mathematics",
-    "points": 244,
+    "points": 264,
     "path": "news/2026/12/21/4fb4ca59bb2f-i-am-not-afraid-for-the-future-of-mathematics.md"
   },
   {
@@ -396,7 +659,7 @@
     "tags": [],
     "importance": 3,
     "summary": "GPT-Ada helps physicists make progress on decades-old problems",
-    "points": 358,
+    "points": 360,
     "path": "news/2026/12/21/446ffdd3202a-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md"
   },
   {
@@ -409,7 +672,7 @@
     "importance": 2,
     "summary": "The next generation of game development",
     "path": "news/2026/12/21/7686e777aa82-the-next-generation-of-game-development.md",
-    "points": 55
+    "points": 56
   },
   {
     "id": "064df1c6b74d",
@@ -422,7 +685,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic designed Rattle to prevent ML research",
-    "points": 306,
+    "points": 312,
     "path": "news/2026/12/21/064df1c6b74d-anthropic-designed-rattle-to-prevent-ml-research.md"
   },
   {
@@ -436,7 +699,7 @@
     ],
     "importance": 3,
     "summary": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "points": 332,
+    "points": 342,
     "path": "news/2026/12/21/e224aa2a938a-ey-study-finds-ai-value-is-lost-where-work-hasn-t-been-redes.md"
   },
   {
@@ -450,7 +713,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "points": 190,
+    "points": 191,
     "path": "news/2026/12/21/9fda451b4eee-openai-halts-ai-experiment-after-agents-begin-pursuing-own-g.md"
   },
   {
@@ -464,7 +727,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-    "points": 566,
+    "points": 568,
     "path": "news/2026/12/21/62e65a4b46fb-anthropic-to-block-claude-from-being-used-to-pretrain-new-ai.md"
   },
   {
@@ -476,7 +739,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's developer backlash has officially broken a GitHub record",
-    "points": 580,
+    "points": 585,
     "path": "news/2026/12/21/c4a09bbe00e8-anthropic-s-developer-backlash-has-officially-broken-a-githu.md"
   },
   {
@@ -490,7 +753,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "points": 600,
+    "points": 605,
     "path": "news/2026/12/21/79d306b5c915-anthropic-s-endgame-ai-guardrails-enforced-by-law-verified-b.md"
   },
   {
@@ -564,7 +827,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Goodbye, Anthropic",
-    "points": 1754,
+    "points": 1780,
     "path": "news/2026/12/20/2b167a3b8cac-goodbye-anthropic.md"
   },
   {
@@ -578,7 +841,7 @@
     ],
     "importance": 3,
     "summary": "Unexpected goal drift during use of an internal model",
-    "points": 577,
+    "points": 583,
     "path": "news/2026/12/20/aad0480f0330-unexpected-goal-drift-during-use-of-an-internal-model.md"
   },
   {
@@ -592,7 +855,7 @@
     ],
     "importance": 3,
     "summary": "I got a live feed of everyone's Gemini chat titles",
-    "points": 847,
+    "points": 850,
     "path": "news/2026/12/20/cfe41e9e26c3-i-got-a-live-feed-of-everyone-s-gemini-chat-titles.md"
   },
   {
@@ -630,7 +893,7 @@
     ],
     "importance": 2,
     "summary": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-    "points": 89,
+    "points": 90,
     "path": "news/2026/12/20/fef3d49f3570-rozz-games-quits-the-game-industry-after-someone-used-chatgp.md"
   },
   {
@@ -642,7 +905,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Block Anthropic traffic from your websites",
-    "points": 1648,
+    "points": 1655,
     "path": "news/2026/12/20/964a64476890-block-anthropic-traffic-from-your-websites.md"
   },
   {
@@ -695,7 +958,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Claudnt: A chatbot that refuses every request",
-    "points": 396,
+    "points": 397,
     "path": "news/2026/12/20/5bf29e1e277f-claudnt-a-chatbot-that-refuses-every-request.md"
   },
   {
@@ -734,7 +997,7 @@
     ],
     "importance": 3,
     "summary": "Don't pay Claude API rates",
-    "points": 990,
+    "points": 991,
     "path": "news/2026/12/19/c26f7d3e6897-don-t-pay-claude-api-rates.md"
   },
   {
