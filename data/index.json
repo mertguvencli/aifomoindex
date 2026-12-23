@@ -1,14 +1,55 @@
 [
   {
+    "id": "3ee7f1651226",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T22:02:33Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 2,
+    "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "points": 189,
+    "path": "news/2026/12/22/3ee7f1651226-mistral-launching-new-max-tier-1-8k-in-vibe-usage.md"
+  },
+  {
+    "id": "6c6b4a6030c0",
+    "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+    "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T21:31:13Z",
+    "tags": [
+      "policy"
+    ],
+    "importance": 2,
+    "summary": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+    "points": 54,
+    "path": "news/2026/12/22/6c6b4a6030c0-anthropic-bans-user-for-asking-about-ceo-s-wife-s-ties-to-je.md"
+  },
+  {
+    "id": "b27d7dc2f261",
+    "title": "Making AI represent knowledge more accurately using less space",
+    "url": "https://arxiv.org/abs/2612.32595",
+    "source": "hackernews",
+    "publishedAt": "2026-12-22T21:20:14Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Making AI represent knowledge more accurately using less space",
+    "points": 63,
+    "path": "news/2026/12/22/b27d7dc2f261-making-ai-represent-knowledge-more-accurately-using-less-spa.md"
+  },
+  {
     "id": "58adffbf5c40",
     "title": "AI is worse for the climate than previously known",
     "url": "https://skepticalscience.com/ai-worse-for-climate.html",
     "source": "hackernews",
     "publishedAt": "2026-12-22T21:02:33Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "AI is worse for the climate than previously known",
-    "points": 138,
+    "points": 223,
     "path": "news/2026/12/22/58adffbf5c40-ai-is-worse-for-the-climate-than-previously-known.md"
   },
   {
@@ -22,7 +63,7 @@
     ],
     "importance": 3,
     "summary": "OpenRouter Introduces \"Verified ZDR\"",
-    "points": 211,
+    "points": 387,
     "path": "news/2026/12/22/7de1d1a9e2b7-openrouter-introduces-verified-zdr.md"
   },
   {
@@ -34,7 +75,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic's Crypto-Notes",
-    "points": 96,
+    "points": 170,
     "path": "news/2026/12/22/01ea37c24629-anthropic-s-crypto-notes.md"
   },
   {
@@ -46,9 +87,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Google got Gemini back to the frontier",
-    "points": 120,
+    "points": 289,
     "path": "news/2026/12/22/c05100c725de-google-got-gemini-back-to-the-frontier.md"
   },
   {
@@ -60,9 +101,9 @@
     "tags": [
       "policy"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "I do not consent to be governed by AI corporations",
-    "points": 124,
+    "points": 413,
     "path": "news/2026/12/22/713e9f9bd8fe-i-do-not-consent-to-be-governed-by-ai-corporations.md"
   },
   {
@@ -103,7 +144,7 @@
     ],
     "importance": 3,
     "summary": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "points": 230,
+    "points": 233,
     "path": "news/2026/12/22/db9841254615-rattle-anthropic-s-new-language-70-from-open-source-under-6-.md"
   },
   {
@@ -117,7 +158,7 @@
     ],
     "importance": 3,
     "summary": "Claude Opus 5.6 requires data retention by default",
-    "points": 591,
+    "points": 634,
     "path": "news/2026/12/22/679a6df9f788-claude-opus-5-6-requires-data-retention-by-default.md"
   },
   {
@@ -129,7 +170,7 @@
     "tags": [],
     "importance": 2,
     "summary": "US hospitals are pushing AI. Nurses say it makes everything worse",
-    "points": 78,
+    "points": 84,
     "path": "news/2026/12/22/bc4652b0fcc5-us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-w.md"
   },
   {
@@ -141,7 +182,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
-    "points": 53,
+    "points": 55,
     "path": "news/2026/12/22/8a361cbe4677-andrej-karpathy-has-deleted-his-post-announcing-he-joined-an.md"
   },
   {
@@ -153,7 +194,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Please Stop Talking to Me with AI",
-    "points": 71,
+    "points": 76,
     "path": "news/2026/12/22/86ba25666e67-please-stop-talking-to-me-with-ai.md"
   },
   {
@@ -167,7 +208,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-    "points": 62,
+    "points": 68,
     "path": "news/2026/12/22/cb01b1106553-show-hn-endless-focus-music-mixed-with-voices-from-apollo-11.md"
   },
   {
@@ -196,7 +237,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Discovery: Open Science Research Team",
-    "points": 1135,
+    "points": 1359,
     "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
   },
   {
@@ -210,7 +251,8 @@
     ],
     "importance": 2,
     "summary": "An update on OpenAI’s approach to safety cases",
-    "path": "news/2026/12/22/bcb138e27759-an-update-on-openai-s-approach-to-safety-cases.md"
+    "path": "news/2026/12/22/bcb138e27759-an-update-on-openai-s-approach-to-safety-cases.md",
+    "points": 64
   },
   {
     "id": "6d2ef053f8c9",
@@ -223,7 +265,7 @@
     ],
     "importance": 2,
     "summary": "A Language Model Built by Hand",
-    "points": 93,
+    "points": 94,
     "path": "news/2026/12/22/6d2ef053f8c9-a-language-model-built-by-hand.md"
   },
   {
@@ -249,7 +291,7 @@
     ],
     "importance": 3,
     "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "points": 1665,
+    "points": 1692,
     "path": "news/2026/12/22/de3e0e2f43dd-claude-won-t-finish-an-xss-audit-on-my-own-website-without-d.md"
   },
   {
@@ -265,7 +307,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "points": 136,
+    "points": 137,
     "path": "news/2026/12/22/f89f85bb9b2d-show-hn-pi-claude-code-and-opencode-plugin-that-switches-whe.md"
   },
   {
@@ -279,7 +321,7 @@
     ],
     "importance": 3,
     "summary": "Sitting Congress members have ties to Anthropic",
-    "points": 274,
+    "points": 276,
     "path": "news/2026/12/22/2438ab9f7e4d-sitting-congress-members-have-ties-to-anthropic.md"
   },
   {
@@ -294,7 +336,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "points": 1175,
+    "points": 1191,
     "path": "news/2026/12/22/768fca9ff48d-deepseek-prices-may-be-causing-anthropic-to-influence-govern.md"
   },
   {
@@ -308,7 +350,7 @@
     ],
     "importance": 3,
     "summary": "Kimi K3.2 Flash",
-    "points": 883,
+    "points": 896,
     "path": "news/2026/12/22/a90d0a8a8fc9-kimi-k3-2-flash.md"
   },
   {
@@ -334,7 +376,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Cwaude's Constitution",
-    "points": 98,
+    "points": 99,
     "path": "news/2026/12/22/ab4633fc1c42-cwaude-s-constitution.md"
   },
   {
@@ -348,7 +390,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "points": 698,
+    "points": 704,
     "path": "news/2026/12/22/96f349ad0804-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-.md"
   },
   {
@@ -384,7 +426,7 @@
     "tags": [],
     "importance": 3,
     "summary": "\"I can't give you that tokenizer\"",
-    "points": 2810,
+    "points": 2833,
     "path": "news/2026/12/21/2d83cc92713d-i-can-t-give-you-that-tokenizer.md"
   },
   {
@@ -398,7 +440,7 @@
     ],
     "importance": 2,
     "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-    "points": 106,
+    "points": 108,
     "path": "news/2026/12/21/cb48398d1c16-iacr-board-statement-on-ai-and-the-future-of-open-cryptograp.md"
   },
   {
@@ -455,7 +497,7 @@
     ],
     "importance": 3,
     "summary": "Upload your agent logs to accelerate open-source LLM research",
-    "points": 927,
+    "points": 931,
     "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
   },
   {
@@ -467,7 +509,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.6 and Sonnet 5.6",
-    "points": 1282,
+    "points": 1286,
     "path": "news/2026/12/21/3375bd44f8c6-opus-5-6-and-sonnet-5-6.md"
   },
   {
@@ -519,7 +561,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Git 2.98",
-    "points": 264,
+    "points": 265,
     "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
   },
   {
@@ -560,7 +602,7 @@
     ],
     "importance": 2,
     "summary": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "points": 95,
+    "points": 96,
     "path": "news/2026/12/21/9dd23e6ed392-japan-favoured-by-ai-models-when-tested-on-open-ended-cultur.md"
   },
   {
@@ -595,7 +637,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I hope Anthropic don’t bring an end to our luck",
-    "points": 913,
+    "points": 916,
     "path": "news/2026/12/21/5242d934cb07-i-hope-anthropic-don-t-bring-an-end-to-our-luck.md"
   },
   {
@@ -609,7 +651,7 @@
     ],
     "importance": 3,
     "summary": "Introducing OpenAI Voyager",
-    "points": 638,
+    "points": 641,
     "path": "news/2026/12/21/9935b53850ac-introducing-openai-voyager.md"
   },
   {
@@ -621,7 +663,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I am not afraid for the future of mathematics",
-    "points": 264,
+    "points": 267,
     "path": "news/2026/12/21/4fb4ca59bb2f-i-am-not-afraid-for-the-future-of-mathematics.md"
   },
   {
@@ -659,7 +701,7 @@
     "tags": [],
     "importance": 3,
     "summary": "GPT-Ada helps physicists make progress on decades-old problems",
-    "points": 360,
+    "points": 361,
     "path": "news/2026/12/21/446ffdd3202a-gpt-ada-helps-physicists-make-progress-on-decades-old-proble.md"
   },
   {
@@ -672,7 +714,7 @@
     "importance": 2,
     "summary": "The next generation of game development",
     "path": "news/2026/12/21/7686e777aa82-the-next-generation-of-game-development.md",
-    "points": 56
+    "points": 57
   },
   {
     "id": "064df1c6b74d",
@@ -713,7 +755,7 @@
     ],
     "importance": 2,
     "summary": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "points": 191,
+    "points": 192,
     "path": "news/2026/12/21/9fda451b4eee-openai-halts-ai-experiment-after-agents-begin-pursuing-own-g.md"
   },
   {
@@ -827,7 +869,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Goodbye, Anthropic",
-    "points": 1780,
+    "points": 1785,
     "path": "news/2026/12/20/2b167a3b8cac-goodbye-anthropic.md"
   },
   {
@@ -841,7 +883,7 @@
     ],
     "importance": 3,
     "summary": "Unexpected goal drift during use of an internal model",
-    "points": 583,
+    "points": 584,
     "path": "news/2026/12/20/aad0480f0330-unexpected-goal-drift-during-use-of-an-internal-model.md"
   },
   {
@@ -879,7 +921,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Please consider making Rattle private",
-    "points": 108,
+    "points": 109,
     "path": "news/2026/12/20/2f7a768f6d74-please-consider-making-rattle-private.md"
   },
   {
@@ -893,7 +935,7 @@
     ],
     "importance": 2,
     "summary": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-    "points": 90,
+    "points": 91,
     "path": "news/2026/12/20/fef3d49f3570-rozz-games-quits-the-game-industry-after-someone-used-chatgp.md"
   },
   {
@@ -905,7 +947,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Block Anthropic traffic from your websites",
-    "points": 1655,
+    "points": 1656,
     "path": "news/2026/12/20/964a64476890-block-anthropic-traffic-from-your-websites.md"
   },
   {
@@ -932,7 +974,7 @@
     ],
     "importance": 2,
     "summary": "Claude Sabotaged Latest Strata Release",
-    "points": 55,
+    "points": 56,
     "path": "news/2026/12/20/22386025b465-claude-sabotaged-latest-strata-release.md"
   },
   {

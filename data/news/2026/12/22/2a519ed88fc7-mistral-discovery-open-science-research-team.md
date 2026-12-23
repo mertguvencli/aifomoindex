@@ -6,7 +6,7 @@ source: mistral
 published_at: 2026-12-22T12:00:42.000Z
 fetched_at: 2026-12-22T22:34:19.681Z
 importance: 3
-points: 1135
+points: 1359
 tags: [model, research]
 ---
 

@@ -5,8 +5,8 @@ url: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations
 source: hackernews
 published_at: 2026-12-22T19:28:08Z
 fetched_at: 2026-12-22T22:34:19.681Z
-importance: 2
-points: 124
+importance: 3
+points: 413
 tags: [policy]
 ---
 
