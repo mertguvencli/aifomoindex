@@ -1,5 +1,45 @@
 [
   {
+    "id": "e60c249c3f8a",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T06:40:37Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "points": 156,
+    "path": "news/2026/12/23/e60c249c3f8a-independent-assessment-of-anthropic-s-agent-control-and-moni.md"
+  },
+  {
+    "id": "c2adbc2301fa",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T06:27:34Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Moonshot Kimi 3.2 Flash",
+    "points": 234,
+    "path": "news/2026/12/23/c2adbc2301fa-moonshot-kimi-3-2-flash.md"
+  },
+  {
+    "id": "232e7cf5b1ff",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T02:59:09Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "The bitter lesson is still upon us",
+    "points": 225,
+    "path": "news/2026/12/23/232e7cf5b1ff-the-bitter-lesson-is-still-upon-us.md"
+  },
+  {
     "id": "3ee7f1651226",
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/",
@@ -9,9 +49,9 @@
       "model",
       "product"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "points": 189,
+    "points": 365,
     "path": "news/2026/12/22/3ee7f1651226-mistral-launching-new-max-tier-1-8k-in-vibe-usage.md"
   },
   {
@@ -25,7 +65,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
-    "points": 54,
+    "points": 56,
     "path": "news/2026/12/22/6c6b4a6030c0-anthropic-bans-user-for-asking-about-ceo-s-wife-s-ties-to-je.md"
   },
   {
@@ -37,7 +77,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Making AI represent knowledge more accurately using less space",
-    "points": 63,
+    "points": 65,
     "path": "news/2026/12/22/b27d7dc2f261-making-ai-represent-knowledge-more-accurately-using-less-spa.md"
   },
   {
@@ -49,7 +89,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI is worse for the climate than previously known",
-    "points": 223,
+    "points": 236,
     "path": "news/2026/12/22/58adffbf5c40-ai-is-worse-for-the-climate-than-previously-known.md"
   },
   {
@@ -63,7 +103,7 @@
     ],
     "importance": 3,
     "summary": "OpenRouter Introduces \"Verified ZDR\"",
-    "points": 387,
+    "points": 496,
     "path": "news/2026/12/22/7de1d1a9e2b7-openrouter-introduces-verified-zdr.md"
   },
   {
@@ -73,9 +113,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-22T19:56:29Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic's Crypto-Notes",
-    "points": 170,
+    "points": 207,
     "path": "news/2026/12/22/01ea37c24629-anthropic-s-crypto-notes.md"
   },
   {
@@ -89,7 +129,7 @@
     ],
     "importance": 3,
     "summary": "Google got Gemini back to the frontier",
-    "points": 289,
+    "points": 453,
     "path": "news/2026/12/22/c05100c725de-google-got-gemini-back-to-the-frontier.md"
   },
   {
@@ -103,7 +143,7 @@
     ],
     "importance": 3,
     "summary": "I do not consent to be governed by AI corporations",
-    "points": 413,
+    "points": 456,
     "path": "news/2026/12/22/713e9f9bd8fe-i-do-not-consent-to-be-governed-by-ai-corporations.md"
   },
   {
@@ -144,7 +184,7 @@
     ],
     "importance": 3,
     "summary": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "points": 233,
+    "points": 235,
     "path": "news/2026/12/22/db9841254615-rattle-anthropic-s-new-language-70-from-open-source-under-6-.md"
   },
   {
@@ -158,7 +198,7 @@
     ],
     "importance": 3,
     "summary": "Claude Opus 5.6 requires data retention by default",
-    "points": 634,
+    "points": 652,
     "path": "news/2026/12/22/679a6df9f788-claude-opus-5-6-requires-data-retention-by-default.md"
   },
   {
@@ -170,7 +210,7 @@
     "tags": [],
     "importance": 2,
     "summary": "US hospitals are pushing AI. Nurses say it makes everything worse",
-    "points": 84,
+    "points": 87,
     "path": "news/2026/12/22/bc4652b0fcc5-us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-w.md"
   },
   {
@@ -194,7 +234,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Please Stop Talking to Me with AI",
-    "points": 76,
+    "points": 78,
     "path": "news/2026/12/22/86ba25666e67-please-stop-talking-to-me-with-ai.md"
   },
   {
@@ -208,7 +248,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-    "points": 68,
+    "points": 73,
     "path": "news/2026/12/22/cb01b1106553-show-hn-endless-focus-music-mixed-with-voices-from-apollo-11.md"
   },
   {
@@ -237,7 +277,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Discovery: Open Science Research Team",
-    "points": 1359,
+    "points": 1520,
     "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
   },
   {
@@ -252,7 +292,7 @@
     "importance": 2,
     "summary": "An update on OpenAI’s approach to safety cases",
     "path": "news/2026/12/22/bcb138e27759-an-update-on-openai-s-approach-to-safety-cases.md",
-    "points": 64
+    "points": 74
   },
   {
     "id": "6d2ef053f8c9",
@@ -265,7 +305,7 @@
     ],
     "importance": 2,
     "summary": "A Language Model Built by Hand",
-    "points": 94,
+    "points": 95,
     "path": "news/2026/12/22/6d2ef053f8c9-a-language-model-built-by-hand.md"
   },
   {
@@ -291,7 +331,7 @@
     ],
     "importance": 3,
     "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "points": 1692,
+    "points": 1714,
     "path": "news/2026/12/22/de3e0e2f43dd-claude-won-t-finish-an-xss-audit-on-my-own-website-without-d.md"
   },
   {
@@ -307,7 +347,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "points": 137,
+    "points": 138,
     "path": "news/2026/12/22/f89f85bb9b2d-show-hn-pi-claude-code-and-opencode-plugin-that-switches-whe.md"
   },
   {
@@ -336,7 +376,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "points": 1191,
+    "points": 1205,
     "path": "news/2026/12/22/768fca9ff48d-deepseek-prices-may-be-causing-anthropic-to-influence-govern.md"
   },
   {
@@ -350,7 +390,7 @@
     ],
     "importance": 3,
     "summary": "Kimi K3.2 Flash",
-    "points": 896,
+    "points": 916,
     "path": "news/2026/12/22/a90d0a8a8fc9-kimi-k3-2-flash.md"
   },
   {
@@ -376,7 +416,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Cwaude's Constitution",
-    "points": 99,
+    "points": 101,
     "path": "news/2026/12/22/ab4633fc1c42-cwaude-s-constitution.md"
   },
   {
@@ -390,7 +430,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "points": 704,
+    "points": 707,
     "path": "news/2026/12/22/96f349ad0804-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-.md"
   },
   {
@@ -426,7 +466,7 @@
     "tags": [],
     "importance": 3,
     "summary": "\"I can't give you that tokenizer\"",
-    "points": 2833,
+    "points": 2860,
     "path": "news/2026/12/21/2d83cc92713d-i-can-t-give-you-that-tokenizer.md"
   },
   {
@@ -497,7 +537,7 @@
     ],
     "importance": 3,
     "summary": "Upload your agent logs to accelerate open-source LLM research",
-    "points": 931,
+    "points": 935,
     "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
   },
   {
@@ -509,7 +549,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.6 and Sonnet 5.6",
-    "points": 1286,
+    "points": 1288,
     "path": "news/2026/12/21/3375bd44f8c6-opus-5-6-and-sonnet-5-6.md"
   },
   {
@@ -561,7 +601,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Git 2.98",
-    "points": 265,
+    "points": 268,
     "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
   },
   {
@@ -651,7 +691,7 @@
     ],
     "importance": 3,
     "summary": "Introducing OpenAI Voyager",
-    "points": 641,
+    "points": 644,
     "path": "news/2026/12/21/9935b53850ac-introducing-openai-voyager.md"
   },
   {
@@ -663,7 +703,7 @@
     "tags": [],
     "importance": 3,
     "summary": "I am not afraid for the future of mathematics",
-    "points": 267,
+    "points": 269,
     "path": "news/2026/12/21/4fb4ca59bb2f-i-am-not-afraid-for-the-future-of-mathematics.md"
   },
   {
@@ -741,7 +781,7 @@
     ],
     "importance": 3,
     "summary": "EY study finds AI value is lost where work hasn’t been redesigned",
-    "points": 342,
+    "points": 343,
     "path": "news/2026/12/21/e224aa2a938a-ey-study-finds-ai-value-is-lost-where-work-hasn-t-been-redes.md"
   },
   {
@@ -869,7 +909,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Goodbye, Anthropic",
-    "points": 1785,
+    "points": 1787,
     "path": "news/2026/12/20/2b167a3b8cac-goodbye-anthropic.md"
   },
   {
@@ -897,7 +937,7 @@
     ],
     "importance": 3,
     "summary": "I got a live feed of everyone's Gemini chat titles",
-    "points": 850,
+    "points": 851,
     "path": "news/2026/12/20/cfe41e9e26c3-i-got-a-live-feed-of-everyone-s-gemini-chat-titles.md"
   },
   {

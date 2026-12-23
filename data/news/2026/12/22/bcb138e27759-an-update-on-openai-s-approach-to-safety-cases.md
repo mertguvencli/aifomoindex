@@ -6,7 +6,7 @@ source: openai
 published_at: 2026-12-22T12:00:00.000Z
 fetched_at: 2026-12-22T22:34:19.681Z
 importance: 2
-points: 64
+points: 74
 tags: [safety]
 ---
 
