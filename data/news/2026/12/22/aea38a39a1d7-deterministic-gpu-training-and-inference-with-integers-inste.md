@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-22T15:01:42Z
 fetched_at: 2026-12-24T12:53:29.570Z
 importance: 2
-points: 54
+points: 63
 tags: [research, infra]
 ---
 

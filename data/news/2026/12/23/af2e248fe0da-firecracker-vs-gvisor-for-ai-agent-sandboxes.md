@@ -5,8 +5,8 @@ url: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
 source: hackernews
 published_at: 2026-12-23T19:56:25Z
 fetched_at: 2026-12-23T22:21:17.147Z
-importance: 2
-points: 188
+importance: 3
+points: 208
 tags: [tool]
 ---
 

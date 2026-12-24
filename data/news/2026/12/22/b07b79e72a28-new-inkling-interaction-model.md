@@ -5,8 +5,8 @@ url: https://thinkingmachines.ai/news/inkling-interaction/
 source: hackernews
 published_at: 2026-12-22T19:03:56Z
 fetched_at: 2026-12-24T12:53:29.570Z
-importance: 2
-points: 114
+importance: 3
+points: 212
 tags: [model]
 ---
 

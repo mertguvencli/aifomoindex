@@ -5,8 +5,8 @@ url: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-fronti
 source: hackernews
 published_at: 2026-12-24T11:33:09Z
 fetched_at: 2026-12-24T12:53:29.570Z
-importance: 2
-points: 188
+importance: 3
+points: 1008
 tags: [model, infra]
 ---
 
