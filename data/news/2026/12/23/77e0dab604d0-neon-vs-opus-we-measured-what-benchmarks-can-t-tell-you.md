@@ -5,8 +5,8 @@ url: https://devin.ai/blog/neon-vs-opus
 source: hackernews
 published_at: 2026-12-23T23:51:07Z
 fetched_at: 2026-12-24T03:53:25.591Z
-importance: 2
-points: 151
+importance: 3
+points: 399
 tags: [model]
 ---
 

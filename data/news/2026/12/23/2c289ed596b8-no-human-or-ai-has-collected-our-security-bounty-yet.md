@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-23T18:20:05Z
 fetched_at: 2026-12-23T22:21:17.147Z
 importance: 2
-points: 62
+points: 64
 tags: [safety]
 ---
 
