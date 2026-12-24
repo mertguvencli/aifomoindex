@@ -1,5 +1,45 @@
 [
   {
+    "id": "77e0dab604d0",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T23:51:07Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "points": 151,
+    "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
+  },
+  {
+    "id": "04d04c138f43",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T20:58:30Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "Anthropic's \"shadow company\" of AI agents",
+    "points": 92,
+    "path": "news/2026/12/23/04d04c138f43-anthropic-s-shadow-company-of-ai-agents.md"
+  },
+  {
+    "id": "e1377fbd6d02",
+    "title": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T20:41:53Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Perplexity for Engineering",
+    "points": 59,
+    "path": "news/2026/12/23/e1377fbd6d02-perplexity-for-engineering.md"
+  },
+  {
     "id": "af2e248fe0da",
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
@@ -10,7 +50,7 @@
     ],
     "importance": 2,
     "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "points": 71,
+    "points": 130,
     "path": "news/2026/12/23/af2e248fe0da-firecracker-vs-gvisor-for-ai-agent-sandboxes.md"
   },
   {
@@ -24,7 +64,7 @@
     ],
     "importance": 2,
     "summary": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-    "points": 57,
+    "points": 59,
     "path": "news/2026/12/23/9c2a573a3169-is-the-booming-of-2nd-hand-gpu-market-a-sign-that-ai-demand-.md"
   },
   {
@@ -36,7 +76,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "points": 127,
+    "points": 131,
     "path": "news/2026/12/23/77c665a5d205-auditors-got-a-peek-inside-anthropic-they-came-away-spooked.md"
   },
   {
@@ -65,8 +105,23 @@
     ],
     "importance": 3,
     "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "points": 269,
+    "points": 371,
     "path": "news/2026/12/23/f7e4701b6287-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md"
+  },
+  {
+    "id": "76db316bfc8e",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T14:42:01Z",
+    "tags": [
+      "model",
+      "product"
+    ],
+    "importance": 3,
+    "summary": "GLM-5.4 Weights Released",
+    "points": 336,
+    "path": "news/2026/12/23/76db316bfc8e-glm-5-4-weights-released.md"
   },
   {
     "id": "a56637d79907",
@@ -80,7 +135,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "points": 285,
+    "points": 313,
     "path": "news/2026/12/23/a56637d79907-show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-m.md"
   },
   {
@@ -92,7 +147,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The great AI freakout is coming",
-    "points": 157,
+    "points": 190,
     "path": "news/2026/12/23/0b4c5d4d7b7e-the-great-ai-freakout-is-coming.md"
   },
   {
@@ -106,7 +161,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "points": 564,
+    "points": 570,
     "path": "news/2026/12/23/8a1c10d73063-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-.md"
   },
   {
@@ -118,8 +173,22 @@
     "tags": [],
     "importance": 2,
     "summary": "Making sense of Anthropic's crypto dump",
-    "points": 107,
+    "points": 113,
     "path": "news/2026/12/23/a3ea4b4f5ecc-making-sense-of-anthropic-s-crypto-dump.md"
+  },
+  {
+    "id": "b0fb7e6e1d5e",
+    "title": "Show HN: Cubicles",
+    "url": "https://karimmaassen.com/cubicles/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T11:58:33Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Cubicles",
+    "points": 51,
+    "path": "news/2026/12/23/b0fb7e6e1d5e-show-hn-cubicles.md"
   },
   {
     "id": "e60c249c3f8a",
@@ -130,9 +199,9 @@
     "tags": [
       "tool"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "points": 199,
+    "points": 209,
     "path": "news/2026/12/23/e60c249c3f8a-independent-assessment-of-anthropic-s-agent-control-and-moni.md"
   },
   {
@@ -146,7 +215,7 @@
     ],
     "importance": 3,
     "summary": "Moonshot Kimi 3.2 Flash",
-    "points": 453,
+    "points": 491,
     "path": "news/2026/12/23/c2adbc2301fa-moonshot-kimi-3-2-flash.md"
   },
   {
@@ -158,7 +227,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson is still upon us",
-    "points": 294,
+    "points": 298,
     "path": "news/2026/12/23/232e7cf5b1ff-the-bitter-lesson-is-still-upon-us.md"
   },
   {
@@ -173,6 +242,18 @@
     "path": "news/2026/12/23/7c825765ca73-animating-worlds.md"
   },
   {
+    "id": "4fab33da7871",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "openai",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "A Sonnet for Another Machine",
+    "points": 120,
+    "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
+  },
+  {
     "id": "3ee7f1651226",
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/",
@@ -184,7 +265,7 @@
     ],
     "importance": 3,
     "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "points": 397,
+    "points": 403,
     "path": "news/2026/12/22/3ee7f1651226-mistral-launching-new-max-tier-1-8k-in-vibe-usage.md"
   },
   {
@@ -222,7 +303,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI is worse for the climate than previously known",
-    "points": 245,
+    "points": 246,
     "path": "news/2026/12/22/58adffbf5c40-ai-is-worse-for-the-climate-than-previously-known.md"
   },
   {
@@ -236,7 +317,7 @@
     ],
     "importance": 3,
     "summary": "OpenRouter Introduces \"Verified ZDR\"",
-    "points": 519,
+    "points": 521,
     "path": "news/2026/12/22/7de1d1a9e2b7-openrouter-introduces-verified-zdr.md"
   },
   {
@@ -248,7 +329,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic's Crypto-Notes",
-    "points": 219,
+    "points": 225,
     "path": "news/2026/12/22/01ea37c24629-anthropic-s-crypto-notes.md"
   },
   {
@@ -262,7 +343,7 @@
     ],
     "importance": 3,
     "summary": "Google got Gemini back to the frontier",
-    "points": 477,
+    "points": 480,
     "path": "news/2026/12/22/c05100c725de-google-got-gemini-back-to-the-frontier.md"
   },
   {
@@ -276,7 +357,7 @@
     ],
     "importance": 3,
     "summary": "I do not consent to be governed by AI corporations",
-    "points": 488,
+    "points": 498,
     "path": "news/2026/12/22/713e9f9bd8fe-i-do-not-consent-to-be-governed-by-ai-corporations.md"
   },
   {
@@ -317,7 +398,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-    "points": 51,
+    "points": 78,
     "path": "news/2026/12/22/286e1727fa24-show-hn-dardo-a-super-fast-open-source-rust-reimplementation.md"
   },
   {
@@ -345,7 +426,7 @@
     ],
     "importance": 3,
     "summary": "Claude Opus 5.6 requires data retention by default",
-    "points": 661,
+    "points": 663,
     "path": "news/2026/12/22/679a6df9f788-claude-opus-5-6-requires-data-retention-by-default.md"
   },
   {
@@ -424,7 +505,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Discovery: Open Science Research Team",
-    "points": 1560,
+    "points": 1566,
     "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
   },
   {
@@ -478,7 +559,7 @@
     ],
     "importance": 3,
     "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "points": 1738,
+    "points": 1744,
     "path": "news/2026/12/22/de3e0e2f43dd-claude-won-t-finish-an-xss-audit-on-my-own-website-without-d.md"
   },
   {
@@ -523,7 +604,7 @@
     ],
     "importance": 3,
     "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "points": 1222,
+    "points": 1225,
     "path": "news/2026/12/22/768fca9ff48d-deepseek-prices-may-be-causing-anthropic-to-influence-govern.md"
   },
   {
@@ -537,7 +618,7 @@
     ],
     "importance": 3,
     "summary": "Kimi K3.2 Flash",
-    "points": 926,
+    "points": 929,
     "path": "news/2026/12/22/a90d0a8a8fc9-kimi-k3-2-flash.md"
   },
   {
@@ -573,9 +654,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-22T00:22:44Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "We are entering the software singularity",
-    "points": 98,
+    "points": 480,
     "path": "news/2026/12/22/d1ae67130d7c-we-are-entering-the-software-singularity.md"
   },
   {
@@ -589,7 +670,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "points": 714,
+    "points": 716,
     "path": "news/2026/12/22/96f349ad0804-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-.md"
   },
   {
@@ -625,7 +706,7 @@
     "tags": [],
     "importance": 3,
     "summary": "\"I can't give you that tokenizer\"",
-    "points": 2891,
+    "points": 2897,
     "path": "news/2026/12/21/2d83cc92713d-i-can-t-give-you-that-tokenizer.md"
   },
   {
@@ -667,7 +748,7 @@
     ],
     "importance": 3,
     "summary": "Portugal's largest bank shuts website and app after cyberattack",
-    "points": 228,
+    "points": 229,
     "path": "news/2026/12/21/7e05cad52dd8-portugal-s-largest-bank-shuts-website-and-app-after-cyberatt.md"
   },
   {
@@ -696,7 +777,7 @@
     ],
     "importance": 3,
     "summary": "Upload your agent logs to accelerate open-source LLM research",
-    "points": 941,
+    "points": 942,
     "path": "news/2026/12/21/bd43c2a54a5f-upload-your-agent-logs-to-accelerate-open-source-llm-researc.md"
   },
   {
@@ -760,7 +841,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Git 2.98",
-    "points": 268,
+    "points": 271,
     "path": "news/2026/12/21/55fe23636d63-git-2-98.md"
   },
   {

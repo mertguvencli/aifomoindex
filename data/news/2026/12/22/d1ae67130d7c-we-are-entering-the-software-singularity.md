@@ -5,8 +5,8 @@ url: https://borischerny.com/ai/2026/12/21/software-singularity.html
 source: hackernews
 published_at: 2026-12-22T00:22:44Z
 fetched_at: 2026-12-23T22:21:17.147Z
-importance: 2
-points: 98
+importance: 3
+points: 480
 tags: []
 ---
 
