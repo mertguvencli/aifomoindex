@@ -5,8 +5,8 @@ url: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_f
 source: hackernews
 published_at: 2026-12-24T05:23:39Z
 fetched_at: 2026-12-24T12:53:29.570Z
-importance: 2
-points: 198
+importance: 3
+points: 200
 tags: [tool, policy]
 ---
 

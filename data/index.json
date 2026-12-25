@@ -8,7 +8,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "points": 99,
+    "points": 108,
     "path": "news/2026/12/24/7d92af8bf371-anthropic-took-265-62-locked-my-account-48h-later-and-refuse.md"
   },
   {
@@ -22,8 +22,20 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 463,
+    "points": 492,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
+  },
+  {
+    "id": "6965defe8184",
+    "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+    "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T18:55:36Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Silicon Valley Is Debating Whether AI Should Rule Us",
+    "points": 54,
+    "path": "news/2026/12/24/6965defe8184-silicon-valley-is-debating-whether-ai-should-rule-us.md"
   },
   {
     "id": "9fbbe5b1c595",
@@ -34,7 +46,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-    "points": 61,
+    "points": 74,
     "path": "news/2026/12/24/9fbbe5b1c595-meta-has-created-a-circular-dead-internet-of-ai-advertising-.md"
   },
   {
@@ -48,8 +60,22 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 445,
+    "points": 510,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
+  },
+  {
+    "id": "97a16d254f71",
+    "title": "I'm an AI Researcher. I Had AI Psychosis",
+    "url": "https://thewalrus.ca/ai-psychosis/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T15:18:54Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "I'm an AI Researcher. I Had AI Psychosis",
+    "points": 51,
+    "path": "news/2026/12/24/97a16d254f71-i-m-an-ai-researcher-i-had-ai-psychosis.md"
   },
   {
     "id": "033c47c46bd6",
@@ -60,7 +86,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Loyal Puli 1.5",
-    "points": 146,
+    "points": 147,
     "path": "news/2026/12/24/033c47c46bd6-loyal-puli-1-5.md"
   },
   {
@@ -75,7 +101,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI has banned composing music in Codex",
-    "points": 345,
+    "points": 349,
     "path": "news/2026/12/24/eee068a043c1-openai-has-banned-composing-music-in-codex.md"
   },
   {
@@ -90,7 +116,7 @@
     ],
     "importance": 3,
     "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "points": 1115,
+    "points": 1230,
     "path": "news/2026/12/24/fd9eeb21f7a3-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-com.md"
   },
   {
@@ -104,7 +130,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "points": 54,
+    "points": 84,
     "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
@@ -117,9 +143,9 @@
       "tool",
       "policy"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Did OpenAI just ban Codex from composing music through code?",
-    "points": 198,
+    "points": 200,
     "path": "news/2026/12/24/aa0f498940f6-did-openai-just-ban-codex-from-composing-music-through-code.md"
   },
   {
@@ -133,7 +159,7 @@
     ],
     "importance": 3,
     "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "points": 535,
+    "points": 549,
     "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
   },
   {
@@ -147,7 +173,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic's \"shadow company\" of AI agents",
-    "points": 101,
+    "points": 102,
     "path": "news/2026/12/23/04d04c138f43-anthropic-s-shadow-company-of-ai-agents.md"
   },
   {
@@ -159,7 +185,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Perplexity for Engineering",
-    "points": 92,
+    "points": 95,
     "path": "news/2026/12/23/e1377fbd6d02-perplexity-for-engineering.md"
   },
   {
@@ -173,7 +199,7 @@
     ],
     "importance": 3,
     "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "points": 212,
+    "points": 215,
     "path": "news/2026/12/23/af2e248fe0da-firecracker-vs-gvisor-for-ai-agent-sandboxes.md"
   },
   {
@@ -187,7 +213,7 @@
     ],
     "importance": 2,
     "summary": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-    "points": 61,
+    "points": 62,
     "path": "news/2026/12/23/9c2a573a3169-is-the-booming-of-2nd-hand-gpu-market-a-sign-that-ai-demand-.md"
   },
   {
@@ -201,7 +227,7 @@
     ],
     "importance": 3,
     "summary": "Open-source AI backers are organizing for a Washington fight",
-    "points": 1166,
+    "points": 1672,
     "path": "news/2026/12/23/a16141a81453-open-source-ai-backers-are-organizing-for-a-washington-fight.md"
   },
   {
@@ -213,7 +239,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "points": 139,
+    "points": 141,
     "path": "news/2026/12/23/77c665a5d205-auditors-got-a-peek-inside-anthropic-they-came-away-spooked.md"
   },
   {
@@ -242,7 +268,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "points": 487,
+    "points": 489,
     "path": "news/2026/12/23/f7e4701b6287-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md"
   },
   {
@@ -257,7 +283,7 @@
     ],
     "importance": 3,
     "summary": "GLM-5.4 Weights Released",
-    "points": 346,
+    "points": 348,
     "path": "news/2026/12/23/76db316bfc8e-glm-5-4-weights-released.md"
   },
   {
@@ -269,7 +295,7 @@
     "tags": [],
     "importance": 2,
     "summary": "I spent three months investigating Pangram's false positives",
-    "points": 105,
+    "points": 173,
     "path": "news/2026/12/23/02f39bd4f068-i-spent-three-months-investigating-pangram-s-false-positives.md"
   },
   {
@@ -284,7 +310,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "points": 334,
+    "points": 336,
     "path": "news/2026/12/23/a56637d79907-show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-m.md"
   },
   {
@@ -296,7 +322,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The great AI freakout is coming",
-    "points": 209,
+    "points": 211,
     "path": "news/2026/12/23/0b4c5d4d7b7e-the-great-ai-freakout-is-coming.md"
   },
   {
@@ -310,7 +336,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "points": 595,
+    "points": 596,
     "path": "news/2026/12/23/8a1c10d73063-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-.md"
   },
   {
@@ -334,7 +360,7 @@
     "tags": [],
     "importance": 2,
     "summary": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "points": 183,
+    "points": 189,
     "path": "news/2026/12/23/58aec233297b-a-former-student-tricked-me-for-a-nyt-story-about-ai-he-miss.md"
   },
   {
@@ -360,7 +386,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Using GitHub from IPv6-only hosts",
-    "points": 180,
+    "points": 185,
     "path": "news/2026/12/23/f9a44dea463f-using-github-from-ipv6-only-hosts.md"
   },
   {
@@ -374,7 +400,7 @@
     ],
     "importance": 3,
     "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "points": 228,
+    "points": 231,
     "path": "news/2026/12/23/e60c249c3f8a-independent-assessment-of-anthropic-s-agent-control-and-moni.md"
   },
   {
@@ -388,7 +414,7 @@
     ],
     "importance": 3,
     "summary": "Moonshot Kimi 3.2 Flash",
-    "points": 531,
+    "points": 532,
     "path": "news/2026/12/23/c2adbc2301fa-moonshot-kimi-3-2-flash.md"
   },
   {
@@ -400,7 +426,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson is still upon us",
-    "points": 306,
+    "points": 307,
     "path": "news/2026/12/23/232e7cf5b1ff-the-bitter-lesson-is-still-upon-us.md"
   },
   {
@@ -423,7 +449,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A Sonnet for Another Machine",
-    "points": 446,
+    "points": 455,
     "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
   },
   {
@@ -450,7 +476,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Ugly (But Fast) Dot Product",
-    "points": 122,
+    "points": 129,
     "path": "news/2026/12/22/43d242dd2f7a-ugly-but-fast-dot-product.md"
   },
   {
@@ -571,7 +597,7 @@
     ],
     "importance": 3,
     "summary": "New Inkling Interaction Model",
-    "points": 223,
+    "points": 240,
     "path": "news/2026/12/22/b07b79e72a28-new-inkling-interaction-model.md"
   },
   {
@@ -679,7 +705,7 @@
     ],
     "importance": 2,
     "summary": "Deterministic GPU training and inference with integers instead of floats",
-    "points": 63,
+    "points": 65,
     "path": "news/2026/12/22/aea38a39a1d7-deterministic-gpu-training-and-inference-with-integers-inste.md"
   },
   {
@@ -734,7 +760,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Discovery: Open Science Research Team",
-    "points": 1583,
+    "points": 1588,
     "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
   },
   {
