@@ -1,5 +1,17 @@
 [
   {
+    "id": "7d92af8bf371",
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T22:16:21Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "points": 99,
+    "path": "news/2026/12/24/7d92af8bf371-anthropic-took-265-62-locked-my-account-48h-later-and-refuse.md"
+  },
+  {
     "id": "99c1cc26f3ee",
     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "url": "https://github.com/openai/codex/issues/70477",
@@ -10,8 +22,20 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 296,
+    "points": 463,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
+  },
+  {
+    "id": "9fbbe5b1c595",
+    "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+    "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T17:17:48Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+    "points": 61,
+    "path": "news/2026/12/24/9fbbe5b1c595-meta-has-created-a-circular-dead-internet-of-ai-advertising-.md"
   },
   {
     "id": "07c6ae737223",
@@ -24,7 +48,7 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 356,
+    "points": 445,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
   },
   {
@@ -36,7 +60,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Loyal Puli 1.5",
-    "points": 140,
+    "points": 146,
     "path": "news/2026/12/24/033c47c46bd6-loyal-puli-1-5.md"
   },
   {
@@ -51,7 +75,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI has banned composing music in Codex",
-    "points": 335,
+    "points": 345,
     "path": "news/2026/12/24/eee068a043c1-openai-has-banned-composing-music-in-codex.md"
   },
   {
@@ -66,8 +90,22 @@
     ],
     "importance": 3,
     "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "points": 1008,
+    "points": 1115,
     "path": "news/2026/12/24/fd9eeb21f7a3-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-com.md"
+  },
+  {
+    "id": "4b04f5517e6d",
+    "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+    "url": "https://wikimile.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-24T07:51:17Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+    "points": 54,
+    "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
     "id": "aa0f498940f6",
@@ -95,7 +133,7 @@
     ],
     "importance": 3,
     "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "points": 522,
+    "points": 535,
     "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
   },
   {
@@ -109,7 +147,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic's \"shadow company\" of AI agents",
-    "points": 100,
+    "points": 101,
     "path": "news/2026/12/23/04d04c138f43-anthropic-s-shadow-company-of-ai-agents.md"
   },
   {
@@ -135,7 +173,7 @@
     ],
     "importance": 3,
     "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "points": 208,
+    "points": 212,
     "path": "news/2026/12/23/af2e248fe0da-firecracker-vs-gvisor-for-ai-agent-sandboxes.md"
   },
   {
@@ -163,7 +201,7 @@
     ],
     "importance": 3,
     "summary": "Open-source AI backers are organizing for a Washington fight",
-    "points": 680,
+    "points": 1166,
     "path": "news/2026/12/23/a16141a81453-open-source-ai-backers-are-organizing-for-a-washington-fight.md"
   },
   {
@@ -204,7 +242,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "points": 485,
+    "points": 487,
     "path": "news/2026/12/23/f7e4701b6287-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md"
   },
   {
@@ -219,8 +257,20 @@
     ],
     "importance": 3,
     "summary": "GLM-5.4 Weights Released",
-    "points": 345,
+    "points": 346,
     "path": "news/2026/12/23/76db316bfc8e-glm-5-4-weights-released.md"
+  },
+  {
+    "id": "02f39bd4f068",
+    "title": "I spent three months investigating Pangram's false positives",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-23T14:39:11Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "I spent three months investigating Pangram's false positives",
+    "points": 105,
+    "path": "news/2026/12/23/02f39bd4f068-i-spent-three-months-investigating-pangram-s-false-positives.md"
   },
   {
     "id": "a56637d79907",
@@ -234,7 +284,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "points": 330,
+    "points": 334,
     "path": "news/2026/12/23/a56637d79907-show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-m.md"
   },
   {
@@ -260,7 +310,7 @@
     ],
     "importance": 3,
     "summary": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "points": 593,
+    "points": 595,
     "path": "news/2026/12/23/8a1c10d73063-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-.md"
   },
   {
@@ -284,7 +334,7 @@
     "tags": [],
     "importance": 2,
     "summary": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "points": 180,
+    "points": 183,
     "path": "news/2026/12/23/58aec233297b-a-former-student-tricked-me-for-a-nyt-story-about-ai-he-miss.md"
   },
   {
@@ -298,7 +348,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Cubicles",
-    "points": 52,
+    "points": 53,
     "path": "news/2026/12/23/b0fb7e6e1d5e-show-hn-cubicles.md"
   },
   {
@@ -310,7 +360,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Using GitHub from IPv6-only hosts",
-    "points": 179,
+    "points": 180,
     "path": "news/2026/12/23/f9a44dea463f-using-github-from-ipv6-only-hosts.md"
   },
   {
@@ -338,7 +388,7 @@
     ],
     "importance": 3,
     "summary": "Moonshot Kimi 3.2 Flash",
-    "points": 530,
+    "points": 531,
     "path": "news/2026/12/23/c2adbc2301fa-moonshot-kimi-3-2-flash.md"
   },
   {
@@ -350,7 +400,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The bitter lesson is still upon us",
-    "points": 305,
+    "points": 306,
     "path": "news/2026/12/23/232e7cf5b1ff-the-bitter-lesson-is-still-upon-us.md"
   },
   {
@@ -373,7 +423,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A Sonnet for Another Machine",
-    "points": 438,
+    "points": 446,
     "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
   },
   {
@@ -388,7 +438,7 @@
     ],
     "importance": 3,
     "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "points": 416,
+    "points": 417,
     "path": "news/2026/12/22/3ee7f1651226-mistral-launching-new-max-tier-1-8k-in-vibe-usage.md"
   },
   {
@@ -400,7 +450,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Ugly (But Fast) Dot Product",
-    "points": 118,
+    "points": 122,
     "path": "news/2026/12/22/43d242dd2f7a-ugly-but-fast-dot-product.md"
   },
   {
@@ -521,7 +571,7 @@
     ],
     "importance": 3,
     "summary": "New Inkling Interaction Model",
-    "points": 212,
+    "points": 223,
     "path": "news/2026/12/22/b07b79e72a28-new-inkling-interaction-model.md"
   },
   {
@@ -684,7 +734,7 @@
     ],
     "importance": 3,
     "summary": "Mistral Discovery: Open Science Research Team",
-    "points": 1582,
+    "points": 1583,
     "path": "news/2026/12/22/2a519ed88fc7-mistral-discovery-open-science-research-team.md"
   },
   {
@@ -738,7 +788,7 @@
     ],
     "importance": 3,
     "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "points": 1759,
+    "points": 1761,
     "path": "news/2026/12/22/de3e0e2f43dd-claude-won-t-finish-an-xss-audit-on-my-own-website-without-d.md"
   },
   {
@@ -754,7 +804,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "points": 142,
+    "points": 143,
     "path": "news/2026/12/22/f89f85bb9b2d-show-hn-pi-claude-code-and-opencode-plugin-that-switches-whe.md"
   },
   {

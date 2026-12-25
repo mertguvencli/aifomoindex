@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-24T12:47:51Z
 fetched_at: 2026-12-24T22:16:31.084Z
 importance: 3
-points: 335
+points: 345
 tags: [tool, policy]
 ---
 
