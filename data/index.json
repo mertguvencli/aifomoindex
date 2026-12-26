@@ -1,5 +1,57 @@
 [
   {
+    "id": "c98127a17945",
+    "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+    "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T17:32:50Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+    "points": 60,
+    "path": "news/2026/12/26/c98127a17945-amazon-ergo-beat-opus-on-deepswe-on-our-coding-eval-it-finis.md"
+  },
+  {
+    "id": "45cdc552181d",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T16:19:19Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "points": 538,
+    "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
+  },
+  {
+    "id": "74692f63905c",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T15:33:02Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "If using Opus 5.6, check your projects and skills with a different provider",
+    "points": 401,
+    "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
+  },
+  {
+    "id": "665b56285c18",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T15:20:23Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 3,
+    "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "points": 234,
+    "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
+  },
+  {
     "id": "ffac03e3e341",
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
@@ -11,7 +63,7 @@
     ],
     "importance": 2,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 79,
+    "points": 149,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -25,7 +77,7 @@
     ],
     "importance": 2,
     "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-    "points": 89,
+    "points": 91,
     "path": "news/2026/12/26/73c102af9ecd-claude-opus-5-6-takes-the-1-spot-on-the-artificial-analysis-.md"
   },
   {
@@ -39,7 +91,7 @@
     ],
     "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 215,
+    "points": 242,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -51,8 +103,20 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 407,
+    "points": 452,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
+  },
+  {
+    "id": "48dda58cda8f",
+    "title": "Building a Private AI Homelab",
+    "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T19:46:29Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Building a Private AI Homelab",
+    "points": 59,
+    "path": "news/2026/12/25/48dda58cda8f-building-a-private-ai-homelab.md"
   },
   {
     "id": "0633cc0096e4",
@@ -63,7 +127,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 170,
+    "points": 179,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
   },
   {
@@ -78,7 +142,7 @@
     ],
     "importance": 2,
     "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "points": 72,
+    "points": 80,
     "path": "news/2026/12/25/039e875e65cd-how-google-builds-a-data-center-supply-chain-ai-platform-wit.md"
   },
   {
@@ -92,7 +156,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/25/6fdcbdf06ec2-show-hn-kiri-macos-text-editor-with-ssh-gb-files-and-live-ma.md"
   },
   {
@@ -106,7 +170,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 85,
+    "points": 86,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
@@ -134,7 +198,7 @@
     ],
     "importance": 2,
     "summary": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "points": 74,
+    "points": 75,
     "path": "news/2026/12/25/414d06010e29-the-grug-brained-ai-developer-an-llm-appendix-2025.md"
   },
   {
@@ -146,7 +210,7 @@
     "tags": [],
     "importance": 2,
     "summary": "How Perplexity made sessions faster",
-    "points": 56,
+    "points": 57,
     "path": "news/2026/12/25/ba9feb0960aa-how-perplexity-made-sessions-faster.md"
   },
   {
@@ -160,7 +224,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 91,
+    "points": 93,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
@@ -172,7 +236,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "points": 113,
+    "points": 114,
     "path": "news/2026/12/24/7d92af8bf371-anthropic-took-265-62-locked-my-account-48h-later-and-refuse.md"
   },
   {
@@ -186,7 +250,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 522,
+    "points": 527,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
   },
   {
@@ -224,7 +288,7 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 551,
+    "points": 557,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
   },
   {
@@ -265,7 +329,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI has banned composing music in Codex",
-    "points": 358,
+    "points": 360,
     "path": "news/2026/12/24/eee068a043c1-openai-has-banned-composing-music-in-codex.md"
   },
   {
@@ -280,7 +344,7 @@
     ],
     "importance": 3,
     "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "points": 1274,
+    "points": 1281,
     "path": "news/2026/12/24/fd9eeb21f7a3-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-com.md"
   },
   {
@@ -294,7 +358,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "points": 99,
+    "points": 100,
     "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
@@ -323,7 +387,7 @@
     ],
     "importance": 3,
     "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "points": 566,
+    "points": 570,
     "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
   },
   {
@@ -613,7 +677,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A Sonnet for Another Machine",
-    "points": 465,
+    "points": 466,
     "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
   },
   {
