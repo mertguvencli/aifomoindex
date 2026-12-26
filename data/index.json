@@ -1,5 +1,20 @@
 [
   {
+    "id": "ffac03e3e341",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T06:21:09Z",
+    "tags": [
+      "model",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "points": 79,
+    "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
+  },
+  {
     "id": "73c102af9ecd",
     "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
@@ -10,7 +25,7 @@
     ],
     "importance": 2,
     "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-    "points": 63,
+    "points": 89,
     "path": "news/2026/12/26/73c102af9ecd-claude-opus-5-6-takes-the-1-spot-on-the-artificial-analysis-.md"
   },
   {
@@ -22,9 +37,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 114,
+    "points": 215,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -36,7 +51,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 249,
+    "points": 407,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -48,7 +63,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 153,
+    "points": 170,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
   },
   {
@@ -63,7 +78,7 @@
     ],
     "importance": 2,
     "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "points": 55,
+    "points": 72,
     "path": "news/2026/12/25/039e875e65cd-how-google-builds-a-data-center-supply-chain-ai-platform-wit.md"
   },
   {
@@ -77,7 +92,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-    "points": 55,
+    "points": 59,
     "path": "news/2026/12/25/6fdcbdf06ec2-show-hn-kiri-macos-text-editor-with-ssh-gb-files-and-live-ma.md"
   },
   {
@@ -91,7 +106,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 73,
+    "points": 85,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
@@ -105,7 +120,7 @@
     ],
     "importance": 2,
     "summary": "AI Is an Anti-Tool",
-    "points": 57,
+    "points": 59,
     "path": "news/2026/12/25/6f940f7178d2-ai-is-an-anti-tool.md"
   },
   {
@@ -119,8 +134,20 @@
     ],
     "importance": 2,
     "summary": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "points": 70,
+    "points": 74,
     "path": "news/2026/12/25/414d06010e29-the-grug-brained-ai-developer-an-llm-appendix-2025.md"
+  },
+  {
+    "id": "ba9feb0960aa",
+    "title": "How Perplexity made sessions faster",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T12:30:48Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "How Perplexity made sessions faster",
+    "points": 56,
+    "path": "news/2026/12/25/ba9feb0960aa-how-perplexity-made-sessions-faster.md"
   },
   {
     "id": "162fb660a968",
@@ -133,7 +160,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 77,
+    "points": 91,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
@@ -159,7 +186,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 518,
+    "points": 522,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
   },
   {
@@ -171,7 +198,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Silicon Valley Is Debating Whether AI Should Rule Us",
-    "points": 55,
+    "points": 57,
     "path": "news/2026/12/24/6965defe8184-silicon-valley-is-debating-whether-ai-should-rule-us.md"
   },
   {
@@ -183,7 +210,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-    "points": 77,
+    "points": 78,
     "path": "news/2026/12/24/9fbbe5b1c595-meta-has-created-a-circular-dead-internet-of-ai-advertising-.md"
   },
   {
@@ -197,7 +224,7 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 548,
+    "points": 551,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
   },
   {
@@ -238,7 +265,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI has banned composing music in Codex",
-    "points": 354,
+    "points": 358,
     "path": "news/2026/12/24/eee068a043c1-openai-has-banned-composing-music-in-codex.md"
   },
   {
@@ -253,7 +280,7 @@
     ],
     "importance": 3,
     "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "points": 1270,
+    "points": 1274,
     "path": "news/2026/12/24/fd9eeb21f7a3-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-com.md"
   },
   {
@@ -267,7 +294,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "points": 96,
+    "points": 99,
     "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
@@ -282,7 +309,7 @@
     ],
     "importance": 3,
     "summary": "Did OpenAI just ban Codex from composing music through code?",
-    "points": 200,
+    "points": 201,
     "path": "news/2026/12/24/aa0f498940f6-did-openai-just-ban-codex-from-composing-music-through-code.md"
   },
   {
@@ -296,7 +323,7 @@
     ],
     "importance": 3,
     "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "points": 563,
+    "points": 566,
     "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
   },
   {
@@ -322,7 +349,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Perplexity for Engineering",
-    "points": 96,
+    "points": 98,
     "path": "news/2026/12/23/e1377fbd6d02-perplexity-for-engineering.md"
   },
   {
@@ -336,7 +363,7 @@
     ],
     "importance": 3,
     "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "points": 217,
+    "points": 218,
     "path": "news/2026/12/23/af2e248fe0da-firecracker-vs-gvisor-for-ai-agent-sandboxes.md"
   },
   {
@@ -364,7 +391,7 @@
     ],
     "importance": 3,
     "summary": "Open-source AI backers are organizing for a Washington fight",
-    "points": 1902,
+    "points": 1951,
     "path": "news/2026/12/23/a16141a81453-open-source-ai-backers-are-organizing-for-a-washington-fight.md"
   },
   {
@@ -405,7 +432,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "points": 492,
+    "points": 493,
     "path": "news/2026/12/23/f7e4701b6287-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md"
   },
   {
@@ -430,9 +457,9 @@
     "source": "hackernews",
     "publishedAt": "2026-12-23T14:39:11Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "I spent three months investigating Pangram's false positives",
-    "points": 198,
+    "points": 204,
     "path": "news/2026/12/23/02f39bd4f068-i-spent-three-months-investigating-pangram-s-false-positives.md"
   },
   {
@@ -459,7 +486,7 @@
     "tags": [],
     "importance": 3,
     "summary": "The great AI freakout is coming",
-    "points": 213,
+    "points": 214,
     "path": "news/2026/12/23/0b4c5d4d7b7e-the-great-ai-freakout-is-coming.md"
   },
   {
@@ -485,7 +512,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Making sense of Anthropic's crypto dump",
-    "points": 120,
+    "points": 121,
     "path": "news/2026/12/23/a3ea4b4f5ecc-making-sense-of-anthropic-s-crypto-dump.md"
   },
   {
@@ -497,7 +524,7 @@
     "tags": [],
     "importance": 2,
     "summary": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "points": 193,
+    "points": 194,
     "path": "news/2026/12/23/58aec233297b-a-former-student-tricked-me-for-a-nyt-story-about-ai-he-miss.md"
   },
   {
@@ -586,7 +613,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A Sonnet for Another Machine",
-    "points": 464,
+    "points": 465,
     "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
   },
   {

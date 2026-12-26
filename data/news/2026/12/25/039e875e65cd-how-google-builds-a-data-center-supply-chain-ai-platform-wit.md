@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-25T17:35:19Z
 fetched_at: 2026-12-26T03:36:49.414Z
 importance: 2
-points: 55
+points: 72
 tags: [tool, infra]
 ---
 

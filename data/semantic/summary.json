@@ -1,25 +1,25 @@
 {
   "protocol": "jev-headlines-v1",
   "rubricSha256": "458511b04141142d9110a514e626adb9bb502d516148bbb1aed7f4fa18d3f321",
-  "datasetSha256": "f027537b3e96e828ff9a7e60138c5dc84da848d348a8d89f622546519aced4d1",
-  "updatedAt": "2026-12-26T03:36:50.524Z",
-  "total": 16384,
-  "annotated": 16384,
+  "datasetSha256": "512cf66965b24fe327efc22c32e1b64d80e4dc6b60da07e301adbff9a825fc3b",
+  "updatedAt": "2026-12-26T12:01:01.302Z",
+  "total": 16386,
+  "annotated": 16386,
   "missing": 0,
   "models": [
     "typesafe/jev-1.13-20260917"
   ],
   "flagged": 6,
   "relevance": {
-    "insufficient": 961,
-    "relevant": 12519,
+    "insufficient": 962,
+    "relevant": 12520,
     "unrelated": 2904
   },
   "concreteChange": {
     "commentary": 5987,
     "insufficient": 2076,
-    "reported": 8321
+    "reported": 8323
   },
-  "recordedCostUsd": 0.5178146399999748,
+  "recordedCostUsd": 0.5178775979999748,
   "note": "Retrospective headline annotations; no human accuracy benchmark; zero index weight. Cost excludes failed or unrecorded requests."
 }

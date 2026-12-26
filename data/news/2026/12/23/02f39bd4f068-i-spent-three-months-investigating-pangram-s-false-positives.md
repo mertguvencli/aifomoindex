@@ -5,8 +5,8 @@ url: https://www.xda-developers.com/spent-three-months-investigating-pangram-bui
 source: hackernews
 published_at: 2026-12-23T14:39:11Z
 fetched_at: 2026-12-25T03:39:08.046Z
-importance: 2
-points: 198
+importance: 3
+points: 204
 tags: []
 ---
 
