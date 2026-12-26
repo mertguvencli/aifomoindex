@@ -5,8 +5,8 @@ url: https://twitter.com/_sholtodouglas/status/2136543791209455758
 source: hackernews
 published_at: 2026-12-25T19:58:31Z
 fetched_at: 2026-12-25T22:15:26.405Z
-importance: 2
-points: 88
+importance: 3
+points: 249
 tags: []
 ---
 

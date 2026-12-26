@@ -1,14 +1,42 @@
 [
   {
+    "id": "73c102af9ecd",
+    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T01:55:21Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "points": 63,
+    "path": "news/2026/12/26/73c102af9ecd-claude-opus-5-6-takes-the-1-spot-on-the-artificial-analysis-.md"
+  },
+  {
+    "id": "d1759aa06c1c",
+    "title": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T23:17:07Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Evil Attractor States in LLMs",
+    "points": 114,
+    "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
+  },
+  {
     "id": "1259f653ad58",
     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "source": "hackernews",
     "publishedAt": "2026-12-25T19:58:31Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 88,
+    "points": 249,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -20,8 +48,37 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 106,
+    "points": 153,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
+  },
+  {
+    "id": "039e875e65cd",
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T17:35:19Z",
+    "tags": [
+      "tool",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "points": 55,
+    "path": "news/2026/12/25/039e875e65cd-how-google-builds-a-data-center-supply-chain-ai-platform-wit.md"
+  },
+  {
+    "id": "6fdcbdf06ec2",
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T17:15:56Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "points": 55,
+    "path": "news/2026/12/25/6fdcbdf06ec2-show-hn-kiri-macos-text-editor-with-ssh-gb-files-and-live-ma.md"
   },
   {
     "id": "6b922ea317b7",
@@ -34,8 +91,22 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 51,
+    "points": 73,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
+  },
+  {
+    "id": "6f940f7178d2",
+    "title": "AI Is an Anti-Tool",
+    "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-25T16:21:01Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 2,
+    "summary": "AI Is an Anti-Tool",
+    "points": 57,
+    "path": "news/2026/12/25/6f940f7178d2-ai-is-an-anti-tool.md"
   },
   {
     "id": "414d06010e29",
@@ -48,7 +119,7 @@
     ],
     "importance": 2,
     "summary": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "points": 65,
+    "points": 70,
     "path": "news/2026/12/25/414d06010e29-the-grug-brained-ai-developer-an-llm-appendix-2025.md"
   },
   {
@@ -62,7 +133,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 70,
+    "points": 77,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
@@ -88,7 +159,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 515,
+    "points": 518,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
   },
   {
@@ -126,7 +197,7 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 547,
+    "points": 548,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
   },
   {
@@ -167,7 +238,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI has banned composing music in Codex",
-    "points": 351,
+    "points": 354,
     "path": "news/2026/12/24/eee068a043c1-openai-has-banned-composing-music-in-codex.md"
   },
   {
@@ -182,7 +253,7 @@
     ],
     "importance": 3,
     "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "points": 1267,
+    "points": 1270,
     "path": "news/2026/12/24/fd9eeb21f7a3-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-com.md"
   },
   {
@@ -196,7 +267,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "points": 95,
+    "points": 96,
     "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
@@ -225,7 +296,7 @@
     ],
     "importance": 3,
     "summary": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "points": 561,
+    "points": 563,
     "path": "news/2026/12/23/77e0dab604d0-neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you.md"
   },
   {
@@ -293,7 +364,7 @@
     ],
     "importance": 3,
     "summary": "Open-source AI backers are organizing for a Washington fight",
-    "points": 1888,
+    "points": 1902,
     "path": "news/2026/12/23/a16141a81453-open-source-ai-backers-are-organizing-for-a-washington-fight.md"
   },
   {
@@ -334,7 +405,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "points": 491,
+    "points": 492,
     "path": "news/2026/12/23/f7e4701b6287-show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md"
   },
   {
@@ -361,7 +432,7 @@
     "tags": [],
     "importance": 2,
     "summary": "I spent three months investigating Pangram's false positives",
-    "points": 196,
+    "points": 198,
     "path": "news/2026/12/23/02f39bd4f068-i-spent-three-months-investigating-pangram-s-false-positives.md"
   },
   {
@@ -426,7 +497,7 @@
     "tags": [],
     "importance": 2,
     "summary": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "points": 191,
+    "points": 193,
     "path": "news/2026/12/23/58aec233297b-a-former-student-tricked-me-for-a-nyt-story-about-ai-he-miss.md"
   },
   {
@@ -515,7 +586,7 @@
     "tags": [],
     "importance": 3,
     "summary": "A Sonnet for Another Machine",
-    "points": 461,
+    "points": 464,
     "path": "news/2026/12/23/4fab33da7871-a-sonnet-for-another-machine.md"
   },
   {
