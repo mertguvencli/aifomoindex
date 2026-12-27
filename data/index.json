@@ -1,5 +1,31 @@
 [
   {
+    "id": "a1259f3ab6a9",
+    "title": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T23:38:35Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "US bill would require identity checks to download certain AI models",
+    "points": 105,
+    "path": "news/2026/12/26/a1259f3ab6a9-us-bill-would-require-identity-checks-to-download-certain-ai.md"
+  },
+  {
+    "id": "6bd0e5cec90d",
+    "title": "Embrace the suck",
+    "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T21:16:53Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Embrace the suck",
+    "points": 72,
+    "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
+  },
+  {
     "id": "c98127a17945",
     "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
@@ -8,7 +34,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-    "points": 60,
+    "points": 68,
     "path": "news/2026/12/26/c98127a17945-amazon-ergo-beat-opus-on-deepswe-on-our-coding-eval-it-finis.md"
   },
   {
@@ -22,7 +48,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 538,
+    "points": 822,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -34,7 +60,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 401,
+    "points": 547,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -48,7 +74,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 234,
+    "points": 249,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {
@@ -63,7 +89,7 @@
     ],
     "importance": 2,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 149,
+    "points": 194,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -91,7 +117,7 @@
     ],
     "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 242,
+    "points": 246,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -103,7 +129,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 452,
+    "points": 464,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -115,7 +141,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Building a Private AI Homelab",
-    "points": 59,
+    "points": 62,
     "path": "news/2026/12/25/48dda58cda8f-building-a-private-ai-homelab.md"
   },
   {
@@ -127,7 +153,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 179,
+    "points": 183,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
   },
   {
@@ -156,7 +182,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-    "points": 60,
+    "points": 61,
     "path": "news/2026/12/25/6fdcbdf06ec2-show-hn-kiri-macos-text-editor-with-ssh-gb-files-and-live-ma.md"
   },
   {
@@ -170,7 +196,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 86,
+    "points": 88,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
@@ -184,7 +210,7 @@
     ],
     "importance": 2,
     "summary": "AI Is an Anti-Tool",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/25/6f940f7178d2-ai-is-an-anti-tool.md"
   },
   {
@@ -198,7 +224,7 @@
     ],
     "importance": 2,
     "summary": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "points": 75,
+    "points": 76,
     "path": "news/2026/12/25/414d06010e29-the-grug-brained-ai-developer-an-llm-appendix-2025.md"
   },
   {
@@ -224,7 +250,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 93,
+    "points": 95,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
@@ -236,7 +262,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "points": 114,
+    "points": 115,
     "path": "news/2026/12/24/7d92af8bf371-anthropic-took-265-62-locked-my-account-48h-later-and-refuse.md"
   },
   {
@@ -250,7 +276,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 527,
+    "points": 528,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
   },
   {
@@ -288,7 +314,7 @@
     ],
     "importance": 3,
     "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "points": 557,
+    "points": 558,
     "path": "news/2026/12/24/07c6ae737223-an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus.md"
   },
   {
@@ -358,7 +384,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "points": 100,
+    "points": 102,
     "path": "news/2026/12/24/4b04f5517e6d-show-hn-wikimile-pok-mon-go-for-wikipedia.md"
   },
   {
