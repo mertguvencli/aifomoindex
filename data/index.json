@@ -1,14 +1,92 @@
 [
   {
+    "id": "97a6de335c60",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T19:28:49Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI debt insurance cost surges to record level",
+    "points": 75,
+    "path": "news/2026/12/27/97a6de335c60-ai-debt-insurance-cost-surges-to-record-level.md"
+  },
+  {
+    "id": "6a91f453d22c",
+    "title": "Things AI won't do in 2027",
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T19:18:59Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Things AI won't do in 2027",
+    "points": 86,
+    "path": "news/2026/12/27/6a91f453d22c-things-ai-won-t-do-in-2027.md"
+  },
+  {
+    "id": "298908dbae00",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T16:51:00Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 3,
+    "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "points": 343,
+    "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
+  },
+  {
+    "id": "626a9cf1fa76",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "deepmind",
+    "publishedAt": "2026-12-27T14:50:31.000Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Dedicated cryptanalysis safeguards for Gemini",
+    "points": 156,
+    "path": "news/2026/12/27/626a9cf1fa76-dedicated-cryptanalysis-safeguards-for-gemini.md"
+  },
+  {
+    "id": "460595537776",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T13:29:24Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 3,
+    "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "points": 297,
+    "path": "news/2026/12/27/460595537776-nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in.md"
+  },
+  {
+    "id": "51b825228bd6",
+    "title": "Full Birch and Swinnerton-Dyer Conjecture",
+    "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T10:10:21Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Full Birch and Swinnerton-Dyer Conjecture",
+    "points": 102,
+    "path": "news/2026/12/27/51b825228bd6-full-birch-and-swinnerton-dyer-conjecture.md"
+  },
+  {
     "id": "49c29d4dcd65",
     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "url": "https://www.nippon.com/en/articles/-/58275",
     "source": "hackernews",
     "publishedAt": "2026-12-27T09:16:39Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "points": 139,
+    "points": 460,
     "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
   },
   {
@@ -23,7 +101,7 @@
     ],
     "importance": 2,
     "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "points": 64,
+    "points": 135,
     "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
   },
   {
@@ -37,7 +115,7 @@
     ],
     "importance": 2,
     "summary": "US bill would require identity checks to download certain AI models",
-    "points": 128,
+    "points": 135,
     "path": "news/2026/12/26/a1259f3ab6a9-us-bill-would-require-identity-checks-to-download-certain-ai.md"
   },
   {
@@ -49,7 +127,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Embrace the suck",
-    "points": 84,
+    "points": 86,
     "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
   },
   {
@@ -75,7 +153,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 1069,
+    "points": 1161,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -87,7 +165,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 595,
+    "points": 616,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -101,7 +179,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 259,
+    "points": 271,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {
@@ -116,7 +194,7 @@
     ],
     "importance": 3,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 213,
+    "points": 215,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -144,7 +222,7 @@
     ],
     "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 247,
+    "points": 253,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -156,7 +234,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 469,
+    "points": 474,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -168,7 +246,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Building a Private AI Homelab",
-    "points": 62,
+    "points": 63,
     "path": "news/2026/12/25/48dda58cda8f-building-a-private-ai-homelab.md"
   },
   {
@@ -180,7 +258,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 184,
+    "points": 187,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
   },
   {
@@ -223,7 +301,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 90,
+    "points": 91,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
@@ -277,7 +355,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 98,
+    "points": 99,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {

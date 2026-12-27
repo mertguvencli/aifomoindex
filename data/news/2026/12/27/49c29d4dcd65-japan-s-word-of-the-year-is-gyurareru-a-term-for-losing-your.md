@@ -5,8 +5,8 @@ url: https://www.nippon.com/en/articles/-/58275
 source: hackernews
 published_at: 2026-12-27T09:16:39Z
 fetched_at: 2026-12-27T12:14:55.415Z
-importance: 2
-points: 139
+importance: 3
+points: 460
 tags: []
 ---
 
