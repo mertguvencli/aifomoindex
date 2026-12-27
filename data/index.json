@@ -1,5 +1,32 @@
 [
   {
+    "id": "49c29d4dcd65",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T09:16:39Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "points": 139,
+    "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
+  },
+  {
+    "id": "5df3baa90ab7",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T04:46:00Z",
+    "tags": [
+      "model",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "points": 64,
+    "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
+  },
+  {
     "id": "a1259f3ab6a9",
     "title": "US bill would require identity checks to download certain AI models",
     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
@@ -10,7 +37,7 @@
     ],
     "importance": 2,
     "summary": "US bill would require identity checks to download certain AI models",
-    "points": 105,
+    "points": 128,
     "path": "news/2026/12/26/a1259f3ab6a9-us-bill-would-require-identity-checks-to-download-certain-ai.md"
   },
   {
@@ -22,7 +49,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Embrace the suck",
-    "points": 72,
+    "points": 84,
     "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
   },
   {
@@ -48,7 +75,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 822,
+    "points": 1069,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -60,7 +87,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 547,
+    "points": 595,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -74,7 +101,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 249,
+    "points": 259,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {
@@ -87,9 +114,9 @@
       "model",
       "safety"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 194,
+    "points": 213,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -117,7 +144,7 @@
     ],
     "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 246,
+    "points": 247,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -129,7 +156,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 464,
+    "points": 469,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -153,7 +180,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Jev 1.16",
-    "points": 183,
+    "points": 184,
     "path": "news/2026/12/25/0633cc0096e4-jev-1-16.md"
   },
   {
@@ -168,7 +195,7 @@
     ],
     "importance": 2,
     "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "points": 80,
+    "points": 81,
     "path": "news/2026/12/25/039e875e65cd-how-google-builds-a-data-center-supply-chain-ai-platform-wit.md"
   },
   {
@@ -196,7 +223,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 88,
+    "points": 90,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
@@ -250,7 +277,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 95,
+    "points": 98,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
@@ -276,7 +303,7 @@
     ],
     "importance": 3,
     "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "points": 528,
+    "points": 529,
     "path": "news/2026/12/24/99c1cc26f3ee-openai-codex-now-refuses-to-compose-original-music-via-midi-.md"
   },
   {

@@ -5,8 +5,8 @@ url: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2F
 source: hackernews
 published_at: 2026-12-26T06:21:09Z
 fetched_at: 2026-12-26T12:00:59.983Z
-importance: 2
-points: 194
+importance: 3
+points: 213
 tags: [model, safety]
 ---
 
