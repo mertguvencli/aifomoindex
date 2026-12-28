@@ -5,8 +5,8 @@ url: https://twitter.com/addyosmani/status/2137276318526148657
 source: hackernews
 published_at: 2026-12-28T02:32:15Z
 fetched_at: 2026-12-28T03:39:03.235Z
-importance: 2
-points: 174
+importance: 3
+points: 2001
 tags: [model]
 ---
 

@@ -5,8 +5,8 @@ url: https://twitter.com/nicodalporto/status/2137242152950452287
 source: hackernews
 published_at: 2026-12-27T23:05:55Z
 fetched_at: 2026-12-28T03:39:03.235Z
-importance: 2
-points: 135
+importance: 3
+points: 509
 tags: [model]
 ---
 

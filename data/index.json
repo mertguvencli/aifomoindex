@@ -1,5 +1,55 @@
 [
   {
+    "id": "ebb8d22bd293",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T12:39:41Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "SomebodyGPT – Humans Replace AI",
+    "points": 145,
+    "path": "news/2026/12/28/ebb8d22bd293-somebodygpt-humans-replace-ai.md"
+  },
+  {
+    "id": "cd9c7ff0f350",
+    "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T12:36:17Z",
+    "tags": [
+      "research"
+    ],
+    "importance": 2,
+    "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+    "points": 197,
+    "path": "news/2026/12/28/cd9c7ff0f350-anthropic-is-stealing-researchers-work-worldwide-and-banning.md"
+  },
+  {
+    "id": "5fdbf79dcc2f",
+    "title": "Time for Anthropic to Build the Tower",
+    "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T03:57:44Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Time for Anthropic to Build the Tower",
+    "points": 60,
+    "path": "news/2026/12/28/5fdbf79dcc2f-time-for-anthropic-to-build-the-tower.md"
+  },
+  {
+    "id": "abb4c0c11e38",
+    "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+    "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T03:56:36Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+    "points": 57,
+    "path": "news/2026/12/28/abb4c0c11e38-the-elite-who-are-in-control-do-not-need-to-be-human-says-an.md"
+  },
+  {
     "id": "35cba165aeed",
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -8,9 +58,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "points": 174,
+    "points": 2001,
     "path": "news/2026/12/28/35cba165aeed-anthropic-engineer-confirms-putting-a-trojan-in-claude-deskt.md"
   },
   {
@@ -24,8 +74,20 @@
     ],
     "importance": 2,
     "summary": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-    "points": 134,
+    "points": 156,
     "path": "news/2026/12/28/e6443627d00b-anthropic-employee-claude-should-be-allowed-to-kill-in-some-.md"
+  },
+  {
+    "id": "72209a6e923f",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T00:19:36Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI in 2050: Three obsessions and a utopia",
+    "points": 163,
+    "path": "news/2026/12/28/72209a6e923f-ai-in-2050-three-obsessions-and-a-utopia.md"
   },
   {
     "id": "95485663f8cd",
@@ -38,7 +100,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "points": 124,
+    "points": 153,
     "path": "news/2026/12/28/95485663f8cd-anthropic-engineer-argues-claude-should-have-conditional-let.md"
   },
   {
@@ -50,10 +112,25 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "points": 135,
+    "points": 509,
     "path": "news/2026/12/27/5cab52185447-anthropic-engineer-claude-should-be-allowed-to-kill-in-some-.md"
+  },
+  {
+    "id": "63fa802176bf",
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T22:55:25Z",
+    "tags": [
+      "model",
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "points": 71,
+    "path": "news/2026/12/27/63fa802176bf-optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb.md"
   },
   {
     "id": "8deab80e3cbd",
@@ -66,7 +143,7 @@
     ],
     "importance": 2,
     "summary": "US AI Compute to More Than Quintuple by 2028",
-    "points": 68,
+    "points": 75,
     "path": "news/2026/12/27/8deab80e3cbd-us-ai-compute-to-more-than-quintuple-by-2028.md"
   },
   {
@@ -78,7 +155,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI debt insurance cost surges to record level",
-    "points": 200,
+    "points": 227,
     "path": "news/2026/12/27/97a6de335c60-ai-debt-insurance-cost-surges-to-record-level.md"
   },
   {
@@ -90,7 +167,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Things AI won't do in 2027",
-    "points": 105,
+    "points": 115,
     "path": "news/2026/12/27/6a91f453d22c-things-ai-won-t-do-in-2027.md"
   },
   {
@@ -104,7 +181,7 @@
     ],
     "importance": 3,
     "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "points": 493,
+    "points": 615,
     "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
   },
   {
@@ -118,7 +195,7 @@
     ],
     "importance": 2,
     "summary": "Dedicated cryptanalysis safeguards for Gemini",
-    "points": 173,
+    "points": 181,
     "path": "news/2026/12/27/626a9cf1fa76-dedicated-cryptanalysis-safeguards-for-gemini.md"
   },
   {
@@ -132,7 +209,7 @@
     ],
     "importance": 3,
     "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "points": 370,
+    "points": 420,
     "path": "news/2026/12/27/460595537776-nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in.md"
   },
   {
@@ -144,7 +221,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Full Birch and Swinnerton-Dyer Conjecture",
-    "points": 104,
+    "points": 107,
     "path": "news/2026/12/27/51b825228bd6-full-birch-and-swinnerton-dyer-conjecture.md"
   },
   {
@@ -156,7 +233,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "points": 533,
+    "points": 555,
     "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
   },
   {
@@ -171,7 +248,7 @@
     ],
     "importance": 2,
     "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "points": 143,
+    "points": 145,
     "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
   },
   {
@@ -197,7 +274,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Embrace the suck",
-    "points": 87,
+    "points": 89,
     "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
   },
   {
@@ -223,7 +300,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 1173,
+    "points": 1191,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -235,7 +312,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 623,
+    "points": 629,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -249,7 +326,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 275,
+    "points": 276,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {
@@ -264,7 +341,7 @@
     ],
     "importance": 3,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 216,
+    "points": 218,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -292,7 +369,7 @@
     ],
     "importance": 3,
     "summary": "Evil Attractor States in LLMs",
-    "points": 253,
+    "points": 254,
     "path": "news/2026/12/25/d1759aa06c1c-evil-attractor-states-in-llms.md"
   },
   {
@@ -304,7 +381,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 478,
+    "points": 479,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -343,7 +420,7 @@
     ],
     "importance": 2,
     "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "points": 81,
+    "points": 82,
     "path": "news/2026/12/25/039e875e65cd-how-google-builds-a-data-center-supply-chain-ai-platform-wit.md"
   },
   {
@@ -371,7 +448,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "points": 91,
+    "points": 92,
     "path": "news/2026/12/25/6b922ea317b7-show-hn-rejigged-new-designs-from-technic-sets-you-already-o.md"
   },
   {
