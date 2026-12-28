@@ -1,14 +1,84 @@
 [
   {
+    "id": "35cba165aeed",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T02:32:15Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "points": 174,
+    "path": "news/2026/12/28/35cba165aeed-anthropic-engineer-confirms-putting-a-trojan-in-claude-deskt.md"
+  },
+  {
+    "id": "e6443627d00b",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T01:04:18Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "points": 134,
+    "path": "news/2026/12/28/e6443627d00b-anthropic-employee-claude-should-be-allowed-to-kill-in-some-.md"
+  },
+  {
+    "id": "95485663f8cd",
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T00:07:54Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "points": 124,
+    "path": "news/2026/12/28/95485663f8cd-anthropic-engineer-argues-claude-should-have-conditional-let.md"
+  },
+  {
+    "id": "5cab52185447",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T23:05:55Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "points": 135,
+    "path": "news/2026/12/27/5cab52185447-anthropic-engineer-claude-should-be-allowed-to-kill-in-some-.md"
+  },
+  {
+    "id": "8deab80e3cbd",
+    "title": "US AI Compute to More Than Quintuple by 2028",
+    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+    "source": "hackernews",
+    "publishedAt": "2026-12-27T21:24:28Z",
+    "tags": [
+      "infra"
+    ],
+    "importance": 2,
+    "summary": "US AI Compute to More Than Quintuple by 2028",
+    "points": 68,
+    "path": "news/2026/12/27/8deab80e3cbd-us-ai-compute-to-more-than-quintuple-by-2028.md"
+  },
+  {
     "id": "97a6de335c60",
     "title": "AI debt insurance cost surges to record level",
     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
     "source": "hackernews",
     "publishedAt": "2026-12-27T19:28:49Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "AI debt insurance cost surges to record level",
-    "points": 75,
+    "points": 200,
     "path": "news/2026/12/27/97a6de335c60-ai-debt-insurance-cost-surges-to-record-level.md"
   },
   {
@@ -20,7 +90,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Things AI won't do in 2027",
-    "points": 86,
+    "points": 105,
     "path": "news/2026/12/27/6a91f453d22c-things-ai-won-t-do-in-2027.md"
   },
   {
@@ -34,7 +104,7 @@
     ],
     "importance": 3,
     "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "points": 343,
+    "points": 493,
     "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
   },
   {
@@ -48,7 +118,7 @@
     ],
     "importance": 2,
     "summary": "Dedicated cryptanalysis safeguards for Gemini",
-    "points": 156,
+    "points": 173,
     "path": "news/2026/12/27/626a9cf1fa76-dedicated-cryptanalysis-safeguards-for-gemini.md"
   },
   {
@@ -62,7 +132,7 @@
     ],
     "importance": 3,
     "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "points": 297,
+    "points": 370,
     "path": "news/2026/12/27/460595537776-nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in.md"
   },
   {
@@ -74,7 +144,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Full Birch and Swinnerton-Dyer Conjecture",
-    "points": 102,
+    "points": 104,
     "path": "news/2026/12/27/51b825228bd6-full-birch-and-swinnerton-dyer-conjecture.md"
   },
   {
@@ -86,7 +156,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "points": 460,
+    "points": 533,
     "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
   },
   {
@@ -101,7 +171,7 @@
     ],
     "importance": 2,
     "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "points": 135,
+    "points": 143,
     "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
   },
   {
@@ -115,7 +185,7 @@
     ],
     "importance": 2,
     "summary": "US bill would require identity checks to download certain AI models",
-    "points": 135,
+    "points": 136,
     "path": "news/2026/12/26/a1259f3ab6a9-us-bill-would-require-identity-checks-to-download-certain-ai.md"
   },
   {
@@ -127,7 +197,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Embrace the suck",
-    "points": 86,
+    "points": 87,
     "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
   },
   {
@@ -153,7 +223,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 1161,
+    "points": 1173,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -165,7 +235,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 616,
+    "points": 623,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -179,7 +249,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 271,
+    "points": 275,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {
@@ -194,7 +264,7 @@
     ],
     "importance": 3,
     "summary": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "points": 215,
+    "points": 216,
     "path": "news/2026/12/26/ffac03e3e341-abandonment-of-safe-medical-advice-by-llms-under-patient-res.md"
   },
   {
@@ -234,7 +304,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "points": 474,
+    "points": 478,
     "path": "news/2026/12/25/1259f653ad58-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-.md"
   },
   {
@@ -355,7 +425,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Open-source Pixel Art games harness",
-    "points": 99,
+    "points": 101,
     "path": "news/2026/12/25/162fb660a968-show-hn-open-source-pixel-art-games-harness.md"
   },
   {
