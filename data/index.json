@@ -1,5 +1,164 @@
 [
   {
+    "id": "3f78c05e3ecf",
+    "title": "Trust in Claude Is Eroding",
+    "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T20:46:58Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Trust in Claude Is Eroding",
+    "points": 75,
+    "path": "news/2026/12/29/3f78c05e3ecf-trust-in-claude-is-eroding.md"
+  },
+  {
+    "id": "b587a567b4f5",
+    "title": "Opus 5.6 refuses to write Umber Finch",
+    "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T20:34:54Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Opus 5.6 refuses to write Umber Finch",
+    "points": 83,
+    "path": "news/2026/12/29/b587a567b4f5-opus-5-6-refuses-to-write-umber-finch.md"
+  },
+  {
+    "id": "1cf6595917ad",
+    "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+    "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T19:02:16Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+    "points": 74,
+    "path": "news/2026/12/29/1cf6595917ad-claude-deleted-the-work-anthropic-filed-the-patent-you-re-ho.md"
+  },
+  {
+    "id": "ce2ffe5e2601",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T18:35:08Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Why Anthropic is a bad company",
+    "points": 574,
+    "path": "news/2026/12/29/ce2ffe5e2601-why-anthropic-is-a-bad-company.md"
+  },
+  {
+    "id": "4ac269f09f65",
+    "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+    "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T16:08:33Z",
+    "tags": [
+      "research",
+      "safety"
+    ],
+    "importance": 2,
+    "summary": "Anthropic ignores training opt-out if your account is flagged for safety review",
+    "points": 90,
+    "path": "news/2026/12/29/4ac269f09f65-anthropic-ignores-training-opt-out-if-your-account-is-flagge.md"
+  },
+  {
+    "id": "123a25d23195",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T15:45:09Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "points": 403,
+    "path": "news/2026/12/29/123a25d23195-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-.md"
+  },
+  {
+    "id": "d833dc18dedb",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T15:18:47Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+    "points": 176,
+    "path": "news/2026/12/29/d833dc18dedb-what-is-glistening-summit-evidence-of-more-fingerprinting-in.md"
+  },
+  {
+    "id": "cfa353ab78cf",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-29T15:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "60 of our biggest announcements in 2026",
+    "path": "news/2026/12/29/cfa353ab78cf-60-of-our-biggest-announcements-in-2026.md"
+  },
+  {
+    "id": "e69ef195ac7c",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "source": "googleai",
+    "publishedAt": "2026-12-29T15:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The latest AI news we announced in December 2026",
+    "path": "news/2026/12/29/e69ef195ac7c-the-latest-ai-news-we-announced-in-december-2026.md"
+  },
+  {
+    "id": "1793e689ddbe",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T14:34:56Z",
+    "tags": [
+      "model",
+      "research",
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "points": 206,
+    "path": "news/2026/12/29/1793e689ddbe-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-mode.md"
+  },
+  {
+    "id": "96e2a92300be",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T14:26:54Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "points": 870,
+    "path": "news/2026/12/29/96e2a92300be-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talki.md"
+  },
+  {
+    "id": "a086fe2d2e52",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T14:16:35Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Unauthorized exfiltration from a testing environment",
+    "points": 1412,
+    "path": "news/2026/12/29/a086fe2d2e52-unauthorized-exfiltration-from-a-testing-environment.md"
+  },
+  {
     "id": "82925090ee43",
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
@@ -10,7 +169,7 @@
     ],
     "importance": 3,
     "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "points": 276,
+    "points": 683,
     "path": "news/2026/12/29/82925090ee43-sony-updates-playstation-privacy-policy-with-ai-rules-users-.md"
   },
   {
@@ -24,8 +183,20 @@
     ],
     "importance": 3,
     "summary": "Anthropic removes Claude feature that silently scanned your devices",
-    "points": 214,
+    "points": 621,
     "path": "news/2026/12/29/0895c6e96f7a-anthropic-removes-claude-feature-that-silently-scanned-your-.md"
+  },
+  {
+    "id": "bafdf708fa0c",
+    "title": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T10:49:54Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic has lost the plot",
+    "points": 180,
+    "path": "news/2026/12/29/bafdf708fa0c-anthropic-has-lost-the-plot.md"
   },
   {
     "id": "6a50b5d5ac08",
@@ -36,7 +207,7 @@
     "tags": [],
     "importance": 2,
     "summary": "UK jobs being 'devoured' by AI",
-    "points": 56,
+    "points": 73,
     "path": "news/2026/12/29/6a50b5d5ac08-uk-jobs-being-devoured-by-ai.md"
   },
   {
@@ -48,7 +219,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI is making everything sound the same",
-    "points": 141,
+    "points": 153,
     "path": "news/2026/12/29/72fa526c7d36-ai-is-making-everything-sound-the-same.md"
   },
   {
@@ -62,7 +233,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic under fire for hoovering up metadata on Claude users",
-    "points": 59,
+    "points": 79,
     "path": "news/2026/12/29/1510d3ac8ea5-anthropic-under-fire-for-hoovering-up-metadata-on-claude-use.md"
   },
   {
@@ -74,8 +245,23 @@
     "tags": [],
     "importance": 3,
     "summary": "Every \"rogue AI\" incident was prompted to go rogue",
-    "points": 398,
+    "points": 453,
     "path": "news/2026/12/29/b21231516010-every-rogue-ai-incident-was-prompted-to-go-rogue.md"
+  },
+  {
+    "id": "cd45d04236c4",
+    "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+    "url": "https://buildwithchorus.com/review",
+    "source": "hackernews",
+    "publishedAt": "2026-12-29T03:15:26Z",
+    "tags": [
+      "model",
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+    "points": 52,
+    "path": "news/2026/12/29/cd45d04236c4-show-hn-chorus-review-multimodal-review-to-solve-the-code-re.md"
   },
   {
     "id": "e348331de84c",
@@ -88,7 +274,7 @@
     ],
     "importance": 3,
     "summary": "Removing a fraud prevention test from Claude",
-    "points": 877,
+    "points": 1083,
     "path": "news/2026/12/29/e348331de84c-removing-a-fraud-prevention-test-from-claude.md"
   },
   {
@@ -103,7 +289,7 @@
     ],
     "importance": 2,
     "summary": "American companies must protect 'open-weight' AI from regulatory capture",
-    "points": 87,
+    "points": 98,
     "path": "news/2026/12/28/aee40ad89eeb-american-companies-must-protect-open-weight-ai-from-regulato.md"
   },
   {
@@ -115,7 +301,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fraude – Anthropic Wall of Shame",
-    "points": 504,
+    "points": 527,
     "path": "news/2026/12/28/7454ec2c90fa-fraude-anthropic-wall-of-shame.md"
   },
   {
@@ -129,7 +315,7 @@
     ],
     "importance": 3,
     "summary": "Check if Claude's trojan ran on your device",
-    "points": 1036,
+    "points": 1125,
     "path": "news/2026/12/28/0032b46613aa-check-if-claude-s-trojan-ran-on-your-device.md"
   },
   {
@@ -143,7 +329,7 @@
     ],
     "importance": 2,
     "summary": "Beyond the Git bottleneck: scaling Git on any server",
-    "points": 81,
+    "points": 86,
     "path": "news/2026/12/28/0480c31fc9c9-beyond-the-git-bottleneck-scaling-git-on-any-server.md"
   },
   {
@@ -155,7 +341,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Time to DeClaude",
-    "points": 1871,
+    "points": 2018,
     "path": "news/2026/12/28/b9904e5c31a5-time-to-declaude.md"
   },
   {
@@ -169,7 +355,7 @@
     ],
     "importance": 3,
     "summary": "The Mind of a DeepSeek Engineer",
-    "points": 751,
+    "points": 867,
     "path": "news/2026/12/28/b7d6340070ba-the-mind-of-a-deepseek-engineer.md"
   },
   {
@@ -183,7 +369,7 @@
     ],
     "importance": 2,
     "summary": "Claude Desktop ran hidden system checks on users' PCs",
-    "points": 81,
+    "points": 83,
     "path": "news/2026/12/28/f13e020e58ae-claude-desktop-ran-hidden-system-checks-on-users-pcs.md"
   },
   {
@@ -195,7 +381,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Why is everyone excited to be unemployed?",
-    "points": 92,
+    "points": 98,
     "path": "news/2026/12/28/dd6aa03b54e9-why-is-everyone-excited-to-be-unemployed.md"
   },
   {
@@ -209,7 +395,7 @@
     ],
     "importance": 2,
     "summary": "Mistral AI discloses breach, asks users to rotate credentials",
-    "points": 165,
+    "points": 168,
     "path": "news/2026/12/28/3f6abbc5b364-mistral-ai-discloses-breach-asks-users-to-rotate-credentials.md"
   },
   {
@@ -224,7 +410,7 @@
     ],
     "importance": 3,
     "summary": "Geoffrey Hinton wants open weights banned",
-    "points": 315,
+    "points": 325,
     "path": "news/2026/12/28/c90e3d466e2d-geoffrey-hinton-wants-open-weights-banned.md"
   },
   {
@@ -259,7 +445,7 @@
     "tags": [],
     "importance": 3,
     "summary": "SomebodyGPT – Humans Replace AI",
-    "points": 392,
+    "points": 398,
     "path": "news/2026/12/28/ebb8d22bd293-somebodygpt-humans-replace-ai.md"
   },
   {
@@ -273,7 +459,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "points": 2008,
+    "points": 2040,
     "path": "news/2026/12/28/cd9c7ff0f350-anthropic-is-stealing-researchers-work-worldwide-and-banning.md"
   },
   {
@@ -297,7 +483,7 @@
     "tags": [],
     "importance": 2,
     "summary": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-    "points": 59,
+    "points": 60,
     "path": "news/2026/12/28/abb4c0c11e38-the-elite-who-are-in-control-do-not-need-to-be-human-says-an.md"
   },
   {
@@ -311,7 +497,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "points": 3031,
+    "points": 3065,
     "path": "news/2026/12/28/35cba165aeed-anthropic-engineer-confirms-putting-a-trojan-in-claude-deskt.md"
   },
   {
@@ -365,7 +551,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "points": 622,
+    "points": 629,
     "path": "news/2026/12/27/5cab52185447-anthropic-engineer-claude-should-be-allowed-to-kill-in-some-.md"
   },
   {
@@ -380,7 +566,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-    "points": 88,
+    "points": 106,
     "path": "news/2026/12/27/b038c68c2782-show-hn-gpucc-an-experimental-fully-gpu-based-c-compiler.md"
   },
   {
@@ -421,7 +607,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI debt insurance cost surges to record level",
-    "points": 237,
+    "points": 238,
     "path": "news/2026/12/27/97a6de335c60-ai-debt-insurance-cost-surges-to-record-level.md"
   },
   {
@@ -447,7 +633,7 @@
     ],
     "importance": 3,
     "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "points": 661,
+    "points": 670,
     "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
   },
   {
@@ -499,7 +685,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "points": 571,
+    "points": 576,
     "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
   },
   {
@@ -514,7 +700,7 @@
     ],
     "importance": 2,
     "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "points": 150,
+    "points": 151,
     "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
   },
   {

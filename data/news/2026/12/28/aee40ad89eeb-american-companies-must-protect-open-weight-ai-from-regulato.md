@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-28T23:38:45Z
 fetched_at: 2026-12-29T14:05:46.024Z
 importance: 2
-points: 87
+points: 98
 tags: [policy, opensource]
 ---
 
