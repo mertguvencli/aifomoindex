@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-27T22:55:25Z
 fetched_at: 2026-12-28T14:57:50.038Z
 importance: 2
-points: 72
+points: 73
 tags: [model, infra]
 ---
 
