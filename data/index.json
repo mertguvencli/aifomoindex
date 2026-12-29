@@ -1,14 +1,144 @@
 [
   {
+    "id": "7454ec2c90fa",
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T20:39:57Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Fraude – Anthropic Wall of Shame",
+    "points": 378,
+    "path": "news/2026/12/28/7454ec2c90fa-fraude-anthropic-wall-of-shame.md"
+  },
+  {
+    "id": "0032b46613aa",
+    "title": "Check if Claude's trojan ran on your device",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T20:36:56Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Check if Claude's trojan ran on your device",
+    "points": 646,
+    "path": "news/2026/12/28/0032b46613aa-check-if-claude-s-trojan-ran-on-your-device.md"
+  },
+  {
+    "id": "b9904e5c31a5",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T20:36:07Z",
+    "tags": [],
+    "importance": 3,
+    "summary": "Time to DeClaude",
+    "points": 1135,
+    "path": "news/2026/12/28/b9904e5c31a5-time-to-declaude.md"
+  },
+  {
+    "id": "b7d6340070ba",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T19:51:59Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "The Mind of a DeepSeek Engineer",
+    "points": 270,
+    "path": "news/2026/12/28/b7d6340070ba-the-mind-of-a-deepseek-engineer.md"
+  },
+  {
+    "id": "f13e020e58ae",
+    "title": "Claude Desktop ran hidden system checks on users' PCs",
+    "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T18:51:26Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude Desktop ran hidden system checks on users' PCs",
+    "points": 58,
+    "path": "news/2026/12/28/f13e020e58ae-claude-desktop-ran-hidden-system-checks-on-users-pcs.md"
+  },
+  {
+    "id": "dd6aa03b54e9",
+    "title": "Why is everyone excited to be unemployed?",
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T18:39:27Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Why is everyone excited to be unemployed?",
+    "points": 71,
+    "path": "news/2026/12/28/dd6aa03b54e9-why-is-everyone-excited-to-be-unemployed.md"
+  },
+  {
+    "id": "3f6abbc5b364",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T18:06:20Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Mistral AI discloses breach, asks users to rotate credentials",
+    "points": 143,
+    "path": "news/2026/12/28/3f6abbc5b364-mistral-ai-discloses-breach-asks-users-to-rotate-credentials.md"
+  },
+  {
+    "id": "c90e3d466e2d",
+    "title": "Geoffrey Hinton wants open weights banned",
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T16:47:41Z",
+    "tags": [
+      "policy",
+      "opensource"
+    ],
+    "importance": 3,
+    "summary": "Geoffrey Hinton wants open weights banned",
+    "points": 263,
+    "path": "news/2026/12/28/c90e3d466e2d-geoffrey-hinton-wants-open-weights-banned.md"
+  },
+  {
+    "id": "2962f1a0774c",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "source": "googleai",
+    "publishedAt": "2026-12-28T16:00:00.000Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "6 ways to stick to your 2027 resolutions with Search",
+    "path": "news/2026/12/28/2962f1a0774c-6-ways-to-stick-to-your-2027-resolutions-with-search.md"
+  },
+  {
+    "id": "7ada39ee0f7c",
+    "title": "AI will go down as the worst invention by humankind",
+    "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-28T13:25:04Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI will go down as the worst invention by humankind",
+    "points": 51,
+    "path": "news/2026/12/28/7ada39ee0f7c-ai-will-go-down-as-the-worst-invention-by-humankind.md"
+  },
+  {
     "id": "ebb8d22bd293",
     "title": "SomebodyGPT – Humans Replace AI",
     "url": "https://somebodygpt.com/",
     "source": "hackernews",
     "publishedAt": "2026-12-28T12:39:41Z",
     "tags": [],
-    "importance": 2,
+    "importance": 3,
     "summary": "SomebodyGPT – Humans Replace AI",
-    "points": 145,
+    "points": 376,
     "path": "news/2026/12/28/ebb8d22bd293-somebodygpt-humans-replace-ai.md"
   },
   {
@@ -20,9 +150,9 @@
     "tags": [
       "research"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "points": 197,
+    "points": 1807,
     "path": "news/2026/12/28/cd9c7ff0f350-anthropic-is-stealing-researchers-work-worldwide-and-banning.md"
   },
   {
@@ -46,7 +176,7 @@
     "tags": [],
     "importance": 2,
     "summary": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-    "points": 57,
+    "points": 59,
     "path": "news/2026/12/28/abb4c0c11e38-the-elite-who-are-in-control-do-not-need-to-be-human-says-an.md"
   },
   {
@@ -60,7 +190,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "points": 2001,
+    "points": 2897,
     "path": "news/2026/12/28/35cba165aeed-anthropic-engineer-confirms-putting-a-trojan-in-claude-deskt.md"
   },
   {
@@ -74,7 +204,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-    "points": 156,
+    "points": 158,
     "path": "news/2026/12/28/e6443627d00b-anthropic-employee-claude-should-be-allowed-to-kill-in-some-.md"
   },
   {
@@ -86,7 +216,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI in 2050: Three obsessions and a utopia",
-    "points": 163,
+    "points": 181,
     "path": "news/2026/12/28/72209a6e923f-ai-in-2050-three-obsessions-and-a-utopia.md"
   },
   {
@@ -100,7 +230,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "points": 153,
+    "points": 154,
     "path": "news/2026/12/28/95485663f8cd-anthropic-engineer-argues-claude-should-have-conditional-let.md"
   },
   {
@@ -114,7 +244,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "points": 509,
+    "points": 592,
     "path": "news/2026/12/27/5cab52185447-anthropic-engineer-claude-should-be-allowed-to-kill-in-some-.md"
   },
   {
@@ -129,7 +259,7 @@
     ],
     "importance": 2,
     "summary": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-    "points": 71,
+    "points": 72,
     "path": "news/2026/12/27/63fa802176bf-optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb.md"
   },
   {
@@ -155,7 +285,7 @@
     "tags": [],
     "importance": 3,
     "summary": "AI debt insurance cost surges to record level",
-    "points": 227,
+    "points": 236,
     "path": "news/2026/12/27/97a6de335c60-ai-debt-insurance-cost-surges-to-record-level.md"
   },
   {
@@ -181,7 +311,7 @@
     ],
     "importance": 3,
     "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "points": 615,
+    "points": 652,
     "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
   },
   {
@@ -195,7 +325,7 @@
     ],
     "importance": 2,
     "summary": "Dedicated cryptanalysis safeguards for Gemini",
-    "points": 181,
+    "points": 183,
     "path": "news/2026/12/27/626a9cf1fa76-dedicated-cryptanalysis-safeguards-for-gemini.md"
   },
   {
@@ -209,7 +339,7 @@
     ],
     "importance": 3,
     "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "points": 420,
+    "points": 433,
     "path": "news/2026/12/27/460595537776-nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in.md"
   },
   {
@@ -233,7 +363,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "points": 555,
+    "points": 568,
     "path": "news/2026/12/27/49c29d4dcd65-japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your.md"
   },
   {
@@ -248,7 +378,7 @@
     ],
     "importance": 2,
     "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "points": 145,
+    "points": 148,
     "path": "news/2026/12/27/5df3baa90ab7-intel-gpu-d270-software-ready-for-evolving-ai-models.md"
   },
   {
@@ -278,6 +408,18 @@
     "path": "news/2026/12/26/6bd0e5cec90d-embrace-the-suck.md"
   },
   {
+    "id": "b8020693907f",
+    "title": "Biology won't fall to AI the way math did",
+    "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+    "source": "hackernews",
+    "publishedAt": "2026-12-26T19:49:28Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Biology won't fall to AI the way math did",
+    "points": 124,
+    "path": "news/2026/12/26/b8020693907f-biology-won-t-fall-to-ai-the-way-math-did.md"
+  },
+  {
     "id": "c98127a17945",
     "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
@@ -300,7 +442,7 @@
     ],
     "importance": 3,
     "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "points": 1191,
+    "points": 1201,
     "path": "news/2026/12/26/45cdc552181d-frontier-ai-arrives-in-laptop-sized-open-models-approximatel.md"
   },
   {
@@ -312,7 +454,7 @@
     "tags": [],
     "importance": 3,
     "summary": "If using Opus 5.6, check your projects and skills with a different provider",
-    "points": 629,
+    "points": 633,
     "path": "news/2026/12/26/74692f63905c-if-using-opus-5-6-check-your-projects-and-skills-with-a-diff.md"
   },
   {
@@ -326,7 +468,7 @@
     ],
     "importance": 3,
     "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "points": 276,
+    "points": 278,
     "path": "news/2026/12/26/665b56285c18-turns-out-openai-s-agents-going-rogue-and-creating-a-daughte.md"
   },
   {

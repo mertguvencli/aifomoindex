@@ -5,8 +5,8 @@ url: https://twitter.com/centendwiz/status/2137249654743941211
 source: hackernews
 published_at: 2026-12-28T12:36:17Z
 fetched_at: 2026-12-28T14:57:50.038Z
-importance: 2
-points: 197
+importance: 3
+points: 1807
 tags: [research]
 ---
 
