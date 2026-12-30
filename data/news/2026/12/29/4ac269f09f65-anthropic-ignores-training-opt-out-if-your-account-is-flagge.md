@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-29T16:08:33Z
 fetched_at: 2026-12-29T22:54:22.953Z
 importance: 2
-points: 101
+points: 103
 tags: [research, safety]
 ---
 
