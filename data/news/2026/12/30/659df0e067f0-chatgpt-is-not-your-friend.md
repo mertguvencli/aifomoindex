@@ -5,8 +5,8 @@ url: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-gue
 source: hackernews
 published_at: 2026-12-30T01:09:28Z
 fetched_at: 2026-12-30T03:55:28.492Z
-importance: 2
-points: 112
+importance: 3
+points: 228
 tags: [product]
 ---
 

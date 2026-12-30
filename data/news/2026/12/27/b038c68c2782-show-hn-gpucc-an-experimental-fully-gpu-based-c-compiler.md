@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-27T22:56:12Z
 fetched_at: 2026-12-29T14:05:46.024Z
 importance: 2
-points: 114
+points: 128
 tags: [opensource, infra]
 ---
 

@@ -1,5 +1,31 @@
 [
   {
+    "id": "c8c4d7fcfaf9",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T04:39:27Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 3,
+    "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "points": 742,
+    "path": "news/2026/12/30/c8c4d7fcfaf9-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethi.md"
+  },
+  {
+    "id": "ff4476206bc5",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T02:47:06Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "points": 101,
+    "path": "news/2026/12/30/ff4476206bc5-ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-lis.md"
+  },
+  {
     "id": "659df0e067f0",
     "title": "ChatGPT is not your friend",
     "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
@@ -8,9 +34,9 @@
     "tags": [
       "product"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "ChatGPT is not your friend",
-    "points": 112,
+    "points": 228,
     "path": "news/2026/12/30/659df0e067f0-chatgpt-is-not-your-friend.md"
   },
   {
@@ -24,7 +50,7 @@
     ],
     "importance": 2,
     "summary": "Trust in Claude Is Eroding",
-    "points": 93,
+    "points": 102,
     "path": "news/2026/12/29/3f78c05e3ecf-trust-in-claude-is-eroding.md"
   },
   {
@@ -36,7 +62,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Opus 5.6 refuses to write Umber Finch",
-    "points": 84,
+    "points": 88,
     "path": "news/2026/12/29/b587a567b4f5-opus-5-6-refuses-to-write-umber-finch.md"
   },
   {
@@ -50,7 +76,7 @@
     ],
     "importance": 2,
     "summary": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
-    "points": 85,
+    "points": 91,
     "path": "news/2026/12/29/1cf6595917ad-claude-deleted-the-work-anthropic-filed-the-patent-you-re-ho.md"
   },
   {
@@ -62,7 +88,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Cybersecurity's Holiday from Hell",
-    "points": 51,
+    "points": 54,
     "path": "news/2026/12/29/aa2d940cb67b-cybersecurity-s-holiday-from-hell.md"
   },
   {
@@ -74,7 +100,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Why Anthropic is a bad company",
-    "points": 653,
+    "points": 739,
     "path": "news/2026/12/29/ce2ffe5e2601-why-anthropic-is-a-bad-company.md"
   },
   {
@@ -89,7 +115,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic ignores training opt-out if your account is flagged for safety review",
-    "points": 96,
+    "points": 101,
     "path": "news/2026/12/29/4ac269f09f65-anthropic-ignores-training-opt-out-if-your-account-is-flagge.md"
   },
   {
@@ -103,7 +129,7 @@
     ],
     "importance": 3,
     "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "points": 473,
+    "points": 551,
     "path": "news/2026/12/29/123a25d23195-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-.md"
   },
   {
@@ -115,9 +141,9 @@
     "tags": [
       "model"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-    "points": 191,
+    "points": 214,
     "path": "news/2026/12/29/d833dc18dedb-what-is-glistening-summit-evidence-of-more-fingerprinting-in.md"
   },
   {
@@ -129,9 +155,9 @@
     "tags": [
       "opensource"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "points": 99,
+    "points": 215,
     "path": "news/2026/12/29/3490bd1d89cc-show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.md"
   },
   {
@@ -169,7 +195,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "points": 215,
+    "points": 236,
     "path": "news/2026/12/29/1793e689ddbe-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-mode.md"
   },
   {
@@ -183,7 +209,7 @@
     ],
     "importance": 3,
     "summary": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "points": 917,
+    "points": 970,
     "path": "news/2026/12/29/96e2a92300be-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talki.md"
   },
   {
@@ -195,7 +221,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Unauthorized exfiltration from a testing environment",
-    "points": 1571,
+    "points": 1699,
     "path": "news/2026/12/29/a086fe2d2e52-unauthorized-exfiltration-from-a-testing-environment.md"
   },
   {
@@ -209,7 +235,7 @@
     ],
     "importance": 3,
     "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "points": 701,
+    "points": 712,
     "path": "news/2026/12/29/82925090ee43-sony-updates-playstation-privacy-policy-with-ai-rules-users-.md"
   },
   {
@@ -224,7 +250,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-    "points": 82,
+    "points": 146,
     "path": "news/2026/12/29/ed9098a7bc84-show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-l.md"
   },
   {
@@ -238,7 +264,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic removes Claude feature that silently scanned your devices",
-    "points": 633,
+    "points": 653,
     "path": "news/2026/12/29/0895c6e96f7a-anthropic-removes-claude-feature-that-silently-scanned-your-.md"
   },
   {
@@ -250,7 +276,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic has lost the plot",
-    "points": 192,
+    "points": 196,
     "path": "news/2026/12/29/bafdf708fa0c-anthropic-has-lost-the-plot.md"
   },
   {
@@ -262,7 +288,7 @@
     "tags": [],
     "importance": 2,
     "summary": "UK jobs being 'devoured' by AI",
-    "points": 73,
+    "points": 75,
     "path": "news/2026/12/29/6a50b5d5ac08-uk-jobs-being-devoured-by-ai.md"
   },
   {
@@ -274,7 +300,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI is making everything sound the same",
-    "points": 154,
+    "points": 155,
     "path": "news/2026/12/29/72fa526c7d36-ai-is-making-everything-sound-the-same.md"
   },
   {
@@ -300,7 +326,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Every \"rogue AI\" incident was prompted to go rogue",
-    "points": 463,
+    "points": 468,
     "path": "news/2026/12/29/b21231516010-every-rogue-ai-incident-was-prompted-to-go-rogue.md"
   },
   {
@@ -315,7 +341,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
-    "points": 56,
+    "points": 74,
     "path": "news/2026/12/29/cd45d04236c4-show-hn-chorus-review-multimodal-review-to-solve-the-code-re.md"
   },
   {
@@ -329,7 +355,7 @@
     ],
     "importance": 3,
     "summary": "Removing a fraud prevention test from Claude",
-    "points": 1089,
+    "points": 1099,
     "path": "news/2026/12/29/e348331de84c-removing-a-fraud-prevention-test-from-claude.md"
   },
   {
@@ -356,7 +382,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Fraude – Anthropic Wall of Shame",
-    "points": 529,
+    "points": 531,
     "path": "news/2026/12/28/7454ec2c90fa-fraude-anthropic-wall-of-shame.md"
   },
   {
@@ -370,7 +396,7 @@
     ],
     "importance": 3,
     "summary": "Check if Claude's trojan ran on your device",
-    "points": 1131,
+    "points": 1142,
     "path": "news/2026/12/28/0032b46613aa-check-if-claude-s-trojan-ran-on-your-device.md"
   },
   {
@@ -384,7 +410,7 @@
     ],
     "importance": 2,
     "summary": "Beyond the Git bottleneck: scaling Git on any server",
-    "points": 86,
+    "points": 88,
     "path": "news/2026/12/28/0480c31fc9c9-beyond-the-git-bottleneck-scaling-git-on-any-server.md"
   },
   {
@@ -396,7 +422,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Time to DeClaude",
-    "points": 2028,
+    "points": 2046,
     "path": "news/2026/12/28/b9904e5c31a5-time-to-declaude.md"
   },
   {
@@ -410,7 +436,7 @@
     ],
     "importance": 3,
     "summary": "The Mind of a DeepSeek Engineer",
-    "points": 875,
+    "points": 887,
     "path": "news/2026/12/28/b7d6340070ba-the-mind-of-a-deepseek-engineer.md"
   },
   {
@@ -465,7 +491,7 @@
     ],
     "importance": 3,
     "summary": "Geoffrey Hinton wants open weights banned",
-    "points": 327,
+    "points": 328,
     "path": "news/2026/12/28/c90e3d466e2d-geoffrey-hinton-wants-open-weights-banned.md"
   },
   {
@@ -500,7 +526,7 @@
     "tags": [],
     "importance": 3,
     "summary": "SomebodyGPT – Humans Replace AI",
-    "points": 398,
+    "points": 400,
     "path": "news/2026/12/28/ebb8d22bd293-somebodygpt-humans-replace-ai.md"
   },
   {
@@ -514,7 +540,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "points": 2047,
+    "points": 2060,
     "path": "news/2026/12/28/cd9c7ff0f350-anthropic-is-stealing-researchers-work-worldwide-and-banning.md"
   },
   {
@@ -552,7 +578,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "points": 3072,
+    "points": 3079,
     "path": "news/2026/12/28/35cba165aeed-anthropic-engineer-confirms-putting-a-trojan-in-claude-deskt.md"
   },
   {
@@ -606,7 +632,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "points": 631,
+    "points": 632,
     "path": "news/2026/12/27/5cab52185447-anthropic-engineer-claude-should-be-allowed-to-kill-in-some-.md"
   },
   {
@@ -621,7 +647,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-    "points": 114,
+    "points": 128,
     "path": "news/2026/12/27/b038c68c2782-show-hn-gpucc-an-experimental-fully-gpu-based-c-compiler.md"
   },
   {
@@ -688,7 +714,7 @@
     ],
     "importance": 3,
     "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "points": 672,
+    "points": 673,
     "path": "news/2026/12/27/298908dbae00-json-huang-an-algorithm-for-parsing-json-on-gpus.md"
   },
   {

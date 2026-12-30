@@ -5,8 +5,8 @@ url: https://john-leitch.github.io/win31.html
 source: hackernews
 published_at: 2026-12-29T15:16:26Z
 fetched_at: 2026-12-30T03:55:28.492Z
-importance: 2
-points: 99
+importance: 3
+points: 215
 tags: [opensource]
 ---
 
