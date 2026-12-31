@@ -1,5 +1,29 @@
 [
   {
+    "id": "3cf5e18d3f16",
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T01:14:32Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "points": 184,
+    "path": "news/2026/12/31/3cf5e18d3f16-anthropic-replaced-the-spyware-umber-finch-with-another-glis.md"
+  },
+  {
+    "id": "a8f049c6538c",
+    "title": "The Most Important Question of the Post-AI Era",
+    "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T23:16:43Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "The Most Important Question of the Post-AI Era",
+    "points": 56,
+    "path": "news/2026/12/30/a8f049c6538c-the-most-important-question-of-the-post-ai-era.md"
+  },
+  {
     "id": "01931fc7f7eb",
     "title": "Nobody asked for this AI future",
     "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -8,8 +32,22 @@
     "tags": [],
     "importance": 2,
     "summary": "Nobody asked for this AI future",
-    "points": 150,
+    "points": 181,
     "path": "news/2026/12/30/01931fc7f7eb-nobody-asked-for-this-ai-future.md"
+  },
+  {
+    "id": "b374323a084a",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T19:16:35Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "points": 58,
+    "path": "news/2026/12/30/b374323a084a-show-hn-strict-peer-to-peer-mac-screen-sharing-powered-by-ta.md"
   },
   {
     "id": "0f4a0e08f828",
@@ -24,7 +62,7 @@
     ],
     "importance": 2,
     "summary": "Claude 5.6 now bans genealogical research?",
-    "points": 108,
+    "points": 115,
     "path": "news/2026/12/30/0f4a0e08f828-claude-5-6-now-bans-genealogical-research.md"
   },
   {
@@ -38,7 +76,7 @@
     ],
     "importance": 3,
     "summary": "SpaceX used Anthropic AI to train Grok",
-    "points": 402,
+    "points": 473,
     "path": "news/2026/12/30/e3fe89e219e9-spacex-used-anthropic-ai-to-train-grok.md"
   },
   {
@@ -52,7 +90,7 @@
     ],
     "importance": 3,
     "summary": "How LLMs work, an intuitive and visual guide",
-    "points": 600,
+    "points": 827,
     "path": "news/2026/12/30/8479509107b0-how-llms-work-an-intuitive-and-visual-guide.md"
   },
   {
@@ -64,7 +102,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-    "points": 62,
+    "points": 64,
     "path": "news/2026/12/30/74467ee4d344-spain-arrests-man-suspected-of-ai-powered-cyberattack-on-tra.md"
   },
   {
@@ -90,7 +128,7 @@
     ],
     "importance": 2,
     "summary": "Claude is refusing to do a ton of math now",
-    "points": 85,
+    "points": 88,
     "path": "news/2026/12/30/c9117f23c04f-claude-is-refusing-to-do-a-ton-of-math-now.md"
   },
   {
@@ -104,7 +142,7 @@
     ],
     "importance": 3,
     "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "points": 1348,
+    "points": 1378,
     "path": "news/2026/12/30/c8c4d7fcfaf9-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethi.md"
   },
   {
@@ -116,7 +154,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-    "points": 109,
+    "points": 110,
     "path": "news/2026/12/30/ff4476206bc5-ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-lis.md"
   },
   {
@@ -130,7 +168,7 @@
     ],
     "importance": 3,
     "summary": "ChatGPT is not your friend",
-    "points": 255,
+    "points": 257,
     "path": "news/2026/12/30/659df0e067f0-chatgpt-is-not-your-friend.md"
   },
   {
@@ -142,7 +180,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
-    "points": 52,
+    "points": 53,
     "path": "news/2026/12/29/d70f12181cbe-two-new-anthropic-fingerprinting-software-found-sift-and-gli.md"
   },
   {
@@ -206,7 +244,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Why Anthropic is a bad company",
-    "points": 775,
+    "points": 780,
     "path": "news/2026/12/29/ce2ffe5e2601-why-anthropic-is-a-bad-company.md"
   },
   {
@@ -235,7 +273,7 @@
     ],
     "importance": 3,
     "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "points": 594,
+    "points": 597,
     "path": "news/2026/12/29/123a25d23195-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-.md"
   },
   {
@@ -249,7 +287,7 @@
     ],
     "importance": 3,
     "summary": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-    "points": 222,
+    "points": 254,
     "path": "news/2026/12/29/d833dc18dedb-what-is-glistening-summit-evidence-of-more-fingerprinting-in.md"
   },
   {
@@ -263,7 +301,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "points": 280,
+    "points": 283,
     "path": "news/2026/12/29/3490bd1d89cc-show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.md"
   },
   {
@@ -301,7 +339,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "points": 245,
+    "points": 247,
     "path": "news/2026/12/29/1793e689ddbe-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-mode.md"
   },
   {
@@ -315,7 +353,7 @@
     ],
     "importance": 3,
     "summary": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "points": 1017,
+    "points": 1028,
     "path": "news/2026/12/29/96e2a92300be-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talki.md"
   },
   {
@@ -327,7 +365,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Unauthorized exfiltration from a testing environment",
-    "points": 1753,
+    "points": 1761,
     "path": "news/2026/12/29/a086fe2d2e52-unauthorized-exfiltration-from-a-testing-environment.md"
   },
   {
@@ -341,7 +379,7 @@
     ],
     "importance": 3,
     "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "points": 721,
+    "points": 722,
     "path": "news/2026/12/29/82925090ee43-sony-updates-playstation-privacy-policy-with-ai-rules-users-.md"
   },
   {
@@ -356,7 +394,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-    "points": 188,
+    "points": 191,
     "path": "news/2026/12/29/ed9098a7bc84-show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-l.md"
   },
   {
@@ -382,7 +420,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Anthropic has lost the plot",
-    "points": 198,
+    "points": 199,
     "path": "news/2026/12/29/bafdf708fa0c-anthropic-has-lost-the-plot.md"
   },
   {
@@ -406,7 +444,7 @@
     "tags": [],
     "importance": 2,
     "summary": "AI is making everything sound the same",
-    "points": 155,
+    "points": 156,
     "path": "news/2026/12/29/72fa526c7d36-ai-is-making-everything-sound-the-same.md"
   },
   {
@@ -432,7 +470,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Every \"rogue AI\" incident was prompted to go rogue",
-    "points": 473,
+    "points": 474,
     "path": "news/2026/12/29/b21231516010-every-rogue-ai-incident-was-prompted-to-go-rogue.md"
   },
   {
@@ -461,7 +499,7 @@
     ],
     "importance": 3,
     "summary": "Removing a fraud prevention test from Claude",
-    "points": 1121,
+    "points": 1126,
     "path": "news/2026/12/29/e348331de84c-removing-a-fraud-prevention-test-from-claude.md"
   },
   {
@@ -476,7 +514,7 @@
     ],
     "importance": 2,
     "summary": "American companies must protect 'open-weight' AI from regulatory capture",
-    "points": 100,
+    "points": 101,
     "path": "news/2026/12/28/aee40ad89eeb-american-companies-must-protect-open-weight-ai-from-regulato.md"
   },
   {
@@ -502,7 +540,7 @@
     ],
     "importance": 3,
     "summary": "Check if Claude's trojan ran on your device",
-    "points": 1149,
+    "points": 1151,
     "path": "news/2026/12/28/0032b46613aa-check-if-claude-s-trojan-ran-on-your-device.md"
   },
   {
@@ -528,7 +566,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Time to DeClaude",
-    "points": 2065,
+    "points": 2067,
     "path": "news/2026/12/28/b9904e5c31a5-time-to-declaude.md"
   },
   {
@@ -542,7 +580,7 @@
     ],
     "importance": 3,
     "summary": "The Mind of a DeepSeek Engineer",
-    "points": 899,
+    "points": 902,
     "path": "news/2026/12/28/b7d6340070ba-the-mind-of-a-deepseek-engineer.md"
   },
   {
@@ -597,7 +635,7 @@
     ],
     "importance": 3,
     "summary": "Geoffrey Hinton wants open weights banned",
-    "points": 330,
+    "points": 331,
     "path": "news/2026/12/28/c90e3d466e2d-geoffrey-hinton-wants-open-weights-banned.md"
   },
   {
@@ -646,7 +684,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "points": 2067,
+    "points": 2070,
     "path": "news/2026/12/28/cd9c7ff0f350-anthropic-is-stealing-researchers-work-worldwide-and-banning.md"
   },
   {
