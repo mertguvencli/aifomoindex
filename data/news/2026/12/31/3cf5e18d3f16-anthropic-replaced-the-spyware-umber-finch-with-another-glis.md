@@ -5,8 +5,8 @@ url: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_
 source: hackernews
 published_at: 2026-12-31T01:14:32Z
 fetched_at: 2026-12-31T04:01:56.327Z
-importance: 2
-points: 184
+importance: 3
+points: 557
 tags: []
 ---
 
