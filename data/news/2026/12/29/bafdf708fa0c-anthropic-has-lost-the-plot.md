@@ -5,8 +5,8 @@ url: https://garymarcus.substack.com/p/anthropic-has-lost-the-plot
 source: hackernews
 published_at: 2026-12-29T10:49:54Z
 fetched_at: 2026-12-29T22:54:22.953Z
-importance: 2
-points: 199
+importance: 3
+points: 200
 tags: []
 ---
 

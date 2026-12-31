@@ -5,8 +5,8 @@ url: https://www.hallattorneys.com/dockets/anthropic
 source: hackernews
 published_at: 2026-12-31T05:56:02Z
 fetched_at: 2026-12-31T13:35:18.697Z
-importance: 2
-points: 192
+importance: 3
+points: 204
 tags: [model]
 ---
 
