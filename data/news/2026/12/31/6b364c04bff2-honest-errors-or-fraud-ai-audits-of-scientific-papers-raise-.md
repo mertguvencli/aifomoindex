@@ -5,8 +5,8 @@ url: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-sc
 source: hackernews
 published_at: 2026-12-31T22:05:10Z
 fetched_at: 2027-01-01T04:20:24.702Z
-importance: 2
-points: 153
+importance: 3
+points: 204
 tags: [funding]
 ---
 

@@ -1,5 +1,19 @@
 [
   {
+    "id": "845a16820c09",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "source": "hackernews",
+    "publishedAt": "2027-01-01T07:21:10Z",
+    "tags": [
+      "tool"
+    ],
+    "importance": 3,
+    "summary": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "points": 672,
+    "path": "news/2027/01/01/845a16820c09-codex-desktop-sends-raw-git-diffs-to-analytics-with-analytic.md"
+  },
+  {
     "id": "045941ad412f",
     "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
     "url": "https://pathguided.com/reports/workhorses",
@@ -10,7 +24,7 @@
     ],
     "importance": 2,
     "summary": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-    "points": 58,
+    "points": 64,
     "path": "news/2027/01/01/045941ad412f-three-low-cost-models-scored-above-claude-opus-5-5-on-28-cod.md"
   },
   {
@@ -22,7 +36,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Chat titles and location data erroneously shared with fraud prevention provider",
-    "points": 89,
+    "points": 98,
     "path": "news/2027/01/01/d5a76f7938d8-chat-titles-and-location-data-erroneously-shared-with-fraud-.md"
   },
   {
@@ -34,8 +48,20 @@
     "tags": [],
     "importance": 2,
     "summary": "AI isn't out of control. Its CEOs are",
-    "points": 143,
+    "points": 180,
     "path": "news/2027/01/01/b6778c55dd7a-ai-isn-t-out-of-control-its-ceos-are.md"
+  },
+  {
+    "id": "70079174d1ae",
+    "title": "Plaud – Cybersecurity Incident",
+    "url": "https://security.plaud.ai/notice",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T23:32:05Z",
+    "tags": [],
+    "importance": 2,
+    "summary": "Plaud – Cybersecurity Incident",
+    "points": 52,
+    "path": "news/2026/12/31/70079174d1ae-plaud-cybersecurity-incident.md"
   },
   {
     "id": "6b364c04bff2",
@@ -46,10 +72,24 @@
     "tags": [
       "funding"
     ],
-    "importance": 2,
+    "importance": 3,
     "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "points": 153,
+    "points": 204,
     "path": "news/2026/12/31/6b364c04bff2-honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-.md"
+  },
+  {
+    "id": "6fbe01ced802",
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "source": "hackernews",
+    "publishedAt": "2026-12-31T22:05:00Z",
+    "tags": [
+      "model"
+    ],
+    "importance": 2,
+    "summary": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "points": 61,
+    "path": "news/2026/12/31/6fbe01ced802-claude-shannon-scientific-aspects-of-juggling-1993-pdf.md"
   },
   {
     "id": "61c0c50aa96c",
@@ -60,7 +100,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-    "points": 371,
+    "points": 399,
     "path": "news/2026/12/31/61c0c50aa96c-opus-5-6-refuses-to-engage-in-jokes-about-anthropic-or-dario.md"
   },
   {
@@ -72,7 +112,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-    "points": 98,
+    "points": 102,
     "path": "news/2026/12/31/dddc59c0e52b-google-treated-consent-as-a-speed-bump-in-the-ai-race-a-1b-m.md"
   },
   {
@@ -84,7 +124,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Every new Democrat in the House has campaign money from people at Anthropic",
-    "points": 314,
+    "points": 329,
     "path": "news/2026/12/31/f7c4c819bb9b-every-new-democrat-in-the-house-has-campaign-money-from-peop.md"
   },
   {
@@ -99,7 +139,7 @@
     ],
     "importance": 3,
     "summary": "River-1-Base: 2.66T-parameter open-weight model",
-    "points": 675,
+    "points": 930,
     "path": "news/2026/12/31/37ed4be5160f-river-1-base-2-66t-parameter-open-weight-model.md"
   },
   {
@@ -111,7 +151,7 @@
     "tags": [],
     "importance": 2,
     "summary": "Microsoft's AI Chief: 15 predictions for 2027",
-    "points": 68,
+    "points": 76,
     "path": "news/2026/12/31/f1a701c72a8c-microsoft-s-ai-chief-15-predictions-for-2027.md"
   },
   {
@@ -123,7 +163,7 @@
     "tags": [],
     "importance": 3,
     "summary": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-    "points": 255,
+    "points": 262,
     "path": "news/2026/12/31/8e5d8bd25022-openai-lost-more-money-in-3-months-than-anthropic-has-in-its.md"
   },
   {
@@ -139,7 +179,7 @@
     ],
     "importance": 3,
     "summary": "ChatGPT Desktop uploads local code with training and analytics off",
-    "points": 1354,
+    "points": 1428,
     "path": "news/2026/12/31/d59d8da9730c-chatgpt-desktop-uploads-local-code-with-training-and-analyti.md"
   },
   {
@@ -154,7 +194,7 @@
     ],
     "importance": 2,
     "summary": "Unrequested \"safety\" changes by Claude",
-    "points": 122,
+    "points": 125,
     "path": "news/2026/12/31/4a7f0ab83f84-unrequested-safety-changes-by-claude.md"
   },
   {
@@ -168,7 +208,7 @@
     ],
     "importance": 2,
     "summary": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-    "points": 102,
+    "points": 104,
     "path": "news/2026/12/31/b7da1d0d4f57-please-do-not-install-code-generated-by-llms-into-gnu-packag.md"
   },
   {
@@ -180,7 +220,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-    "points": 502,
+    "points": 521,
     "path": "news/2026/12/31/93d807033d73-sri-lankan-academy-trains-hundreds-to-flood-britain-with-ai-.md"
   },
   {
@@ -194,7 +234,7 @@
     ],
     "importance": 3,
     "summary": "Claude Sift Beacon Evidence",
-    "points": 1347,
+    "points": 1358,
     "path": "news/2026/12/31/d6da1f75ced8-claude-sift-beacon-evidence.md"
   },
   {
@@ -208,7 +248,7 @@
     ],
     "importance": 2,
     "summary": "California outlaws free AI tools that won't tag your pictures",
-    "points": 190,
+    "points": 193,
     "path": "news/2026/12/31/df776ae752ff-california-outlaws-free-ai-tools-that-won-t-tag-your-picture.md"
   },
   {
@@ -222,7 +262,7 @@
     ],
     "importance": 2,
     "summary": "Anthropic Claude Desktop Privacy Class Action",
-    "points": 80,
+    "points": 81,
     "path": "news/2026/12/31/ee5eff5e50b1-anthropic-claude-desktop-privacy-class-action.md"
   },
   {
@@ -236,7 +276,7 @@
     ],
     "importance": 3,
     "summary": "Anthropic Claude Desktop Privacy Class Action Complaint",
-    "points": 205,
+    "points": 206,
     "path": "news/2026/12/31/537bb242e1e4-anthropic-claude-desktop-privacy-class-action-complaint.md"
   },
   {
@@ -250,7 +290,7 @@
     ],
     "importance": 3,
     "summary": "Request Your Claude Data",
-    "points": 284,
+    "points": 286,
     "path": "news/2026/12/31/3439abc58f43-request-your-claude-data.md"
   },
   {
@@ -262,7 +302,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-    "points": 605,
+    "points": 615,
     "path": "news/2026/12/31/3cf5e18d3f16-anthropic-replaced-the-spyware-umber-finch-with-another-glis.md"
   },
   {
@@ -274,7 +314,7 @@
     "tags": [],
     "importance": 2,
     "summary": "The Most Important Question of the Post-AI Era",
-    "points": 69,
+    "points": 70,
     "path": "news/2026/12/30/a8f049c6538c-the-most-important-question-of-the-post-ai-era.md"
   },
   {
@@ -286,7 +326,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Nobody asked for this AI future",
-    "points": 200,
+    "points": 201,
     "path": "news/2026/12/30/01931fc7f7eb-nobody-asked-for-this-ai-future.md"
   },
   {
@@ -300,7 +340,7 @@
     ],
     "importance": 2,
     "summary": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-    "points": 76,
+    "points": 77,
     "path": "news/2026/12/30/b374323a084a-show-hn-strict-peer-to-peer-mac-screen-sharing-powered-by-ta.md"
   },
   {
@@ -316,7 +356,7 @@
     ],
     "importance": 2,
     "summary": "Claude 5.6 now bans genealogical research?",
-    "points": 124,
+    "points": 125,
     "path": "news/2026/12/30/0f4a0e08f828-claude-5-6-now-bans-genealogical-research.md"
   },
   {
@@ -330,7 +370,7 @@
     ],
     "importance": 3,
     "summary": "SpaceX used Anthropic AI to train Grok",
-    "points": 561,
+    "points": 567,
     "path": "news/2026/12/30/e3fe89e219e9-spacex-used-anthropic-ai-to-train-grok.md"
   },
   {
@@ -344,7 +384,7 @@
     ],
     "importance": 3,
     "summary": "How LLMs work, an intuitive and visual guide",
-    "points": 1128,
+    "points": 1138,
     "path": "news/2026/12/30/8479509107b0-how-llms-work-an-intuitive-and-visual-guide.md"
   },
   {
@@ -372,6 +412,20 @@
     "path": "news/2026/12/30/4cf1cb951be7-anthropic-is-building-a-program-to-get-right-wing-medias-on-.md"
   },
   {
+    "id": "8879c066f32c",
+    "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+    "url": "https://github.com/pgmesa/raxis",
+    "source": "hackernews",
+    "publishedAt": "2026-12-30T14:05:21Z",
+    "tags": [
+      "opensource"
+    ],
+    "importance": 2,
+    "summary": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+    "points": 52,
+    "path": "news/2026/12/30/8879c066f32c-show-hn-raxis-i-rebuilt-pytorch-s-core-to-understand-how-it-.md"
+  },
+  {
     "id": "c9117f23c04f",
     "title": "Claude is refusing to do a ton of math now",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
@@ -382,7 +436,7 @@
     ],
     "importance": 2,
     "summary": "Claude is refusing to do a ton of math now",
-    "points": 96,
+    "points": 97,
     "path": "news/2026/12/30/c9117f23c04f-claude-is-refusing-to-do-a-ton-of-math-now.md"
   },
   {
@@ -396,7 +450,7 @@
     ],
     "importance": 3,
     "summary": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-    "points": 1428,
+    "points": 1429,
     "path": "news/2026/12/30/c8c4d7fcfaf9-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethi.md"
   },
   {
@@ -422,7 +476,7 @@
     ],
     "importance": 3,
     "summary": "ChatGPT is not your friend",
-    "points": 263,
+    "points": 265,
     "path": "news/2026/12/30/659df0e067f0-chatgpt-is-not-your-friend.md"
   },
   {
@@ -512,7 +566,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Why Anthropic is a bad company",
-    "points": 793,
+    "points": 795,
     "path": "news/2026/12/29/ce2ffe5e2601-why-anthropic-is-a-bad-company.md"
   },
   {
@@ -541,7 +595,7 @@
     ],
     "importance": 3,
     "summary": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "points": 601,
+    "points": 602,
     "path": "news/2026/12/29/123a25d23195-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-.md"
   },
   {
@@ -555,7 +609,7 @@
     ],
     "importance": 3,
     "summary": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-    "points": 267,
+    "points": 268,
     "path": "news/2026/12/29/d833dc18dedb-what-is-glistening-summit-evidence-of-more-fingerprinting-in.md"
   },
   {
@@ -569,7 +623,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "points": 287,
+    "points": 288,
     "path": "news/2026/12/29/3490bd1d89cc-show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.md"
   },
   {
@@ -607,7 +661,7 @@
     ],
     "importance": 3,
     "summary": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "points": 253,
+    "points": 254,
     "path": "news/2026/12/29/1793e689ddbe-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-mode.md"
   },
   {
@@ -621,7 +675,7 @@
     ],
     "importance": 3,
     "summary": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "points": 1042,
+    "points": 1044,
     "path": "news/2026/12/29/96e2a92300be-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talki.md"
   },
   {
@@ -633,7 +687,7 @@
     "tags": [],
     "importance": 3,
     "summary": "Unauthorized exfiltration from a testing environment",
-    "points": 1779,
+    "points": 1780,
     "path": "news/2026/12/29/a086fe2d2e52-unauthorized-exfiltration-from-a-testing-environment.md"
   },
   {
