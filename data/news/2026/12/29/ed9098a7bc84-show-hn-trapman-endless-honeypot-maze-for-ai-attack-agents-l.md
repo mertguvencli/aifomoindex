@@ -6,7 +6,7 @@ source: hackernews
 published_at: 2026-12-29T11:30:35Z
 fetched_at: 2026-12-30T03:55:28.492Z
 importance: 3
-points: 200
+points: 201
 tags: [tool, opensource]
 ---
 

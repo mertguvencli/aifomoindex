@@ -5,8 +5,8 @@ url: https://twitter.com/thdxr/status/2138493207973376212
 source: hackernews
 published_at: 2026-12-31T21:12:35Z
 fetched_at: 2026-12-31T22:54:10.416Z
-importance: 2
-points: 178
+importance: 3
+points: 371
 tags: []
 ---
 
