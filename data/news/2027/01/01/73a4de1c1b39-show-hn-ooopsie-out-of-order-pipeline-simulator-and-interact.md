@@ -5,8 +5,8 @@ url: https://ooopsie.dev/
 source: hackernews
 published_at: 2027-01-01T13:29:19Z
 fetched_at: 2027-01-01T22:57:44.522Z
-importance: 2
-points: 188
+importance: 3
+points: 257
 tags: [opensource]
 ---
 

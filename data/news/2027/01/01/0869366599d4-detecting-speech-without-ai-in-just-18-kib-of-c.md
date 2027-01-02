@@ -5,8 +5,8 @@ url: https://arxiv.org/abs/2612.49265
 source: hackernews
 published_at: 2027-01-01T20:54:03Z
 fetched_at: 2027-01-01T22:57:44.522Z
-importance: 2
-points: 166
+importance: 3
+points: 255
 tags: []
 ---
 
